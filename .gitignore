@@ -1,0 +1,48 @@
+# ── dependencies (real dirs AND the shared node_modules symlinks) ──
+**/node_modules
+
+# ── rendered outputs: keep ONE small capability example only ──────
+# Ignore everything inside any out/ dir, then re-include a single
+# demo render so the repo shows what the pipeline produces.
+**/out/*
+!**/4.uniq-crm/out/
+!**/4.uniq-crm/out/final.mp4
+
+# ── generated audio: reproducible via scripts ─────────────────────
+# Piper TTS voice models (binary, re-downloaded at build time)
+**/piper-voices/
+*.onnx
+# VO:   scripts/tts-gemini.mjs        beds: scripts/kartun-bed.mjs, scripts/museum-bed.mjs
+# (kept out at every level — project root, video/, or public/)
+**/vo.wav
+**/voice.wav
+**/voice.mp3
+**/_voice*.wav
+**/public/**/music/*.wav
+**/public/**/bed*.wav
+**/public/**/cues/*.wav
+
+# ── research media (keep reference text/docs, drop the clips) ────
+reference/**/*.mp4
+reference/**/*.mov
+reference/**/*.wav
+reference/**/*.webm
+
+# ── build/transfer + QA artifacts ───────────────────────────────
+*.tgz
+**/qa/*.wav
+
+# ── secrets / API keys (never commit) ───────────────────────────
+.env
+.env.*
+*.env
+
+# ── temp / tooling / OS ───────────────────────────────────────────
+**/tmp/
+**/.DS_Store
+.DS_Store
+.claude/
+.reason/
+.reason-network/
+**/remotion.studio/
+*.log

@@ -1,0 +1,1600 @@
+1
+00:00:00,347 --> 00:00:04,811
+Companies cut thousands of jobs because
+AI was supposed to be almost free.
+
+2
+00:00:04,831 --> 00:00:09,414
+Now some of them are getting the bill,
+and the AI costs more than the people did.
+
+3
+00:00:09,434 --> 00:00:12,224
+How much does the robot cost?
+
+4
+00:00:12,244 --> 00:00:13,416
+Basically nothing.
+
+5
+00:00:13,436 --> 00:00:14,676
+It's software.
+
+6
+00:00:14,696 --> 00:00:17,508
+Uber gave AI to five thousand engineers.
+
+7
+00:00:17,528 --> 00:00:20,593
+The whole year's AI
+budget was gone by April.
+
+8
+00:00:20,613 --> 00:00:22,945
+At Nvidia, the company
+that makes the chips,
+
+9
+00:00:22,965 --> 00:00:28,131
+a vice president admitted his team's
+AI now costs more than the team.
+
+10
+00:00:28,151 --> 00:00:32,005
+So how did the cheapest worker in history
+end up costing more than the humans it
+
+11
+00:00:32,025 --> 00:00:32,757
+replaced?
+
+12
+00:00:32,777 --> 00:00:35,867
+It starts with a company bragging.
+
+13
+00:00:39,737 --> 00:00:45,109
+In February twenty twenty-four, Klarna,
+a Swedish payments company, goes big.
+
+14
+00:00:45,129 --> 00:00:49,589
+It announces that its AI assistant now
+does the work of seven hundred full-time
+
+15
+00:00:49,609 --> 00:00:50,541
+support agents.
+
+16
+00:00:50,561 --> 00:00:54,254
+That's two jumbo jets of
+people, inside one chat window.
+
+17
+00:00:54,274 --> 00:00:56,538
+Seven hundred people's work.
+
+18
+00:00:56,558 --> 00:00:57,441
+One assistant.
+
+19
+00:00:57,461 --> 00:00:59,000
+Is it as good as the people?
+
+20
+00:00:59,020 --> 00:01:00,040
+It's cheaper.
+
+21
+00:01:00,060 --> 00:01:02,552
+And the robots doing that work came cheap.
+
+22
+00:01:02,572 --> 00:01:07,664
+A chatbot like ChatGPT, which OpenAI had
+put online a little over a year before,
+
+23
+00:01:07,684 --> 00:01:10,608
+answers like someone who has
+read every book on Earth.
+
+24
+00:01:10,628 --> 00:01:12,780
+The paid version costs
+twenty dollars a month.
+
+25
+00:01:12,800 --> 00:01:14,072
+Less than a pizza night.
+
+26
+00:01:14,092 --> 00:01:15,947
+To a boss, that's a rounding error.
+
+27
+00:01:15,967 --> 00:01:17,319
+It writes emails.
+
+28
+00:01:17,339 --> 00:01:18,691
+It answers customers.
+
+29
+00:01:18,711 --> 00:01:20,583
+It never asks for a raise.
+
+30
+00:01:20,603 --> 00:01:24,735
+It also told me Abraham Lincoln
+invented the fax machine.
+
+31
+00:01:24,755 --> 00:01:25,837
+Nobody's perfect.
+
+32
+00:01:25,857 --> 00:01:27,961
+Then everyone copies the homework.
+
+33
+00:01:27,981 --> 00:01:30,441
+Salesforce takes its
+support team from nine
+
+34
+00:01:30,461 --> 00:01:32,833
+thousand people to about five thousand.
+
+35
+00:01:32,853 --> 00:01:35,689
+Amazon cuts thirty thousand office jobs.
+
+36
+00:01:35,709 --> 00:01:39,841
+Taco Bell puts a voice robot in
+more than five hundred drive-thrus.
+
+37
+00:01:39,861 --> 00:01:44,503
+And Microsoft cuts more than fifteen
+thousand, in a year it was doing great.
+
+38
+00:01:44,523 --> 00:01:46,333
+The enigma of success.
+
+39
+00:01:46,353 --> 00:01:49,437
+Then Dario Amodei, the boss of Anthropic,
+
+40
+00:01:49,457 --> 00:01:55,252
+warns that AI could wipe out half of all
+entry-level office jobs within five years.
+
+41
+00:01:55,272 --> 00:01:57,170
+Half the entry-level jobs!
+
+42
+00:01:57,190 --> 00:01:58,900
+Sir, that's a warning.
+
+43
+00:01:58,920 --> 00:02:00,140
+That's a plan.
+
+44
+00:02:00,160 --> 00:02:03,253
+Denise, the robot will take it from here.
+
+45
+00:02:03,273 --> 00:02:05,637
+Does the robot know where
+the refund button is?
+
+46
+00:02:05,657 --> 00:02:06,298
+It'll learn.
+
+47
+00:02:06,318 --> 00:02:11,183
+But months earlier, something small had
+happened, and almost nobody noticed.
+
+48
+00:02:11,203 --> 00:02:16,551
+OpenAI's boss, Sam Altman, launched
+a premium plan, ChatGPT Pro,
+
+49
+00:02:16,571 --> 00:02:18,455
+at two hundred dollars a month.
+
+50
+00:02:18,475 --> 00:02:20,446
+Ten times the normal price.
+
+51
+00:02:20,466 --> 00:02:22,418
+Two hundred dollars a month.
+
+52
+00:02:22,438 --> 00:02:23,608
+Who picked that?
+
+53
+00:02:23,628 --> 00:02:24,126
+I did.
+
+54
+00:02:24,146 --> 00:02:27,331
+A month later, he admitted
+they were losing money on it.
+
+55
+00:02:27,351 --> 00:02:29,602
+People use it much more than we expected.
+
+56
+00:02:29,622 --> 00:02:31,716
+Picture an all-you-can-eat buffet.
+
+57
+00:02:31,736 --> 00:02:32,848
+Everyone pays the same.
+
+58
+00:02:32,868 --> 00:02:34,260
+Most people eat one plate.
+
+59
+00:02:34,280 --> 00:02:35,293
+That's how we make money.
+
+60
+00:02:35,313 --> 00:02:35,785
+Hi.
+
+61
+00:02:35,805 --> 00:02:36,925
+Plate forty, please.
+
+62
+00:02:36,945 --> 00:02:38,458
+And that's how we don't.
+
+63
+00:02:38,478 --> 00:02:41,244
+For now, the AI companies
+eat the difference,
+
+64
+00:02:41,264 --> 00:02:43,056
+and their investors pick up the tab.
+
+65
+00:02:43,076 --> 00:02:47,278
+But sooner or later, somebody
+pays for plate forty.
+
+66
+00:02:48,556 --> 00:02:51,892
+To see where the money went,
+you need one word: token.
+
+67
+00:02:51,912 --> 00:02:53,744
+AI doesn't read words.
+
+68
+00:02:53,764 --> 00:02:56,489
+It reads little chunks
+of them, called tokens.
+
+69
+00:02:56,509 --> 00:02:58,929
+A thousand tokens is about seven hundred
+
+70
+00:02:58,949 --> 00:03:01,593
+and fifty words, roughly
+a page and a half.
+
+71
+00:03:01,613 --> 00:03:05,245
+Every token it reads or writes
+costs a sliver of money.
+
+72
+00:03:05,265 --> 00:03:08,237
+It's a taxi meter that ticks per word.
+
+73
+00:03:08,257 --> 00:03:08,617
+Hello.
+
+74
+00:03:08,637 --> 00:03:09,509
+That's reading.
+
+75
+00:03:09,529 --> 00:03:11,084
+Replying is extra.
+
+76
+00:03:11,104 --> 00:03:12,627
+I said hello.
+
+77
+00:03:12,647 --> 00:03:14,139
+Here's the strange part.
+
+78
+00:03:14,159 --> 00:03:18,459
+The price of one token has fallen by
+more than ninety percent since twenty
+
+79
+00:03:18,479 --> 00:03:19,211
+twenty-three.
+
+80
+00:03:19,231 --> 00:03:22,163
+Like a ten-dollar lunch
+dropping under a dollar.
+
+81
+00:03:22,183 --> 00:03:26,363
+Yet since late last year, total
+spending on these models has doubled.
+
+82
+00:03:26,383 --> 00:03:29,546
+The price fell ninety
+percent, and the bill doubled?
+
+83
+00:03:29,566 --> 00:03:31,184
+That's impossible.
+
+84
+00:03:31,204 --> 00:03:34,437
+When your phone data got
+cheap, did your bill go down?
+
+85
+00:03:34,457 --> 00:03:34,906
+No.
+
+86
+00:03:34,926 --> 00:03:37,355
+I started streaming everything.
+
+87
+00:03:37,375 --> 00:03:38,391
+So did the robot.
+
+88
+00:03:38,411 --> 00:03:41,483
+And the robot was about
+to get a lot hungrier.
+
+89
+00:03:41,503 --> 00:03:43,335
+Agents are the big eaters.
+
+90
+00:03:43,355 --> 00:03:45,887
+A chatbot answers once and stops.
+
+91
+00:03:45,907 --> 00:03:49,947
+An agent gets a whole job and
+works alone until it's done.
+
+92
+00:03:49,967 --> 00:03:51,781
+Fix the typo on the homepage.
+
+93
+00:03:51,801 --> 00:03:52,139
+On it!
+
+94
+00:03:52,159 --> 00:03:54,348
+First, I'll open every file we own.
+
+95
+00:03:54,368 --> 00:03:55,446
+It's one letter.
+
+96
+00:03:55,466 --> 00:03:55,938
+Reading.
+
+97
+00:03:55,958 --> 00:03:56,490
+Thinking.
+
+98
+00:03:56,510 --> 00:03:57,382
+Trying a fix.
+
+99
+00:03:57,402 --> 00:03:58,926
+Oops, that broke something.
+
+100
+00:03:58,946 --> 00:03:59,538
+Trying again.
+
+101
+00:03:59,558 --> 00:04:01,900
+Is the thinking free, at least?
+
+102
+00:04:01,920 --> 00:04:02,412
+Nope!
+
+103
+00:04:02,432 --> 00:04:03,700
+I bill for that too.
+
+104
+00:04:03,720 --> 00:04:04,844
+That part is real.
+
+105
+00:04:04,864 --> 00:04:07,968
+Before it answers, a
+modern AI talks to itself,
+
+106
+00:04:07,988 --> 00:04:12,964
+and that private muttering can run to tens
+of thousands of tokens for one request.
+
+107
+00:04:12,984 --> 00:04:16,428
+Put agents in a team where
+each one plans before it acts,
+
+108
+00:04:16,448 --> 00:04:18,898
+and they can burn about
+seven times as many.
+
+109
+00:04:18,918 --> 00:04:19,941
+Quick sync, everyone.
+
+110
+00:04:19,961 --> 00:04:20,893
+Oh no.
+
+111
+00:04:20,913 --> 00:04:21,962
+They have meetings.
+
+112
+00:04:21,982 --> 00:04:25,015
+To be fair, the typical
+user is still cheap.
+
+113
+00:04:25,035 --> 00:04:29,027
+Anthropic says the average person
+on its coding tool, Claude Code,
+
+114
+00:04:29,047 --> 00:04:32,091
+costs about thirteen dollars
+for each day they use it.
+
+115
+00:04:32,111 --> 00:04:33,519
+A sandwich and a coffee.
+
+116
+00:04:33,539 --> 00:04:36,098
+So the average user is cheap.
+
+117
+00:04:36,118 --> 00:04:36,710
+Great.
+
+118
+00:04:36,730 --> 00:04:38,397
+Then nobody be average.
+
+119
+00:04:38,417 --> 00:04:43,027
+Uber found out what happens
+when nobody is average.
+
+120
+00:04:44,434 --> 00:04:46,738
+How's the AI coding budget for the year?
+
+121
+00:04:46,758 --> 00:04:47,495
+Gone.
+
+122
+00:04:47,515 --> 00:04:48,659
+The year's budget?
+
+123
+00:04:48,679 --> 00:04:50,023
+It's a coding tool.
+
+124
+00:04:50,043 --> 00:04:51,609
+How do you spend a year of it?
+
+125
+00:04:51,629 --> 00:04:54,653
+You give it to five thousand
+engineers who love it.
+
+126
+00:04:54,673 --> 00:04:57,848
+Some of them were running two
+thousand dollars a month each.
+
+127
+00:04:57,868 --> 00:04:58,931
+It's April.
+
+128
+00:04:58,951 --> 00:05:00,530
+How's our AI budget looking?
+
+129
+00:05:00,550 --> 00:05:01,388
+Don't ask.
+
+130
+00:05:01,408 --> 00:05:05,842
+That same month, over at Nvidia,
+Bryan Catanzaro made his confession.
+
+131
+00:05:05,862 --> 00:05:09,958
+The shovel seller, admitting the
+shovels now cost more than the diggers.
+
+132
+00:05:09,978 --> 00:05:14,498
+For my team, the cost of compute is
+far beyond the costs of the employees.
+
+133
+00:05:14,518 --> 00:05:18,565
+This was the moment the whole
+AI-for-everything plan could have ended.
+
+134
+00:05:18,585 --> 00:05:19,277
+In May,
+
+135
+00:05:19,297 --> 00:05:24,269
+Uber's chief operating officer was asked
+whether all this AI was turning into new
+
+136
+00:05:24,289 --> 00:05:25,281
+features yet.
+
+137
+00:05:25,301 --> 00:05:27,006
+That link is not there yet.
+
+138
+00:05:27,026 --> 00:05:28,658
+So did Uber stop?
+
+139
+00:05:28,678 --> 00:05:29,090
+No.
+
+140
+00:05:29,110 --> 00:05:31,262
+In June, it put a ceiling on it.
+
+141
+00:05:31,282 --> 00:05:34,899
+Fifteen hundred dollars per
+engineer, per tool, per month.
+
+142
+00:05:34,919 --> 00:05:38,970
+Fifteen hundred a month is
+eighteen thousand a year.
+
+143
+00:05:38,990 --> 00:05:39,901
+For a robot?
+
+144
+00:05:39,921 --> 00:05:40,448
+Fine.
+
+145
+00:05:40,468 --> 00:05:44,635
+A full-time worker on minimum
+wage makes about fifteen thousand.
+
+146
+00:05:44,655 --> 00:05:47,400
+So the robot's cap is
+bigger than a paycheck.
+
+147
+00:05:47,974 --> 00:05:50,246
+Robots, expensive.
+
+148
+00:05:50,266 --> 00:05:52,138
+People, expensive.
+
+149
+00:05:52,158 --> 00:05:53,772
+I need a new way to make money.
+
+150
+00:05:53,792 --> 00:05:55,024
+Funny you say that.
+
+151
+00:05:55,044 --> 00:05:57,261
+You've been watching one for six minutes.
+
+152
+00:05:57,281 --> 00:05:58,371
+The cartoon?
+
+153
+00:05:58,391 --> 00:05:59,443
+This video.
+
+154
+00:05:59,463 --> 00:06:02,175
+The script, the voices, the robot.
+
+155
+00:06:02,195 --> 00:06:07,311
+Every shot and every sound effect,
+from a topic to a finished 4K film.
+
+156
+00:06:07,331 --> 00:06:11,263
+We make every video on this channel
+with a studio called Overnight.
+
+157
+00:06:11,283 --> 00:06:13,826
+And they've opened the app
+they use to the public.
+
+158
+00:06:13,846 --> 00:06:15,298
+You give it an idea.
+
+159
+00:06:15,318 --> 00:06:18,970
+Your own Claude researches
+it, writes it, voices it,
+
+160
+00:06:18,990 --> 00:06:23,535
+builds every shot and mixes the
+sound, on your own Mac or PC.
+
+161
+00:06:23,555 --> 00:06:25,587
+So I could make this.
+
+162
+00:06:25,607 --> 00:06:26,519
+Myself.
+
+163
+00:06:26,539 --> 00:06:27,832
+At this quality.
+
+164
+00:06:27,852 --> 00:06:28,644
+Yes.
+
+165
+00:06:28,664 --> 00:06:29,643
+With the charts?
+
+166
+00:06:29,663 --> 00:06:30,363
+Yes.
+
+167
+00:06:30,383 --> 00:06:31,339
+And the robot?
+
+168
+00:06:31,359 --> 00:06:32,511
+And the robot.
+
+169
+00:06:32,531 --> 00:06:34,603
+There are more than twenty styles in it.
+
+170
+00:06:34,623 --> 00:06:36,215
+Money stories like this one.
+
+171
+00:06:36,235 --> 00:06:38,067
+3D news documentaries.
+
+172
+00:06:38,087 --> 00:06:40,059
+History on painted maps.
+
+173
+00:06:40,079 --> 00:06:41,417
+Minecraft Shorts.
+
+174
+00:06:41,437 --> 00:06:46,137
+It was a hundred forty-seven dollars a
+month, and right now it's ninety-seven.
+
+175
+00:06:46,157 --> 00:06:48,749
+The price goes up as more people join.
+
+176
+00:06:48,769 --> 00:06:50,966
+Whatever you join at stays yours.
+
+177
+00:06:50,986 --> 00:06:55,758
+Overnight only takes three hundred
+members, and two hundred are already in.
+
+178
+00:06:55,778 --> 00:06:59,022
+Nobody wants the internet
+flooded with these.
+
+179
+00:06:59,042 --> 00:07:00,014
+A hundred left.
+
+180
+00:07:00,034 --> 00:07:00,540
+Got it.
+
+181
+00:07:00,560 --> 00:07:03,652
+Make fourteen videos in
+your first thirty days.
+
+182
+00:07:03,672 --> 00:07:06,517
+If you're not happy with them,
+you get your first month back.
+
+183
+00:07:06,537 --> 00:07:10,029
+www.madeovernight.com.
+
+184
+00:07:10,049 --> 00:07:13,165
+It's on screen, and it's the
+first link in the description.
+
+185
+00:07:13,185 --> 00:07:14,669
+Now, back to Uber.
+
+186
+00:07:14,689 --> 00:07:17,461
+The robot's cap is bigger than a paycheck.
+
+187
+00:07:17,481 --> 00:07:20,891
+And the habit that got
+it there has a name.
+
+188
+00:07:22,901 --> 00:07:25,713
+So why was everyone burning it that fast?
+
+189
+00:07:25,733 --> 00:07:29,869
+Go back to March, when Jensen Huang,
+Nvidia's boss in the leather jacket,
+
+190
+00:07:29,889 --> 00:07:33,681
+went on a podcast and said the
+quiet part into a microphone.
+
+191
+00:07:33,701 --> 00:07:36,711
+Say an engineer earns five
+hundred thousand a year,
+
+192
+00:07:36,731 --> 00:07:39,334
+and spends five thousand on tokens.
+
+193
+00:07:39,354 --> 00:07:40,515
+I will go ape...
+
+194
+00:07:40,535 --> 00:07:42,918
+And if he spends less
+than half his salary?
+
+195
+00:07:42,938 --> 00:07:44,422
+Deeply alarmed.
+
+196
+00:07:44,442 --> 00:07:48,678
+So is Nvidia spending two
+billion dollars a year on tokens?
+
+197
+00:07:48,698 --> 00:07:49,831
+We're trying to.
+
+198
+00:07:49,851 --> 00:07:51,735
+Half a salary, in tokens.
+
+199
+00:07:51,755 --> 00:07:54,702
+That alone would hire
+five entry-level workers.
+
+200
+00:07:54,722 --> 00:07:56,916
+Half a salary, in tokens, got it.
+
+201
+00:07:56,936 --> 00:07:58,589
+Sir, he sells the tokens.
+
+202
+00:07:58,609 --> 00:08:02,107
+It's a baker telling you to spend
+half your paycheck on bread.
+
+203
+00:08:02,127 --> 00:08:05,429
+He even said tokens had
+become a recruiting tool.
+
+204
+00:08:05,449 --> 00:08:07,561
+How many tokens comes along with my job?
+
+205
+00:08:07,581 --> 00:08:09,433
+Silicon Valley got a word for it.
+
+206
+00:08:09,453 --> 00:08:10,505
+Tokenmaxxing.
+
+207
+00:08:10,525 --> 00:08:14,489
+Burning tokens became a status
+symbol, proof you were working hard,
+
+208
+00:08:14,509 --> 00:08:16,180
+whether or not anything got built.
+
+209
+00:08:16,200 --> 00:08:20,384
+At Meta, staff built a leaderboard
+of who burned the most AI,
+
+210
+00:08:20,404 --> 00:08:22,068
+and called it Claudeonomics.
+
+211
+00:08:22,088 --> 00:08:26,323
+In thirty days they went through
+about sixty trillion tokens.
+
+212
+00:08:26,343 --> 00:08:27,441
+What are you building?
+
+213
+00:08:27,461 --> 00:08:28,053
+Nothing.
+
+214
+00:08:28,073 --> 00:08:29,400
+I'm in third place.
+
+215
+00:08:29,420 --> 00:08:31,540
+Third place in what?
+
+216
+00:08:31,560 --> 00:08:32,205
+Spending.
+
+217
+00:08:32,225 --> 00:08:37,177
+One outside guess at full sticker price
+put that month near nine hundred million
+
+218
+00:08:37,197 --> 00:08:37,829
+dollars.
+
+219
+00:08:37,849 --> 00:08:41,323
+With big-company discounts,
+it was probably far less.
+
+220
+00:08:41,343 --> 00:08:42,807
+Can we get one of those?
+
+221
+00:08:42,827 --> 00:08:43,989
+Please don't.
+
+222
+00:08:44,009 --> 00:08:46,990
+So how much of the AI boom was real work,
+
+223
+00:08:47,010 --> 00:08:49,442
+and how much was people
+chasing a high score?
+
+224
+00:08:49,462 --> 00:08:52,949
+Once the press found it, the
+leaderboard came down within days.
+
+225
+00:08:52,969 --> 00:08:53,541
+Wait.
+
+226
+00:08:53,561 --> 00:08:54,827
+Then who's winning?
+
+227
+00:08:54,847 --> 00:08:59,423
+At Salesforce it ran backwards: engineers
+who spent under a hundred and seventy
+
+228
+00:08:59,443 --> 00:09:01,275
+dollars a month got flagged.
+
+229
+00:09:01,295 --> 00:09:02,805
+For spending too little.
+
+230
+00:09:02,825 --> 00:09:05,385
+You barely touched the AI this month.
+
+231
+00:09:05,405 --> 00:09:07,453
+I finished everything early.
+
+232
+00:09:07,473 --> 00:09:08,978
+That's what worries us.
+
+233
+00:09:08,998 --> 00:09:10,970
+Microsoft caught the fever as well.
+
+234
+00:09:10,990 --> 00:09:14,834
+Last December, it opened Claude
+Code to thousands of its staff,
+
+235
+00:09:14,854 --> 00:09:17,779
+designers and product managers included.
+
+236
+00:09:17,799 --> 00:09:19,611
+AI for everyone!
+
+237
+00:09:19,631 --> 00:09:21,983
+Engineers, designers, managers!
+
+238
+00:09:22,003 --> 00:09:23,261
+Use it for everything!
+
+239
+00:09:23,281 --> 00:09:24,885
+Everything is a lot.
+
+240
+00:09:24,905 --> 00:09:27,697
+Then in May, Microsoft tells its Windows,
+
+241
+00:09:27,717 --> 00:09:32,581
+Office and Teams division to drop Claude
+Code by the end of June and switch to its
+
+242
+00:09:32,601 --> 00:09:34,485
+own tool, GitHub Copilot.
+
+243
+00:09:34,505 --> 00:09:37,533
+Officially, it's tidying up the toolbox.
+
+244
+00:09:37,553 --> 00:09:38,590
+Reporters looked at the bill.
+
+245
+00:09:38,610 --> 00:09:40,766
+But it's the best tool we have!
+
+246
+00:09:40,786 --> 00:09:42,605
+It's also someone else's.
+
+247
+00:09:42,625 --> 00:09:46,446
+We pay for it, we love it, and it works!
+
+248
+00:09:46,466 --> 00:09:47,318
+Exactly.
+
+249
+00:09:47,338 --> 00:09:48,360
+Three problems.
+
+250
+00:09:48,380 --> 00:09:51,556
+And all this time, the
+price itself was changing.
+
+251
+00:09:51,576 --> 00:09:53,506
+Remember the buffet?
+
+252
+00:09:54,807 --> 00:09:57,019
+It closed one sign at a time.
+
+253
+00:09:57,039 --> 00:09:58,431
+The summer before last,
+
+254
+00:09:58,451 --> 00:10:02,263
+Anthropic put weekly limits on
+its heaviest Claude Code users,
+
+255
+00:10:02,283 --> 00:10:04,193
+even on its two-hundred-dollar plan.
+
+256
+00:10:04,213 --> 00:10:05,182
+Plate forty-one?
+
+257
+00:10:05,202 --> 00:10:05,954
+Weekly limit.
+
+258
+00:10:05,974 --> 00:10:06,710
+See you Monday.
+
+259
+00:10:06,730 --> 00:10:11,373
+Early this year, it stopped bundling
+usage into its business seats.
+
+260
+00:10:11,393 --> 00:10:13,225
+Our AI plan changed.
+
+261
+00:10:13,245 --> 00:10:15,437
+There's a small fee per seat now.
+
+262
+00:10:15,457 --> 00:10:16,589
+Small is good.
+
+263
+00:10:16,609 --> 00:10:18,278
+I like small.
+
+264
+00:10:18,298 --> 00:10:20,861
+And then every single token, on top.
+
+265
+00:10:20,881 --> 00:10:25,277
+One consultant estimated heavy
+users' bills could double or triple.
+
+266
+00:10:25,297 --> 00:10:28,441
+In April, GitHub announced
+that from the first of June,
+
+267
+00:10:28,461 --> 00:10:30,553
+Copilot would charge by use too.
+
+268
+00:10:30,573 --> 00:10:34,392
+The flat price was turning into
+a meter, everywhere at once.
+
+269
+00:10:34,412 --> 00:10:35,824
+And that same April,
+
+270
+00:10:35,844 --> 00:10:40,289
+OpenAI's new top model listed at
+double the price of the one before.
+
+271
+00:10:40,309 --> 00:10:42,491
+Still all you can eat.
+
+272
+00:10:42,831 --> 00:10:44,122
+So how do I pay now?
+
+273
+00:10:44,142 --> 00:10:45,941
+People buy it from us on a meter.
+
+274
+00:10:45,961 --> 00:10:48,405
+Meanwhile, the seller's money took off.
+
+275
+00:10:48,425 --> 00:10:49,617
+In under a year,
+
+276
+00:10:49,637 --> 00:10:53,929
+Anthropic's yearly pace went from about
+seven billion dollars to more than
+
+277
+00:10:53,949 --> 00:10:55,390
+sixty-five billion.
+
+278
+00:10:55,410 --> 00:10:57,822
+And when it filed to go public in October,
+
+279
+00:10:57,842 --> 00:11:02,306
+its papers showed its first profitable
+quarter in the filing: nearly a billion
+
+280
+00:11:02,326 --> 00:11:04,197
+dollars in three months.
+
+281
+00:11:04,217 --> 00:11:05,122
+Big day.
+
+282
+00:11:05,142 --> 00:11:06,103
+For one of us.
+
+283
+00:11:06,123 --> 00:11:07,867
+Why is he smiling at our bill?
+
+284
+00:11:07,887 --> 00:11:13,307
+The man who warned that AI could wipe out
+half the entry-level jobs is now the one
+
+285
+00:11:13,327 --> 00:11:16,974
+selling the tokens, and today
+he answers to shareholders.
+
+286
+00:11:16,994 --> 00:11:18,366
+That's the whole trick.
+
+287
+00:11:18,386 --> 00:11:21,838
+The free lunch ended just as
+the seller started making money,
+
+288
+00:11:21,858 --> 00:11:24,628
+and the bill went to the buyer.
+
+289
+00:11:25,976 --> 00:11:28,128
+One bank actually did the maths.
+
+290
+00:11:28,148 --> 00:11:33,342
+Goldman Sachs put AI agents against
+people, job by job, down to the cent.
+
+291
+00:11:33,362 --> 00:11:33,994
+Coding.
+
+292
+00:11:34,014 --> 00:11:38,558
+Goldman estimated the AI agent's
+tokens at about thirteen dollars a day.
+
+293
+00:11:38,578 --> 00:11:40,150
+The same thirteen dollars.
+
+294
+00:11:40,170 --> 00:11:42,438
+The human, about three hundred.
+
+295
+00:11:42,458 --> 00:11:42,930
+See?
+
+296
+00:11:42,950 --> 00:11:44,288
+Basically nothing.
+
+297
+00:11:44,308 --> 00:11:45,200
+Call centre.
+
+298
+00:11:45,220 --> 00:11:47,528
+The human, ninety dollars a day.
+
+299
+00:11:47,548 --> 00:11:48,450
+And the robot?
+
+300
+00:11:48,470 --> 00:11:51,320
+Ninety-two dollars and ninety cents.
+
+301
+00:11:51,340 --> 00:11:52,327
+More than Denise.
+
+302
+00:11:52,347 --> 00:11:55,417
+In coding, the robot still wins by a mile.
+
+303
+00:11:55,437 --> 00:11:57,648
+At the help desk, it already loses.
+
+304
+00:11:57,668 --> 00:12:01,592
+That's two dollars and ninety
+cents more, every single day.
+
+305
+00:12:01,612 --> 00:12:04,021
+About the price of the
+coffee it doesn't drink.
+
+306
+00:12:04,041 --> 00:12:05,513
+And that's just the meter.
+
+307
+00:12:05,533 --> 00:12:07,305
+People still have to check its work,
+
+308
+00:12:07,325 --> 00:12:10,864
+fix its mistakes and calm down
+the customers it confused.
+
+309
+00:12:10,884 --> 00:12:12,576
+Ask the companies that tried.
+
+310
+00:12:12,596 --> 00:12:15,183
+Klarna's boss went back to the same stage.
+
+311
+00:12:15,203 --> 00:12:17,072
+Cost was "too predominant."
+
+312
+00:12:17,092 --> 00:12:18,454
+And what did you get?
+
+313
+00:12:18,474 --> 00:12:20,227
+"Lower quality."
+
+314
+00:12:20,247 --> 00:12:21,451
+So what now?
+
+315
+00:12:21,471 --> 00:12:22,303
+We're hiring.
+
+316
+00:12:22,323 --> 00:12:22,951
+Humans.
+
+317
+00:12:22,971 --> 00:12:25,504
+In Australia, the Commonwealth Bank cut
+
+318
+00:12:25,524 --> 00:12:28,465
+forty-five call-centre
+jobs for a voice bot.
+
+319
+00:12:28,485 --> 00:12:30,399
+The bot was meant to cut the calls.
+
+320
+00:12:30,419 --> 00:12:31,050
+Did it?
+
+321
+00:12:31,070 --> 00:12:31,550
+Keep this.
+
+322
+00:12:31,570 --> 00:12:36,326
+The bank reversed the cuts and called the
+whole thing an "error." And at Taco Bell,
+
+323
+00:12:36,346 --> 00:12:38,569
+the robot got a new kind of customer.
+
+324
+00:12:38,589 --> 00:12:40,718
+Eighteen thousand cups of water.
+
+325
+00:12:40,738 --> 00:12:41,330
+Great!
+
+326
+00:12:41,350 --> 00:12:42,483
+Anything to eat with that?
+
+327
+00:12:42,503 --> 00:12:47,496
+The prank went everywhere, and Taco
+Bell started "rethinking" its robot.
+
+328
+00:12:47,516 --> 00:12:49,360
+Forrester, the research firm,
+
+329
+00:12:49,380 --> 00:12:53,376
+says fifty-five percent of
+employers regret their AI layoffs.
+
+330
+00:12:53,396 --> 00:12:56,860
+It expects half of those
+layoffs to be quietly reversed,
+
+331
+00:12:56,880 --> 00:12:59,336
+often offshore or at lower pay.
+
+332
+00:12:59,356 --> 00:13:01,479
+So the robot needs a babysitter.
+
+333
+00:13:01,499 --> 00:13:03,310
+Who also gets paid.
+
+334
+00:13:03,330 --> 00:13:06,474
+So no, AI doesn't cost
+more than every worker.
+
+335
+00:13:06,494 --> 00:13:10,758
+For most coders it's still a bargain,
+a takeout lunch against a weekend away.
+
+336
+00:13:10,778 --> 00:13:13,510
+But in the job bosses
+rushed to replace first,
+
+337
+00:13:13,530 --> 00:13:18,624
+and at the companies that told everyone
+to burn all they could, it already does.
+
+338
+00:13:19,979 --> 00:13:24,417
+This August, Uber's CTO, Praveen
+Neppalli Naga, called time.
+
+339
+00:13:24,437 --> 00:13:27,773
+We're coming to the end of the
+so-called tokenmaxxing era.
+
+340
+00:13:27,793 --> 00:13:32,869
+Uber now has four times as many people
+using AI, while paying less per token.
+
+341
+00:13:32,889 --> 00:13:37,645
+AT&T went from eight billion tokens a
+day to more than forty-five billion,
+
+342
+00:13:37,665 --> 00:13:41,778
+and kept its costs flat by moving
+the work to smaller, cheaper models.
+
+343
+00:13:41,798 --> 00:13:46,462
+Even Microsoft still lets its people
+reach Claude, now through its own Copilot.
+
+344
+00:13:46,482 --> 00:13:48,546
+Nobody is giving the robot back.
+
+345
+00:13:48,566 --> 00:13:49,970
+They're just reading the meter.
+
+346
+00:13:49,990 --> 00:13:54,082
+Klarna went from more than seven
+thousand people to about three thousand,
+
+347
+00:13:54,102 --> 00:13:56,494
+mostly by not replacing the ones who left.
+
+348
+00:13:56,514 --> 00:14:01,306
+And its boss plans to keep human
+support as, in his words, "a VIP thing."
+
+349
+00:14:01,326 --> 00:14:03,538
+Jensen still sells the shovels.
+
+350
+00:14:03,558 --> 00:14:05,310
+Altman still runs the meter.
+
+351
+00:14:05,330 --> 00:14:07,675
+Amodei just took his company public.
+
+352
+00:14:07,695 --> 00:14:09,823
+And our CEO makes a call.
+
+353
+00:14:09,843 --> 00:14:10,615
+Denise!
+
+354
+00:14:10,635 --> 00:14:12,156
+We'd love to have you back.
+
+355
+00:14:12,176 --> 00:14:13,166
+As what?
+
+356
+00:14:13,186 --> 00:14:15,117
+Our new VIP thing.
+
+357
+00:14:15,137 --> 00:14:16,503
+Does it come with a meter?
+
+358
+00:14:16,523 --> 00:14:18,595
+How much does the robot cost?
+
+359
+00:14:18,615 --> 00:14:19,457
+Basically nothing.
+
+360
+00:14:19,477 --> 00:14:19,986
+Sir.
+
+361
+00:14:20,006 --> 00:14:22,296
+It's software.
+
+362
+00:14:26,995 --> 00:14:27,487
+Sir.
+
+363
+00:14:27,507 --> 00:14:28,963
+Who made this video?
+
+364
+00:14:28,983 --> 00:14:30,375
+Basically nobody.
+
+365
+00:14:30,395 --> 00:14:31,412
+It's software.
+
+366
+00:14:31,432 --> 00:14:35,292
+The app this video was made in
+is open to the public right now,
+
+367
+00:14:35,312 --> 00:14:38,676
+at www.madeovernight.com.
+
+368
+00:14:38,696 --> 00:14:43,724
+It was a hundred forty-seven dollars a
+month, and right now it's ninety-seven.
+
+369
+00:14:43,744 --> 00:14:47,316
+Three hundred members get in,
+and two hundred already have.
+
+370
+00:14:47,336 --> 00:14:50,306
+The link is first in the description.
+

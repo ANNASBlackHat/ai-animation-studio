@@ -1,0 +1,4005 @@
+1
+00:00:00,300 --> 00:00:02,390
+
+Companies cut thousands of jobs because
+
+2
+00:00:02,390 --> 00:00:02,400
+Companies cut thousands of jobs because
+ 
+
+3
+00:00:02,400 --> 00:00:05,090
+Companies cut thousands of jobs because
+AI was supposed to be almost free. Now,
+
+4
+00:00:05,090 --> 00:00:05,100
+AI was supposed to be almost free. Now,
+ 
+
+5
+00:00:05,100 --> 00:00:06,690
+AI was supposed to be almost free. Now,
+some of them are getting the bill, and
+
+6
+00:00:06,690 --> 00:00:06,700
+some of them are getting the bill, and
+ 
+
+7
+00:00:06,700 --> 00:00:09,590
+some of them are getting the bill, and
+the AI costs more than the people did.
+
+8
+00:00:09,590 --> 00:00:09,600
+the AI costs more than the people did.
+ 
+
+9
+00:00:09,600 --> 00:00:12,290
+the AI costs more than the people did.
+>> How much does the robot cost?
+
+10
+00:00:12,290 --> 00:00:12,300
+>> How much does the robot cost?
+ 
+
+11
+00:00:12,300 --> 00:00:14,390
+>> How much does the robot cost?
+>> Basically nothing. It's software.
+
+12
+00:00:14,390 --> 00:00:14,400
+>> Basically nothing. It's software.
+ 
+
+13
+00:00:14,400 --> 00:00:17,590
+>> Basically nothing. It's software.
+>> Uber gave AI to 5,000 engineers. The
+
+14
+00:00:17,590 --> 00:00:17,600
+>> Uber gave AI to 5,000 engineers. The
+ 
+
+15
+00:00:17,600 --> 00:00:19,890
+>> Uber gave AI to 5,000 engineers. The
+whole year's AI budget was gone by
+
+16
+00:00:19,890 --> 00:00:19,900
+whole year's AI budget was gone by
+ 
+
+17
+00:00:19,900 --> 00:00:22,290
+whole year's AI budget was gone by
+April. At Nvidia, the company that makes
+
+18
+00:00:22,290 --> 00:00:22,300
+April. At Nvidia, the company that makes
+ 
+
+19
+00:00:22,300 --> 00:00:24,490
+April. At Nvidia, the company that makes
+the chips, a vice president admitted his
+
+20
+00:00:24,490 --> 00:00:24,500
+the chips, a vice president admitted his
+ 
+
+21
+00:00:24,500 --> 00:00:27,690
+the chips, a vice president admitted his
+team's AI now costs more than the team.
+
+22
+00:00:27,690 --> 00:00:27,700
+team's AI now costs more than the team.
+ 
+
+23
+00:00:27,700 --> 00:00:29,590
+team's AI now costs more than the team.
+So how did the cheapest worker in
+
+24
+00:00:29,590 --> 00:00:29,600
+So how did the cheapest worker in
+ 
+
+25
+00:00:29,600 --> 00:00:31,490
+So how did the cheapest worker in
+history end up costing more than the
+
+26
+00:00:31,490 --> 00:00:31,500
+history end up costing more than the
+ 
+
+27
+00:00:31,500 --> 00:00:33,790
+history end up costing more than the
+humans it replaced? It starts with a
+
+28
+00:00:33,790 --> 00:00:33,800
+humans it replaced? It starts with a
+ 
+
+29
+00:00:33,800 --> 00:00:39,790
+humans it replaced? It starts with a
+company bragging.
+
+30
+00:00:39,790 --> 00:00:39,800
+
+ 
+
+31
+00:00:39,800 --> 00:00:42,990
+
+In February 2024, Klarna, a Swedish
+
+32
+00:00:42,990 --> 00:00:43,000
+In February 2024, Klarna, a Swedish
+ 
+
+33
+00:00:43,000 --> 00:00:45,790
+In February 2024, Klarna, a Swedish
+payments company, goes big. It announces
+
+34
+00:00:45,790 --> 00:00:45,800
+payments company, goes big. It announces
+ 
+
+35
+00:00:45,800 --> 00:00:47,890
+payments company, goes big. It announces
+that its AI assistant now does the work
+
+36
+00:00:47,890 --> 00:00:47,900
+that its AI assistant now does the work
+ 
+
+37
+00:00:47,900 --> 00:00:50,890
+that its AI assistant now does the work
+of 700 full-time support agents. That's
+
+38
+00:00:50,890 --> 00:00:50,900
+of 700 full-time support agents. That's
+ 
+
+39
+00:00:50,900 --> 00:00:53,690
+of 700 full-time support agents. That's
+two jumbo jets of people inside one chat
+
+40
+00:00:53,690 --> 00:00:53,700
+two jumbo jets of people inside one chat
+ 
+
+41
+00:00:53,700 --> 00:00:54,390
+two jumbo jets of people inside one chat
+window.
+
+42
+00:00:54,390 --> 00:00:54,400
+window.
+ 
+
+43
+00:00:54,400 --> 00:00:57,590
+window.
+>> 700 people's work, one assistant.
+
+44
+00:00:57,590 --> 00:00:57,600
+>> 700 people's work, one assistant.
+ 
+
+45
+00:00:57,600 --> 00:00:59,090
+>> 700 people's work, one assistant.
+>> Is it as good as the people?
+
+46
+00:00:59,090 --> 00:00:59,100
+>> Is it as good as the people?
+ 
+
+47
+00:00:59,100 --> 00:01:01,290
+>> Is it as good as the people?
+>> It's cheaper. And the robot's doing that
+
+48
+00:01:01,290 --> 00:01:01,300
+>> It's cheaper. And the robot's doing that
+ 
+
+49
+00:01:01,300 --> 00:01:04,490
+>> It's cheaper. And the robot's doing that
+work came cheap. A chatbot like ChatGPT,
+
+50
+00:01:04,490 --> 00:01:04,500
+work came cheap. A chatbot like ChatGPT,
+ 
+
+51
+00:01:04,500 --> 00:01:06,490
+work came cheap. A chatbot like ChatGPT,
+which OpenAI had put online a little
+
+52
+00:01:06,490 --> 00:01:06,500
+which OpenAI had put online a little
+ 
+
+53
+00:01:06,500 --> 00:01:08,590
+which OpenAI had put online a little
+over a year before, answers like someone
+
+54
+00:01:08,590 --> 00:01:08,600
+over a year before, answers like someone
+ 
+
+55
+00:01:08,600 --> 00:01:10,690
+over a year before, answers like someone
+who has read every book on Earth. The
+
+56
+00:01:10,690 --> 00:01:10,700
+who has read every book on Earth. The
+ 
+
+57
+00:01:10,700 --> 00:01:12,990
+who has read every book on Earth. The
+paid version costs $20 a month, less
+
+58
+00:01:12,990 --> 00:01:13,000
+paid version costs $20 a month, less
+ 
+
+59
+00:01:13,000 --> 00:01:15,090
+paid version costs $20 a month, less
+than a pizza night. To a boss, that's a
+
+60
+00:01:15,090 --> 00:01:15,100
+than a pizza night. To a boss, that's a
+ 
+
+61
+00:01:15,100 --> 00:01:16,090
+than a pizza night. To a boss, that's a
+rounding error.
+
+62
+00:01:16,090 --> 00:01:16,100
+rounding error.
+ 
+
+63
+00:01:16,100 --> 00:01:18,690
+rounding error.
+>> It writes emails. It answers customers.
+
+64
+00:01:18,690 --> 00:01:18,700
+>> It writes emails. It answers customers.
+ 
+
+65
+00:01:18,700 --> 00:01:20,590
+>> It writes emails. It answers customers.
+It never asks for a raise.
+
+66
+00:01:20,590 --> 00:01:20,600
+It never asks for a raise.
+ 
+
+67
+00:01:20,600 --> 00:01:23,390
+It never asks for a raise.
+>> It also told me Abraham Lincoln invented
+
+68
+00:01:23,390 --> 00:01:23,400
+>> It also told me Abraham Lincoln invented
+ 
+
+69
+00:01:23,400 --> 00:01:24,790
+>> It also told me Abraham Lincoln invented
+the fax machine.
+
+70
+00:01:24,790 --> 00:01:24,800
+the fax machine.
+ 
+
+71
+00:01:24,800 --> 00:01:27,290
+the fax machine.
+>> Nobody's perfect. Then everyone copies
+
+72
+00:01:27,290 --> 00:01:27,300
+>> Nobody's perfect. Then everyone copies
+ 
+
+73
+00:01:27,300 --> 00:01:29,090
+>> Nobody's perfect. Then everyone copies
+the homework. Salesforce takes its
+
+74
+00:01:29,090 --> 00:01:29,100
+the homework. Salesforce takes its
+ 
+
+75
+00:01:29,100 --> 00:01:31,890
+the homework. Salesforce takes its
+support team from 9,000 people to about
+
+76
+00:01:31,890 --> 00:01:31,900
+support team from 9,000 people to about
+ 
+
+77
+00:01:31,900 --> 00:01:35,790
+support team from 9,000 people to about
+5,000. Amazon cuts 30,000 office jobs.
+
+78
+00:01:35,790 --> 00:01:35,800
+5,000. Amazon cuts 30,000 office jobs.
+ 
+
+79
+00:01:35,800 --> 00:01:37,890
+5,000. Amazon cuts 30,000 office jobs.
+Taco Bell puts a voice robot in more
+
+80
+00:01:37,890 --> 00:01:37,900
+Taco Bell puts a voice robot in more
+ 
+
+81
+00:01:37,900 --> 00:01:40,790
+Taco Bell puts a voice robot in more
+than 500 drive-throughs, and Microsoft
+
+82
+00:01:40,790 --> 00:01:40,800
+than 500 drive-throughs, and Microsoft
+ 
+
+83
+00:01:40,800 --> 00:01:43,590
+than 500 drive-throughs, and Microsoft
+cuts more than 15,000. In a year, it was
+
+84
+00:01:43,590 --> 00:01:43,600
+cuts more than 15,000. In a year, it was
+ 
+
+85
+00:01:43,600 --> 00:01:44,590
+cuts more than 15,000. In a year, it was
+doing great.
+
+86
+00:01:44,590 --> 00:01:44,600
+doing great.
+ 
+
+87
+00:01:44,600 --> 00:01:46,490
+doing great.
+>> The enigma of success.
+
+88
+00:01:46,490 --> 00:01:46,500
+>> The enigma of success.
+ 
+
+89
+00:01:46,500 --> 00:01:48,790
+>> The enigma of success.
+>> Then Dario Amodei, the boss of
+
+90
+00:01:48,790 --> 00:01:48,800
+>> Then Dario Amodei, the boss of
+ 
+
+91
+00:01:48,800 --> 00:01:51,190
+>> Then Dario Amodei, the boss of
+Anthropic, warns that AI could wipe out
+
+92
+00:01:51,190 --> 00:01:51,200
+Anthropic, warns that AI could wipe out
+ 
+
+93
+00:01:51,200 --> 00:01:53,790
+Anthropic, warns that AI could wipe out
+half of all entry-level office jobs
+
+94
+00:01:53,790 --> 00:01:53,800
+half of all entry-level office jobs
+ 
+
+95
+00:01:53,800 --> 00:01:55,290
+half of all entry-level office jobs
+within 5 years.
+
+96
+00:01:55,290 --> 00:01:55,300
+within 5 years.
+ 
+
+97
+00:01:55,300 --> 00:01:57,290
+within 5 years.
+>> Half the entry-level jobs?
+
+98
+00:01:57,290 --> 00:01:57,300
+>> Half the entry-level jobs?
+ 
+
+99
+00:01:57,300 --> 00:01:58,990
+>> Half the entry-level jobs?
+>> Sir, that's a warning.
+
+100
+00:01:58,990 --> 00:01:59,000
+>> Sir, that's a warning.
+ 
+
+101
+00:01:59,000 --> 00:02:00,782
+>> Sir, that's a warning.
+>> That's a plan. Denise,
+
+102
+00:02:00,782 --> 00:02:00,792
+>> That's a plan. Denise,
+ 
+
+103
+00:02:00,792 --> 00:02:03,182
+>> That's a plan. Denise,
+>> the robot will take it from here.
+
+104
+00:02:03,182 --> 00:02:03,192
+>> the robot will take it from here.
+ 
+
+105
+00:02:03,192 --> 00:02:04,982
+>> the robot will take it from here.
+>> Does the robot know where the refund
+
+106
+00:02:04,982 --> 00:02:04,992
+>> Does the robot know where the refund
+ 
+
+107
+00:02:04,992 --> 00:02:05,782
+>> Does the robot know where the refund
+button is?
+
+108
+00:02:05,782 --> 00:02:05,792
+button is?
+ 
+
+109
+00:02:05,792 --> 00:02:07,682
+button is?
+>> It'll learn. But months earlier,
+
+110
+00:02:07,682 --> 00:02:07,692
+>> It'll learn. But months earlier,
+ 
+
+111
+00:02:07,692 --> 00:02:09,982
+>> It'll learn. But months earlier,
+something small had happened and almost
+
+112
+00:02:09,982 --> 00:02:09,992
+something small had happened and almost
+ 
+
+113
+00:02:09,992 --> 00:02:12,882
+something small had happened and almost
+nobody noticed. OpenAI's boss, Sam
+
+114
+00:02:12,882 --> 00:02:12,892
+nobody noticed. OpenAI's boss, Sam
+ 
+
+115
+00:02:12,892 --> 00:02:15,882
+nobody noticed. OpenAI's boss, Sam
+Altman, launched a premium plan, ChatGPT
+
+116
+00:02:15,882 --> 00:02:15,892
+Altman, launched a premium plan, ChatGPT
+ 
+
+117
+00:02:15,892 --> 00:02:19,482
+Altman, launched a premium plan, ChatGPT
+Plus, at $200 a month, 10 times the
+
+118
+00:02:19,482 --> 00:02:19,492
+Plus, at $200 a month, 10 times the
+ 
+
+119
+00:02:19,492 --> 00:02:20,482
+Plus, at $200 a month, 10 times the
+normal price.
+
+120
+00:02:20,482 --> 00:02:20,492
+normal price.
+ 
+
+121
+00:02:20,492 --> 00:02:23,582
+normal price.
+>> $200 a month? Who picked that?
+
+122
+00:02:23,582 --> 00:02:23,592
+>> $200 a month? Who picked that?
+ 
+
+123
+00:02:23,592 --> 00:02:24,282
+>> $200 a month? Who picked that?
+>> I did.
+
+124
+00:02:24,282 --> 00:02:24,292
+>> I did.
+ 
+
+125
+00:02:24,292 --> 00:02:26,082
+>> I did.
+>> A month later, he admitted they were
+
+126
+00:02:26,082 --> 00:02:26,092
+>> A month later, he admitted they were
+ 
+
+127
+00:02:26,092 --> 00:02:27,382
+>> A month later, he admitted they were
+losing money on it.
+
+128
+00:02:27,382 --> 00:02:27,392
+losing money on it.
+ 
+
+129
+00:02:27,392 --> 00:02:28,982
+losing money on it.
+>> People use it much more than we
+
+130
+00:02:28,982 --> 00:02:28,992
+>> People use it much more than we
+ 
+
+131
+00:02:28,992 --> 00:02:29,782
+>> People use it much more than we
+expected.
+
+132
+00:02:29,782 --> 00:02:29,792
+expected.
+ 
+
+133
+00:02:29,792 --> 00:02:31,782
+expected.
+>> Picture an all-you-can-eat buffet.
+
+134
+00:02:31,782 --> 00:02:31,792
+>> Picture an all-you-can-eat buffet.
+ 
+
+135
+00:02:31,792 --> 00:02:33,582
+>> Picture an all-you-can-eat buffet.
+>> Everyone pays the same. Most people eat
+
+136
+00:02:33,582 --> 00:02:33,592
+>> Everyone pays the same. Most people eat
+ 
+
+137
+00:02:33,592 --> 00:02:35,382
+>> Everyone pays the same. Most people eat
+one plate. That's how we make money.
+
+138
+00:02:35,382 --> 00:02:35,392
+one plate. That's how we make money.
+ 
+
+139
+00:02:35,392 --> 00:02:37,082
+one plate. That's how we make money.
+>> Hi, plate 40, please.
+
+140
+00:02:37,082 --> 00:02:37,092
+>> Hi, plate 40, please.
+ 
+
+141
+00:02:37,092 --> 00:02:38,582
+>> Hi, plate 40, please.
+>> And that's how we don't.
+
+142
+00:02:38,582 --> 00:02:38,592
+>> And that's how we don't.
+ 
+
+143
+00:02:38,592 --> 00:02:40,582
+>> And that's how we don't.
+>> For now, the AI companies eat the
+
+144
+00:02:40,582 --> 00:02:40,592
+>> For now, the AI companies eat the
+ 
+
+145
+00:02:40,592 --> 00:02:42,482
+>> For now, the AI companies eat the
+difference and their investors pick up
+
+146
+00:02:42,482 --> 00:02:42,492
+difference and their investors pick up
+ 
+
+147
+00:02:42,492 --> 00:02:44,982
+difference and their investors pick up
+the tab. But sooner or later, somebody
+
+148
+00:02:44,982 --> 00:02:44,992
+the tab. But sooner or later, somebody
+ 
+
+149
+00:02:44,992 --> 00:02:48,682
+the tab. But sooner or later, somebody
+pays for plate 40.
+
+150
+00:02:48,682 --> 00:02:48,692
+
+ 
+
+151
+00:02:48,692 --> 00:02:50,482
+
+To see where the money went, you need
+
+152
+00:02:50,482 --> 00:02:50,492
+To see where the money went, you need
+ 
+
+153
+00:02:50,492 --> 00:02:53,882
+To see where the money went, you need
+one word, token. AI doesn't read words.
+
+154
+00:02:53,882 --> 00:02:53,892
+one word, token. AI doesn't read words.
+ 
+
+155
+00:02:53,892 --> 00:02:55,782
+one word, token. AI doesn't read words.
+It reads little chunks of them called
+
+156
+00:02:55,782 --> 00:02:55,792
+It reads little chunks of them called
+ 
+
+157
+00:02:55,792 --> 00:03:00,182
+It reads little chunks of them called
+tokens. 1,000 tokens is about 750 words,
+
+158
+00:03:00,182 --> 00:03:00,192
+tokens. 1,000 tokens is about 750 words,
+ 
+
+159
+00:03:00,192 --> 00:03:02,282
+tokens. 1,000 tokens is about 750 words,
+roughly a page and a half. Every token
+
+160
+00:03:02,282 --> 00:03:02,292
+roughly a page and a half. Every token
+ 
+
+161
+00:03:02,292 --> 00:03:04,882
+roughly a page and a half. Every token
+it reads or writes costs a sliver of
+
+162
+00:03:04,882 --> 00:03:04,892
+it reads or writes costs a sliver of
+ 
+
+163
+00:03:04,892 --> 00:03:07,082
+it reads or writes costs a sliver of
+money. It's a taxi meter that ticks per
+
+164
+00:03:07,082 --> 00:03:07,092
+money. It's a taxi meter that ticks per
+ 
+
+165
+00:03:07,092 --> 00:03:08,282
+money. It's a taxi meter that ticks per
+word.
+
+166
+00:03:08,282 --> 00:03:08,292
+word.
+ 
+
+167
+00:03:08,292 --> 00:03:10,582
+word.
+>> Hello. That's reading. Replying is
+
+168
+00:03:10,582 --> 00:03:10,592
+>> Hello. That's reading. Replying is
+ 
+
+169
+00:03:10,592 --> 00:03:11,182
+>> Hello. That's reading. Replying is
+extra.
+
+170
+00:03:11,182 --> 00:03:11,192
+extra.
+ 
+
+171
+00:03:11,192 --> 00:03:12,782
+extra.
+>> I said hello.
+
+172
+00:03:12,782 --> 00:03:12,792
+>> I said hello.
+ 
+
+173
+00:03:12,792 --> 00:03:14,782
+>> I said hello.
+>> Here's the strange part. The price of
+
+174
+00:03:14,782 --> 00:03:14,792
+>> Here's the strange part. The price of
+ 
+
+175
+00:03:14,792 --> 00:03:17,882
+>> Here's the strange part. The price of
+one token has fallen by more than 90%
+
+176
+00:03:17,882 --> 00:03:17,892
+one token has fallen by more than 90%
+ 
+
+177
+00:03:17,892 --> 00:03:21,082
+one token has fallen by more than 90%
+since 2023, like a $10 lunch dropping
+
+178
+00:03:21,082 --> 00:03:21,092
+since 2023, like a $10 lunch dropping
+ 
+
+179
+00:03:21,092 --> 00:03:23,382
+since 2023, like a $10 lunch dropping
+under a dollar. Yet since late last
+
+180
+00:03:23,382 --> 00:03:23,392
+under a dollar. Yet since late last
+ 
+
+181
+00:03:23,392 --> 00:03:25,782
+under a dollar. Yet since late last
+year, total spending on these models has
+
+182
+00:03:25,782 --> 00:03:25,792
+year, total spending on these models has
+ 
+
+183
+00:03:25,792 --> 00:03:26,382
+year, total spending on these models has
+doubled.
+
+184
+00:03:26,382 --> 00:03:26,392
+doubled.
+ 
+
+185
+00:03:26,392 --> 00:03:29,882
+doubled.
+>> The price fell 90% and the bill doubled?
+
+186
+00:03:29,882 --> 00:03:29,892
+>> The price fell 90% and the bill doubled?
+ 
+
+187
+00:03:29,892 --> 00:03:31,282
+>> The price fell 90% and the bill doubled?
+>> That's impossible.
+
+188
+00:03:31,282 --> 00:03:31,292
+>> That's impossible.
+ 
+
+189
+00:03:31,292 --> 00:03:33,382
+>> That's impossible.
+>> When your phone data got cheap, did your
+
+190
+00:03:33,382 --> 00:03:33,392
+>> When your phone data got cheap, did your
+ 
+
+191
+00:03:33,392 --> 00:03:34,382
+>> When your phone data got cheap, did your
+bill go down?
+
+192
+00:03:34,382 --> 00:03:34,392
+bill go down?
+ 
+
+193
+00:03:34,392 --> 00:03:37,382
+bill go down?
+>> No. I started streaming everything.
+
+194
+00:03:37,382 --> 00:03:37,392
+>> No. I started streaming everything.
+ 
+
+195
+00:03:37,392 --> 00:03:39,482
+>> No. I started streaming everything.
+>> So did the robot, and the robot was
+
+196
+00:03:39,482 --> 00:03:39,492
+>> So did the robot, and the robot was
+ 
+
+197
+00:03:39,492 --> 00:03:42,182
+>> So did the robot, and the robot was
+about to get a lot hungrier. Agents are
+
+198
+00:03:42,182 --> 00:03:42,192
+about to get a lot hungrier. Agents are
+ 
+
+199
+00:03:42,192 --> 00:03:45,082
+about to get a lot hungrier. Agents are
+the big eaters. A chatbot answers once
+
+200
+00:03:45,082 --> 00:03:45,092
+the big eaters. A chatbot answers once
+ 
+
+201
+00:03:45,092 --> 00:03:47,982
+the big eaters. A chatbot answers once
+and stops. An agent gets a whole job and
+
+202
+00:03:47,982 --> 00:03:47,992
+and stops. An agent gets a whole job and
+ 
+
+203
+00:03:47,992 --> 00:03:49,782
+and stops. An agent gets a whole job and
+works alone until it's done.
+
+204
+00:03:49,782 --> 00:03:49,792
+works alone until it's done.
+ 
+
+205
+00:03:49,792 --> 00:03:51,682
+works alone until it's done.
+>> Fix the typo on the homepage.
+
+206
+00:03:51,682 --> 00:03:51,692
+>> Fix the typo on the homepage.
+ 
+
+207
+00:03:51,692 --> 00:03:54,182
+>> Fix the typo on the homepage.
+>> On it. First, I'll open every file we
+
+208
+00:03:54,182 --> 00:03:54,192
+>> On it. First, I'll open every file we
+ 
+
+209
+00:03:54,192 --> 00:03:54,482
+>> On it. First, I'll open every file we
+own.
+
+210
+00:03:54,482 --> 00:03:54,492
+own.
+ 
+
+211
+00:03:54,492 --> 00:03:55,482
+own.
+>> It's one letter.
+
+212
+00:03:55,482 --> 00:03:55,492
+>> It's one letter.
+ 
+
+213
+00:03:55,492 --> 00:03:57,982
+>> It's one letter.
+>> Reading, thinking, trying a fix. Oops,
+
+214
+00:03:57,982 --> 00:03:57,992
+>> Reading, thinking, trying a fix. Oops,
+ 
+
+215
+00:03:57,992 --> 00:03:59,682
+>> Reading, thinking, trying a fix. Oops,
+that broke something. Trying again.
+
+216
+00:03:59,682 --> 00:03:59,692
+that broke something. Trying again.
+ 
+
+217
+00:03:59,692 --> 00:04:01,882
+that broke something. Trying again.
+>> Is the thinking free at least?
+
+218
+00:04:01,882 --> 00:04:01,892
+>> Is the thinking free at least?
+ 
+
+219
+00:04:01,892 --> 00:04:02,884
+>> Is the thinking free at least?
+>> Nope. I bill
+
+220
+00:04:02,884 --> 00:04:02,894
+>> Nope. I bill
+ 
+
+221
+00:04:02,894 --> 00:04:03,784
+>> Nope. I bill
+>> for that too.
+
+222
+00:04:03,784 --> 00:04:03,794
+>> for that too.
+ 
+
+223
+00:04:03,794 --> 00:04:06,084
+>> for that too.
+>> That part is real. Before it answers, a
+
+224
+00:04:06,084 --> 00:04:06,094
+>> That part is real. Before it answers, a
+ 
+
+225
+00:04:06,094 --> 00:04:08,284
+>> That part is real. Before it answers, a
+modern AI talks to itself, and that
+
+226
+00:04:08,284 --> 00:04:08,294
+modern AI talks to itself, and that
+ 
+
+227
+00:04:08,294 --> 00:04:10,584
+modern AI talks to itself, and that
+private muttering can run to tens of
+
+228
+00:04:10,584 --> 00:04:10,594
+private muttering can run to tens of
+ 
+
+229
+00:04:10,594 --> 00:04:13,284
+private muttering can run to tens of
+thousands of tokens for one request. Put
+
+230
+00:04:13,284 --> 00:04:13,294
+thousands of tokens for one request. Put
+ 
+
+231
+00:04:13,294 --> 00:04:15,384
+thousands of tokens for one request. Put
+agents in a team where each one plans
+
+232
+00:04:15,384 --> 00:04:15,394
+agents in a team where each one plans
+ 
+
+233
+00:04:15,394 --> 00:04:17,484
+agents in a team where each one plans
+before it acts, and they can burn about
+
+234
+00:04:17,484 --> 00:04:17,494
+before it acts, and they can burn about
+ 
+
+235
+00:04:17,494 --> 00:04:18,784
+before it acts, and they can burn about
+seven times as many.
+
+236
+00:04:18,784 --> 00:04:18,794
+seven times as many.
+ 
+
+237
+00:04:18,794 --> 00:04:20,084
+seven times as many.
+>> Quick sync, everyone.
+
+238
+00:04:20,084 --> 00:04:20,094
+>> Quick sync, everyone.
+ 
+
+239
+00:04:20,094 --> 00:04:22,084
+>> Quick sync, everyone.
+>> Oh no, they have meetings.
+
+240
+00:04:22,084 --> 00:04:22,094
+>> Oh no, they have meetings.
+ 
+
+241
+00:04:22,094 --> 00:04:24,584
+>> Oh no, they have meetings.
+>> To be fair, the typical user is still
+
+242
+00:04:24,584 --> 00:04:24,594
+>> To be fair, the typical user is still
+ 
+
+243
+00:04:24,594 --> 00:04:26,584
+>> To be fair, the typical user is still
+cheap, and Thropic says the average
+
+244
+00:04:26,584 --> 00:04:26,594
+cheap, and Thropic says the average
+ 
+
+245
+00:04:26,594 --> 00:04:28,984
+cheap, and Thropic says the average
+person on its coding tool, Claude Code,
+
+246
+00:04:28,984 --> 00:04:28,994
+person on its coding tool, Claude Code,
+ 
+
+247
+00:04:28,994 --> 00:04:31,884
+person on its coding tool, Claude Code,
+costs about $13 for each day they use
+
+248
+00:04:31,884 --> 00:04:31,894
+costs about $13 for each day they use
+ 
+
+249
+00:04:31,894 --> 00:04:33,484
+costs about $13 for each day they use
+it. A sandwich and a coffee.
+
+250
+00:04:33,484 --> 00:04:33,494
+it. A sandwich and a coffee.
+ 
+
+251
+00:04:33,494 --> 00:04:36,084
+it. A sandwich and a coffee.
+>> So the average user is cheap.
+
+252
+00:04:36,084 --> 00:04:36,094
+>> So the average user is cheap.
+ 
+
+253
+00:04:36,094 --> 00:04:38,484
+>> So the average user is cheap.
+>> Great, then nobody be average.
+
+254
+00:04:38,484 --> 00:04:38,494
+>> Great, then nobody be average.
+ 
+
+255
+00:04:38,494 --> 00:04:41,084
+>> Great, then nobody be average.
+>> Uber found out what happens when nobody
+
+256
+00:04:41,084 --> 00:04:41,094
+>> Uber found out what happens when nobody
+ 
+
+257
+00:04:41,094 --> 00:04:44,384
+>> Uber found out what happens when nobody
+is average.
+
+258
+00:04:44,384 --> 00:04:44,394
+
+ 
+
+259
+00:04:44,394 --> 00:04:46,884
+
+>> How's the AI coding budget for the year?
+
+260
+00:04:46,884 --> 00:04:46,894
+>> How's the AI coding budget for the year?
+ 
+
+261
+00:04:46,894 --> 00:04:47,584
+>> How's the AI coding budget for the year?
+>> Gone.
+
+262
+00:04:47,584 --> 00:04:47,594
+>> Gone.
+ 
+
+263
+00:04:47,594 --> 00:04:50,084
+>> Gone.
+>> The year's budget? It's a coding tool.
+
+264
+00:04:50,084 --> 00:04:50,094
+>> The year's budget? It's a coding tool.
+ 
+
+265
+00:04:50,094 --> 00:04:51,684
+>> The year's budget? It's a coding tool.
+How do you spend a year of it?
+
+266
+00:04:51,684 --> 00:04:51,694
+How do you spend a year of it?
+ 
+
+267
+00:04:51,694 --> 00:04:54,284
+How do you spend a year of it?
+>> You give it to 5,000 engineers who love
+
+268
+00:04:54,284 --> 00:04:54,294
+>> You give it to 5,000 engineers who love
+ 
+
+269
+00:04:54,294 --> 00:04:56,784
+>> You give it to 5,000 engineers who love
+it. Some of them were running $2,000 a
+
+270
+00:04:56,784 --> 00:04:56,794
+it. Some of them were running $2,000 a
+ 
+
+271
+00:04:56,794 --> 00:04:57,984
+it. Some of them were running $2,000 a
+month each.
+
+272
+00:04:57,984 --> 00:04:57,994
+month each.
+ 
+
+273
+00:04:57,994 --> 00:04:58,984
+month each.
+>> It's April.
+
+274
+00:04:58,984 --> 00:04:58,994
+>> It's April.
+ 
+
+275
+00:04:58,994 --> 00:05:00,584
+>> It's April.
+>> How's our AI budget looking?
+
+276
+00:05:00,584 --> 00:05:00,594
+>> How's our AI budget looking?
+ 
+
+277
+00:05:00,594 --> 00:05:02,884
+>> How's our AI budget looking?
+>> Don't ask. That same month, over at
+
+278
+00:05:02,884 --> 00:05:02,894
+>> Don't ask. That same month, over at
+ 
+
+279
+00:05:02,894 --> 00:05:05,284
+>> Don't ask. That same month, over at
+Nvidia, Brian Catanzaro made his
+
+280
+00:05:05,284 --> 00:05:05,294
+Nvidia, Brian Catanzaro made his
+ 
+
+281
+00:05:05,294 --> 00:05:07,384
+Nvidia, Brian Catanzaro made his
+confession, the shovel seller, admitting
+
+282
+00:05:07,384 --> 00:05:07,394
+confession, the shovel seller, admitting
+ 
+
+283
+00:05:07,394 --> 00:05:09,384
+confession, the shovel seller, admitting
+the shovels now cost more than the
+
+284
+00:05:09,384 --> 00:05:09,394
+the shovels now cost more than the
+ 
+
+285
+00:05:09,394 --> 00:05:09,984
+the shovels now cost more than the
+diggers.
+
+286
+00:05:09,984 --> 00:05:09,994
+diggers.
+ 
+
+287
+00:05:09,994 --> 00:05:12,784
+diggers.
+>> For my team, the cost of compute is far
+
+288
+00:05:12,784 --> 00:05:12,794
+>> For my team, the cost of compute is far
+ 
+
+289
+00:05:12,794 --> 00:05:14,584
+>> For my team, the cost of compute is far
+beyond the costs of the employees.
+
+290
+00:05:14,584 --> 00:05:14,594
+beyond the costs of the employees.
+ 
+
+291
+00:05:14,594 --> 00:05:16,884
+beyond the costs of the employees.
+>> This was the moment the whole AI for
+
+292
+00:05:16,884 --> 00:05:16,894
+>> This was the moment the whole AI for
+ 
+
+293
+00:05:16,894 --> 00:05:18,784
+>> This was the moment the whole AI for
+everything plan could have ended. In
+
+294
+00:05:18,784 --> 00:05:18,794
+everything plan could have ended. In
+ 
+
+295
+00:05:18,794 --> 00:05:21,284
+everything plan could have ended. In
+May, Uber's chief operating officer was
+
+296
+00:05:21,284 --> 00:05:21,294
+May, Uber's chief operating officer was
+ 
+
+297
+00:05:21,294 --> 00:05:23,584
+May, Uber's chief operating officer was
+asked whether all this AI was turning
+
+298
+00:05:23,584 --> 00:05:23,594
+asked whether all this AI was turning
+ 
+
+299
+00:05:23,594 --> 00:05:25,084
+asked whether all this AI was turning
+into new features yet.
+
+300
+00:05:25,084 --> 00:05:25,094
+into new features yet.
+ 
+
+301
+00:05:25,094 --> 00:05:27,184
+into new features yet.
+>> That link is not there yet.
+
+302
+00:05:27,184 --> 00:05:27,194
+>> That link is not there yet.
+ 
+
+303
+00:05:27,194 --> 00:05:30,384
+>> That link is not there yet.
+>> So did Uber stop? No. In June, it put a
+
+304
+00:05:30,384 --> 00:05:30,394
+>> So did Uber stop? No. In June, it put a
+ 
+
+305
+00:05:30,394 --> 00:05:33,684
+>> So did Uber stop? No. In June, it put a
+ceiling on it, $1,500 per engineer per
+
+306
+00:05:33,684 --> 00:05:33,694
+ceiling on it, $1,500 per engineer per
+ 
+
+307
+00:05:33,694 --> 00:05:34,984
+ceiling on it, $1,500 per engineer per
+tool per month.
+
+308
+00:05:34,984 --> 00:05:34,994
+tool per month.
+ 
+
+309
+00:05:34,994 --> 00:05:39,084
+tool per month.
+>> $1,500 a month is 18,000 a year.
+
+310
+00:05:39,084 --> 00:05:39,094
+>> $1,500 a month is 18,000 a year.
+ 
+
+311
+00:05:39,094 --> 00:05:40,484
+>> $1,500 a month is 18,000 a year.
+>> For a robot? Fine.
+
+312
+00:05:40,484 --> 00:05:40,494
+>> For a robot? Fine.
+ 
+
+313
+00:05:40,494 --> 00:05:42,984
+>> For a robot? Fine.
+>> A full-time worker on minimum wage makes
+
+314
+00:05:42,984 --> 00:05:42,994
+>> A full-time worker on minimum wage makes
+ 
+
+315
+00:05:42,994 --> 00:05:44,684
+>> A full-time worker on minimum wage makes
+about 15,000.
+
+316
+00:05:44,684 --> 00:05:44,694
+about 15,000.
+ 
+
+317
+00:05:44,694 --> 00:05:46,384
+about 15,000.
+>> So the robot's cap is bigger than a
+
+318
+00:05:46,384 --> 00:05:46,394
+>> So the robot's cap is bigger than a
+ 
+
+319
+00:05:46,394 --> 00:05:48,084
+>> So the robot's cap is bigger than a
+paycheck.
+
+320
+00:05:48,084 --> 00:05:48,094
+paycheck.
+ 
+
+321
+00:05:48,094 --> 00:05:52,284
+paycheck.
+>> Robots, expensive. People, expensive. I
+
+322
+00:05:52,284 --> 00:05:52,294
+>> Robots, expensive. People, expensive. I
+ 
+
+323
+00:05:52,294 --> 00:05:53,784
+>> Robots, expensive. People, expensive. I
+need a new way to make money.
+
+324
+00:05:53,784 --> 00:05:53,794
+need a new way to make money.
+ 
+
+325
+00:05:53,794 --> 00:05:55,784
+need a new way to make money.
+>> Funny you say that. You've been watching
+
+326
+00:05:55,784 --> 00:05:55,794
+>> Funny you say that. You've been watching
+ 
+
+327
+00:05:55,794 --> 00:05:57,284
+>> Funny you say that. You've been watching
+one for 6 minutes.
+
+328
+00:05:57,284 --> 00:05:57,294
+one for 6 minutes.
+ 
+
+329
+00:05:57,294 --> 00:05:58,484
+one for 6 minutes.
+>> The cartoon?
+
+330
+00:05:58,484 --> 00:05:58,494
+>> The cartoon?
+ 
+
+331
+00:05:58,494 --> 00:06:01,484
+>> The cartoon?
+>> This video, the script, the voices, the
+
+332
+00:06:01,484 --> 00:06:01,494
+>> This video, the script, the voices, the
+ 
+
+333
+00:06:01,494 --> 00:06:03,884
+>> This video, the script, the voices, the
+robot, every shot, and every sound
+
+334
+00:06:03,884 --> 00:06:03,894
+robot, every shot, and every sound
+ 
+
+335
+00:06:03,894 --> 00:06:06,785
+robot, every shot, and every sound
+effect from a topic to a finished 4k
+
+336
+00:06:06,785 --> 00:06:06,795
+effect from a topic to a finished 4k
+ 
+
+337
+00:06:06,795 --> 00:06:08,885
+effect from a topic to a finished 4k
+film. We make every video on this
+
+338
+00:06:08,885 --> 00:06:08,895
+film. We make every video on this
+ 
+
+339
+00:06:08,895 --> 00:06:11,285
+film. We make every video on this
+channel with a studio called overnight
+
+340
+00:06:11,285 --> 00:06:11,295
+channel with a studio called overnight
+ 
+
+341
+00:06:11,295 --> 00:06:13,085
+channel with a studio called overnight
+and they've opened the app they used to
+
+342
+00:06:13,085 --> 00:06:13,095
+and they've opened the app they used to
+ 
+
+343
+00:06:13,095 --> 00:06:15,585
+and they've opened the app they used to
+the public. You give it an idea, your
+
+344
+00:06:15,585 --> 00:06:15,595
+the public. You give it an idea, your
+ 
+
+345
+00:06:15,595 --> 00:06:18,085
+the public. You give it an idea, your
+own Claude researches it, writes it,
+
+346
+00:06:18,085 --> 00:06:18,095
+own Claude researches it, writes it,
+ 
+
+347
+00:06:18,095 --> 00:06:20,785
+own Claude researches it, writes it,
+voices it, builds every shot and mixes
+
+348
+00:06:20,785 --> 00:06:20,795
+voices it, builds every shot and mixes
+ 
+
+349
+00:06:20,795 --> 00:06:23,485
+voices it, builds every shot and mixes
+the sound on your own Mac or PC.
+
+350
+00:06:23,485 --> 00:06:23,495
+the sound on your own Mac or PC.
+ 
+
+351
+00:06:23,495 --> 00:06:27,185
+the sound on your own Mac or PC.
+>> So I could make this myself at this
+
+352
+00:06:27,185 --> 00:06:27,195
+>> So I could make this myself at this
+ 
+
+353
+00:06:27,195 --> 00:06:27,985
+>> So I could make this myself at this
+quality?
+
+354
+00:06:27,985 --> 00:06:27,995
+quality?
+ 
+
+355
+00:06:27,995 --> 00:06:28,685
+quality?
+>> Yes.
+
+356
+00:06:28,685 --> 00:06:28,695
+>> Yes.
+ 
+
+357
+00:06:28,695 --> 00:06:29,785
+>> Yes.
+>> With the charts?
+
+358
+00:06:29,785 --> 00:06:29,795
+>> With the charts?
+ 
+
+359
+00:06:29,795 --> 00:06:30,485
+>> With the charts?
+>> Yes.
+
+360
+00:06:30,485 --> 00:06:30,495
+>> Yes.
+ 
+
+361
+00:06:30,495 --> 00:06:31,485
+>> Yes.
+>> And the robot?
+
+362
+00:06:31,485 --> 00:06:31,495
+>> And the robot?
+ 
+
+363
+00:06:31,495 --> 00:06:33,685
+>> And the robot?
+>> And the robot. There are more than 20
+
+364
+00:06:33,685 --> 00:06:33,695
+>> And the robot. There are more than 20
+ 
+
+365
+00:06:33,695 --> 00:06:35,785
+>> And the robot. There are more than 20
+styles in it. Money stories like this
+
+366
+00:06:35,785 --> 00:06:35,795
+styles in it. Money stories like this
+ 
+
+367
+00:06:35,795 --> 00:06:38,885
+styles in it. Money stories like this
+one, 3D news documentaries, history on
+
+368
+00:06:38,885 --> 00:06:38,895
+one, 3D news documentaries, history on
+ 
+
+369
+00:06:38,895 --> 00:06:41,785
+one, 3D news documentaries, history on
+painted maps, Minecraft shorts. It was
+
+370
+00:06:41,785 --> 00:06:41,795
+painted maps, Minecraft shorts. It was
+ 
+
+371
+00:06:41,795 --> 00:06:46,385
+painted maps, Minecraft shorts. It was
+$147 a month and right now it's 97. The
+
+372
+00:06:46,385 --> 00:06:46,395
+$147 a month and right now it's 97. The
+ 
+
+373
+00:06:46,395 --> 00:06:48,785
+$147 a month and right now it's 97. The
+price goes up as more people join.
+
+374
+00:06:48,785 --> 00:06:48,795
+price goes up as more people join.
+ 
+
+375
+00:06:48,795 --> 00:06:51,085
+price goes up as more people join.
+Whatever you join at stays yours.
+
+376
+00:06:51,085 --> 00:06:51,095
+Whatever you join at stays yours.
+ 
+
+377
+00:06:51,095 --> 00:06:54,685
+Whatever you join at stays yours.
+Overnight only takes 300 members and 200
+
+378
+00:06:54,685 --> 00:06:54,695
+Overnight only takes 300 members and 200
+ 
+
+379
+00:06:54,695 --> 00:06:56,685
+Overnight only takes 300 members and 200
+are already in. Nobody wants the
+
+380
+00:06:56,685 --> 00:06:56,695
+are already in. Nobody wants the
+ 
+
+381
+00:06:56,695 --> 00:06:59,185
+are already in. Nobody wants the
+internet flooded with these.
+
+382
+00:06:59,185 --> 00:06:59,195
+internet flooded with these.
+ 
+
+383
+00:06:59,195 --> 00:07:00,685
+internet flooded with these.
+>> 100 left. Got it.
+
+384
+00:07:00,685 --> 00:07:00,695
+>> 100 left. Got it.
+ 
+
+385
+00:07:00,695 --> 00:07:03,785
+>> 100 left. Got it.
+>> Make 14 videos in your first 30 days. If
+
+386
+00:07:03,785 --> 00:07:03,795
+>> Make 14 videos in your first 30 days. If
+ 
+
+387
+00:07:03,795 --> 00:07:05,385
+>> Make 14 videos in your first 30 days. If
+you're not happy with them, you get your
+
+388
+00:07:05,385 --> 00:07:05,395
+you're not happy with them, you get your
+ 
+
+389
+00:07:05,395 --> 00:07:10,085
+you're not happy with them, you get your
+first month back. www.madeovernight.com.
+
+390
+00:07:10,085 --> 00:07:10,095
+
+ 
+
+391
+00:07:10,095 --> 00:07:12,285
+
+It's on screen and it's the first link
+
+392
+00:07:12,285 --> 00:07:12,295
+It's on screen and it's the first link
+ 
+
+393
+00:07:12,295 --> 00:07:14,685
+It's on screen and it's the first link
+in the description. Now back to Uber.
+
+394
+00:07:14,685 --> 00:07:14,695
+in the description. Now back to Uber.
+ 
+
+395
+00:07:14,695 --> 00:07:16,585
+in the description. Now back to Uber.
+The robot's cap is bigger than a
+
+396
+00:07:16,585 --> 00:07:16,595
+The robot's cap is bigger than a
+ 
+
+397
+00:07:16,595 --> 00:07:18,985
+The robot's cap is bigger than a
+paycheck and the habit that got it there
+
+398
+00:07:18,985 --> 00:07:18,995
+paycheck and the habit that got it there
+ 
+
+399
+00:07:18,995 --> 00:07:23,085
+paycheck and the habit that got it there
+has a name.
+
+400
+00:07:23,085 --> 00:07:23,095
+
+ 
+
+401
+00:07:23,095 --> 00:07:24,985
+
+So why was everyone burning at that
+
+402
+00:07:24,985 --> 00:07:24,995
+So why was everyone burning at that
+ 
+
+403
+00:07:24,995 --> 00:07:27,485
+So why was everyone burning at that
+fast? Go back to March when Jensen
+
+404
+00:07:27,485 --> 00:07:27,495
+fast? Go back to March when Jensen
+ 
+
+405
+00:07:27,495 --> 00:07:29,385
+fast? Go back to March when Jensen
+Huang, Nvidia's boss in the leather
+
+406
+00:07:29,385 --> 00:07:29,395
+Huang, Nvidia's boss in the leather
+ 
+
+407
+00:07:29,395 --> 00:07:31,585
+Huang, Nvidia's boss in the leather
+jacket, went on a podcast and said the
+
+408
+00:07:31,585 --> 00:07:31,595
+jacket, went on a podcast and said the
+ 
+
+409
+00:07:31,595 --> 00:07:33,585
+jacket, went on a podcast and said the
+quiet part into a microphone.
+
+410
+00:07:33,585 --> 00:07:33,595
+quiet part into a microphone.
+ 
+
+411
+00:07:33,595 --> 00:07:36,885
+quiet part into a microphone.
+>> Say an engineer earns 500,000 a year and
+
+412
+00:07:36,885 --> 00:07:36,895
+>> Say an engineer earns 500,000 a year and
+ 
+
+413
+00:07:36,895 --> 00:07:39,185
+>> Say an engineer earns 500,000 a year and
+spends 5,000 on tokens.
+
+414
+00:07:39,185 --> 00:07:39,195
+spends 5,000 on tokens.
+ 
+
+415
+00:07:39,195 --> 00:07:40,685
+spends 5,000 on tokens.
+>> I will go ape.
+
+416
+00:07:40,685 --> 00:07:40,695
+>> I will go ape.
+ 
+
+417
+00:07:40,695 --> 00:07:42,285
+>> I will go ape.
+>> And if he spends less than half his
+
+418
+00:07:42,285 --> 00:07:42,295
+>> And if he spends less than half his
+ 
+
+419
+00:07:42,295 --> 00:07:42,985
+>> And if he spends less than half his
+salary?
+
+420
+00:07:42,985 --> 00:07:42,995
+salary?
+ 
+
+421
+00:07:42,995 --> 00:07:44,485
+salary?
+>> Deeply alarmed.
+
+422
+00:07:44,485 --> 00:07:44,495
+>> Deeply alarmed.
+ 
+
+423
+00:07:44,495 --> 00:07:47,785
+>> Deeply alarmed.
+>> So is Nvidia spending $2 billion a year
+
+424
+00:07:47,785 --> 00:07:47,795
+>> So is Nvidia spending $2 billion a year
+ 
+
+425
+00:07:47,795 --> 00:07:48,785
+>> So is Nvidia spending $2 billion a year
+on tokens?
+
+426
+00:07:48,785 --> 00:07:48,795
+on tokens?
+ 
+
+427
+00:07:48,795 --> 00:07:49,985
+on tokens?
+>> We're trying to.
+
+428
+00:07:49,985 --> 00:07:49,995
+>> We're trying to.
+ 
+
+429
+00:07:49,995 --> 00:07:52,385
+>> We're trying to.
+>> Half a salary in tokens. That alone
+
+430
+00:07:52,385 --> 00:07:52,395
+>> Half a salary in tokens. That alone
+ 
+
+431
+00:07:52,395 --> 00:07:54,785
+>> Half a salary in tokens. That alone
+would hire five entry-level workers.
+
+432
+00:07:54,785 --> 00:07:54,795
+would hire five entry-level workers.
+ 
+
+433
+00:07:54,795 --> 00:07:56,985
+would hire five entry-level workers.
+>> Half a salary in tokens. Got it.
+
+434
+00:07:56,985 --> 00:07:56,995
+>> Half a salary in tokens. Got it.
+ 
+
+435
+00:07:56,995 --> 00:07:58,685
+>> Half a salary in tokens. Got it.
+>> Sir, he sells the tokens.
+
+436
+00:07:58,685 --> 00:07:58,695
+>> Sir, he sells the tokens.
+ 
+
+437
+00:07:58,695 --> 00:08:00,685
+>> Sir, he sells the tokens.
+>> It's a baker telling you to spend half
+
+438
+00:08:00,685 --> 00:08:00,695
+>> It's a baker telling you to spend half
+ 
+
+439
+00:08:00,695 --> 00:08:03,085
+>> It's a baker telling you to spend half
+your paycheck on bread. He even said
+
+440
+00:08:03,085 --> 00:08:03,095
+your paycheck on bread. He even said
+ 
+
+441
+00:08:03,095 --> 00:08:05,485
+your paycheck on bread. He even said
+tokens had become a recruiting tool.
+
+442
+00:08:05,485 --> 00:08:05,495
+tokens had become a recruiting tool.
+ 
+
+443
+00:08:05,495 --> 00:08:07,687
+tokens had become a recruiting tool.
+>> How many tokens comes along with my job?
+
+444
+00:08:07,687 --> 00:08:07,697
+>> How many tokens comes along with my job?
+ 
+
+445
+00:08:07,697 --> 00:08:09,887
+>> How many tokens comes along with my job?
+>> Silicon Valley got a award for it, token
+
+446
+00:08:09,887 --> 00:08:09,897
+>> Silicon Valley got a award for it, token
+ 
+
+447
+00:08:09,897 --> 00:08:12,387
+>> Silicon Valley got a award for it, token
+maxing. Burning tokens became a status
+
+448
+00:08:12,387 --> 00:08:12,397
+maxing. Burning tokens became a status
+ 
+
+449
+00:08:12,397 --> 00:08:14,487
+maxing. Burning tokens became a status
+symbol, proof you were working hard,
+
+450
+00:08:14,487 --> 00:08:14,497
+symbol, proof you were working hard,
+ 
+
+451
+00:08:14,497 --> 00:08:16,487
+symbol, proof you were working hard,
+whether or not anything got built. At
+
+452
+00:08:16,487 --> 00:08:16,497
+whether or not anything got built. At
+ 
+
+453
+00:08:16,497 --> 00:08:18,887
+whether or not anything got built. At
+Meta, staff built a leaderboard of who
+
+454
+00:08:18,887 --> 00:08:18,897
+Meta, staff built a leaderboard of who
+ 
+
+455
+00:08:18,897 --> 00:08:20,987
+Meta, staff built a leaderboard of who
+burned the most AI and called it
+
+456
+00:08:20,987 --> 00:08:20,997
+burned the most AI and called it
+ 
+
+457
+00:08:20,997 --> 00:08:23,587
+burned the most AI and called it
+Claudenomics. In 30 days, they went
+
+458
+00:08:23,587 --> 00:08:23,597
+Claudenomics. In 30 days, they went
+ 
+
+459
+00:08:23,597 --> 00:08:26,387
+Claudenomics. In 30 days, they went
+through about 60 trillion tokens.
+
+460
+00:08:26,387 --> 00:08:26,397
+through about 60 trillion tokens.
+ 
+
+461
+00:08:26,397 --> 00:08:27,487
+through about 60 trillion tokens.
+>> What are you building?
+
+462
+00:08:27,487 --> 00:08:27,497
+>> What are you building?
+ 
+
+463
+00:08:27,497 --> 00:08:29,587
+>> What are you building?
+>> Nothing. I'm in third place.
+
+464
+00:08:29,587 --> 00:08:29,597
+>> Nothing. I'm in third place.
+ 
+
+465
+00:08:29,597 --> 00:08:31,487
+>> Nothing. I'm in third place.
+>> Third place in what?
+
+466
+00:08:31,487 --> 00:08:31,497
+>> Third place in what?
+ 
+
+467
+00:08:31,497 --> 00:08:33,887
+>> Third place in what?
+>> Spending. One outside guess at full
+
+468
+00:08:33,887 --> 00:08:33,897
+>> Spending. One outside guess at full
+ 
+
+469
+00:08:33,897 --> 00:08:36,687
+>> Spending. One outside guess at full
+sticker price put that month near $900
+
+470
+00:08:36,687 --> 00:08:36,697
+sticker price put that month near $900
+ 
+
+471
+00:08:36,697 --> 00:08:37,887
+sticker price put that month near $900
+million.
+
+472
+00:08:37,887 --> 00:08:37,897
+million.
+ 
+
+473
+00:08:37,897 --> 00:08:39,887
+million.
+With big company discounts, it was
+
+474
+00:08:39,887 --> 00:08:39,897
+With big company discounts, it was
+ 
+
+475
+00:08:39,897 --> 00:08:41,387
+With big company discounts, it was
+probably far less.
+
+476
+00:08:41,387 --> 00:08:41,397
+probably far less.
+ 
+
+477
+00:08:41,397 --> 00:08:42,987
+probably far less.
+>> Can we get one of those?
+
+478
+00:08:42,987 --> 00:08:42,997
+>> Can we get one of those?
+ 
+
+479
+00:08:42,997 --> 00:08:44,087
+>> Can we get one of those?
+>> Please don't.
+
+480
+00:08:44,087 --> 00:08:44,097
+>> Please don't.
+ 
+
+481
+00:08:44,097 --> 00:08:46,987
+>> Please don't.
+>> So how much of the AI boom was real work
+
+482
+00:08:46,987 --> 00:08:46,997
+>> So how much of the AI boom was real work
+ 
+
+483
+00:08:46,997 --> 00:08:48,887
+>> So how much of the AI boom was real work
+and how much was people chasing a high
+
+484
+00:08:48,887 --> 00:08:48,897
+and how much was people chasing a high
+ 
+
+485
+00:08:48,897 --> 00:08:50,787
+and how much was people chasing a high
+score? Once the press found it, the
+
+486
+00:08:50,787 --> 00:08:50,797
+score? Once the press found it, the
+ 
+
+487
+00:08:50,797 --> 00:08:53,087
+score? Once the press found it, the
+leaderboard came down within days.
+
+488
+00:08:53,087 --> 00:08:53,097
+leaderboard came down within days.
+ 
+
+489
+00:08:53,097 --> 00:08:54,987
+leaderboard came down within days.
+>> Wait, then who's winning?
+
+490
+00:08:54,987 --> 00:08:54,997
+>> Wait, then who's winning?
+ 
+
+491
+00:08:54,997 --> 00:08:57,187
+>> Wait, then who's winning?
+>> At Salesforce, it ran backwards.
+
+492
+00:08:57,187 --> 00:08:57,197
+>> At Salesforce, it ran backwards.
+ 
+
+493
+00:08:57,197 --> 00:09:00,287
+>> At Salesforce, it ran backwards.
+Engineers who spent under $170 a month
+
+494
+00:09:00,287 --> 00:09:00,297
+Engineers who spent under $170 a month
+ 
+
+495
+00:09:00,297 --> 00:09:02,787
+Engineers who spent under $170 a month
+got flagged for spending too little.
+
+496
+00:09:02,787 --> 00:09:02,797
+got flagged for spending too little.
+ 
+
+497
+00:09:02,797 --> 00:09:05,487
+got flagged for spending too little.
+>> You barely touched the AI this month.
+
+498
+00:09:05,487 --> 00:09:05,497
+>> You barely touched the AI this month.
+ 
+
+499
+00:09:05,497 --> 00:09:07,387
+>> You barely touched the AI this month.
+>> I finished everything early.
+
+500
+00:09:07,387 --> 00:09:07,397
+>> I finished everything early.
+ 
+
+501
+00:09:07,397 --> 00:09:09,087
+>> I finished everything early.
+>> That's what worries us.
+
+502
+00:09:09,087 --> 00:09:09,097
+>> That's what worries us.
+ 
+
+503
+00:09:09,097 --> 00:09:11,287
+>> That's what worries us.
+>> Microsoft caught the fever as well. Last
+
+504
+00:09:11,287 --> 00:09:11,297
+>> Microsoft caught the fever as well. Last
+ 
+
+505
+00:09:11,297 --> 00:09:13,387
+>> Microsoft caught the fever as well. Last
+December, it opened Claude code to
+
+506
+00:09:13,387 --> 00:09:13,397
+December, it opened Claude code to
+ 
+
+507
+00:09:13,397 --> 00:09:15,687
+December, it opened Claude code to
+thousands of its staff, designers, and
+
+508
+00:09:15,687 --> 00:09:15,697
+thousands of its staff, designers, and
+ 
+
+509
+00:09:15,697 --> 00:09:17,787
+thousands of its staff, designers, and
+product managers included.
+
+510
+00:09:17,787 --> 00:09:17,797
+product managers included.
+ 
+
+511
+00:09:17,797 --> 00:09:21,087
+product managers included.
+>> AI for everyone, engineers, designers,
+
+512
+00:09:21,087 --> 00:09:21,097
+>> AI for everyone, engineers, designers,
+ 
+
+513
+00:09:21,097 --> 00:09:23,387
+>> AI for everyone, engineers, designers,
+managers, use it for everything.
+
+514
+00:09:23,387 --> 00:09:23,397
+managers, use it for everything.
+ 
+
+515
+00:09:23,397 --> 00:09:24,987
+managers, use it for everything.
+>> Everything is a lot.
+
+516
+00:09:24,987 --> 00:09:24,997
+>> Everything is a lot.
+ 
+
+517
+00:09:24,997 --> 00:09:26,987
+>> Everything is a lot.
+>> Then in May, Microsoft tells its
+
+518
+00:09:26,987 --> 00:09:26,997
+>> Then in May, Microsoft tells its
+ 
+
+519
+00:09:26,997 --> 00:09:29,487
+>> Then in May, Microsoft tells its
+Windows, Office, and Teams division to
+
+520
+00:09:29,487 --> 00:09:29,497
+Windows, Office, and Teams division to
+ 
+
+521
+00:09:29,497 --> 00:09:31,887
+Windows, Office, and Teams division to
+drop Claude code by the end of June and
+
+522
+00:09:31,887 --> 00:09:31,897
+drop Claude code by the end of June and
+ 
+
+523
+00:09:31,897 --> 00:09:34,387
+drop Claude code by the end of June and
+switch to its own tool, GitHub Copilot.
+
+524
+00:09:34,387 --> 00:09:34,397
+switch to its own tool, GitHub Copilot.
+ 
+
+525
+00:09:34,397 --> 00:09:37,087
+switch to its own tool, GitHub Copilot.
+Officially, it's tidying up the toolbox.
+
+526
+00:09:37,087 --> 00:09:37,097
+Officially, it's tidying up the toolbox.
+ 
+
+527
+00:09:37,097 --> 00:09:38,687
+Officially, it's tidying up the toolbox.
+Reporters looked at the bill.
+
+528
+00:09:38,687 --> 00:09:38,697
+Reporters looked at the bill.
+ 
+
+529
+00:09:38,697 --> 00:09:40,887
+Reporters looked at the bill.
+>> But it's the best tool we have.
+
+530
+00:09:40,887 --> 00:09:40,897
+>> But it's the best tool we have.
+ 
+
+531
+00:09:40,897 --> 00:09:42,687
+>> But it's the best tool we have.
+>> It's also someone else's.
+
+532
+00:09:42,687 --> 00:09:42,697
+>> It's also someone else's.
+ 
+
+533
+00:09:42,697 --> 00:09:46,487
+>> It's also someone else's.
+>> We pay for it, we love it, and it works.
+
+534
+00:09:46,487 --> 00:09:46,497
+>> We pay for it, we love it, and it works.
+ 
+
+535
+00:09:46,497 --> 00:09:48,487
+>> We pay for it, we love it, and it works.
+>> Exactly. Three problems.
+
+536
+00:09:48,487 --> 00:09:48,497
+>> Exactly. Three problems.
+ 
+
+537
+00:09:48,497 --> 00:09:50,151
+>> Exactly. Three problems.
+>> And all this time, the price
+
+538
+00:09:50,151 --> 00:09:50,161
+>> And all this time, the price
+ 
+
+539
+00:09:50,161 --> 00:09:51,487
+>> And all this time, the price
+[clears throat] itself was changing.
+
+540
+00:09:51,487 --> 00:09:51,497
+[clears throat] itself was changing.
+ 
+
+541
+00:09:51,497 --> 00:09:54,887
+[clears throat] itself was changing.
+Remember the buffet?
+
+542
+00:09:54,887 --> 00:09:54,897
+
+ 
+
+543
+00:09:54,897 --> 00:09:57,487
+
+It closed one sign at a time. The summer
+
+544
+00:09:57,487 --> 00:09:57,497
+It closed one sign at a time. The summer
+ 
+
+545
+00:09:57,497 --> 00:10:00,187
+It closed one sign at a time. The summer
+before last, Anthropic put weekly limits
+
+546
+00:10:00,187 --> 00:10:00,197
+before last, Anthropic put weekly limits
+ 
+
+547
+00:10:00,197 --> 00:10:02,487
+before last, Anthropic put weekly limits
+on its heaviest Claude code users, even
+
+548
+00:10:02,487 --> 00:10:02,497
+on its heaviest Claude code users, even
+ 
+
+549
+00:10:02,497 --> 00:10:04,287
+on its heaviest Claude code users, even
+on its $200 plan.
+
+550
+00:10:04,287 --> 00:10:04,297
+on its $200 plan.
+ 
+
+551
+00:10:04,297 --> 00:10:05,187
+on its $200 plan.
+>> Played 41?
+
+552
+00:10:05,187 --> 00:10:05,197
+>> Played 41?
+ 
+
+553
+00:10:05,197 --> 00:10:06,787
+>> Played 41?
+>> Weekly limit. See you Monday.
+
+554
+00:10:06,787 --> 00:10:06,797
+>> Weekly limit. See you Monday.
+ 
+
+555
+00:10:06,797 --> 00:10:08,987
+>> Weekly limit. See you Monday.
+>> Early this year, it stopped bundling
+
+556
+00:10:08,987 --> 00:10:08,997
+>> Early this year, it stopped bundling
+ 
+
+557
+00:10:08,997 --> 00:10:11,488
+>> Early this year, it stopped bundling
+usage into its business seats.
+
+558
+00:10:11,488 --> 00:10:11,498
+usage into its business seats.
+ 
+
+559
+00:10:11,498 --> 00:10:14,488
+usage into its business seats.
+>> Our AI plan changed. There's a small fee
+
+560
+00:10:14,488 --> 00:10:14,498
+>> Our AI plan changed. There's a small fee
+ 
+
+561
+00:10:14,498 --> 00:10:15,588
+>> Our AI plan changed. There's a small fee
+per seat now.
+
+562
+00:10:15,588 --> 00:10:15,598
+per seat now.
+ 
+
+563
+00:10:15,598 --> 00:10:18,388
+per seat now.
+>> Small is good. I like small.
+
+564
+00:10:18,388 --> 00:10:18,398
+>> Small is good. I like small.
+ 
+
+565
+00:10:18,398 --> 00:10:21,188
+>> Small is good. I like small.
+>> And then every single token. On top, one
+
+566
+00:10:21,188 --> 00:10:21,198
+>> And then every single token. On top, one
+ 
+
+567
+00:10:21,198 --> 00:10:23,688
+>> And then every single token. On top, one
+consultant estimated heavy users' bills
+
+568
+00:10:23,688 --> 00:10:23,698
+consultant estimated heavy users' bills
+ 
+
+569
+00:10:23,698 --> 00:10:26,588
+consultant estimated heavy users' bills
+could double or triple. In April, GitHub
+
+570
+00:10:26,588 --> 00:10:26,598
+could double or triple. In April, GitHub
+ 
+
+571
+00:10:26,598 --> 00:10:28,488
+could double or triple. In April, GitHub
+announced that from the 1st of June,
+
+572
+00:10:28,488 --> 00:10:28,498
+announced that from the 1st of June,
+ 
+
+573
+00:10:28,498 --> 00:10:30,688
+announced that from the 1st of June,
+Copilot would charge by use too. The
+
+574
+00:10:30,688 --> 00:10:30,698
+Copilot would charge by use too. The
+ 
+
+575
+00:10:30,698 --> 00:10:32,888
+Copilot would charge by use too. The
+flat price was turning into a meter
+
+576
+00:10:32,888 --> 00:10:32,898
+flat price was turning into a meter
+ 
+
+577
+00:10:32,898 --> 00:10:35,888
+flat price was turning into a meter
+everywhere at once. And that same April,
+
+578
+00:10:35,888 --> 00:10:35,898
+everywhere at once. And that same April,
+ 
+
+579
+00:10:35,898 --> 00:10:38,688
+everywhere at once. And that same April,
+OpenAI's new top model listed at double
+
+580
+00:10:38,688 --> 00:10:38,698
+OpenAI's new top model listed at double
+ 
+
+581
+00:10:38,698 --> 00:10:40,288
+OpenAI's new top model listed at double
+the price of the one before.
+
+582
+00:10:40,288 --> 00:10:40,298
+the price of the one before.
+ 
+
+583
+00:10:40,298 --> 00:10:41,988
+the price of the one before.
+>> Still all you can eat.
+
+584
+00:10:41,988 --> 00:10:41,998
+>> Still all you can eat.
+ 
+
+585
+00:10:41,998 --> 00:10:44,288
+>> Still all you can eat.
+>> So how do I pay now?
+
+586
+00:10:44,288 --> 00:10:44,298
+>> So how do I pay now?
+ 
+
+587
+00:10:44,298 --> 00:10:46,088
+>> So how do I pay now?
+>> People buy it from us on a meter.
+
+588
+00:10:46,088 --> 00:10:46,098
+>> People buy it from us on a meter.
+ 
+
+589
+00:10:46,098 --> 00:10:48,488
+>> People buy it from us on a meter.
+>> Meanwhile, the sellers' money took off.
+
+590
+00:10:48,488 --> 00:10:48,498
+>> Meanwhile, the sellers' money took off.
+ 
+
+591
+00:10:48,498 --> 00:10:51,088
+>> Meanwhile, the sellers' money took off.
+In under a year, Anthropic's yearly pace
+
+592
+00:10:51,088 --> 00:10:51,098
+In under a year, Anthropic's yearly pace
+ 
+
+593
+00:10:51,098 --> 00:10:53,788
+In under a year, Anthropic's yearly pace
+went from about $7 billion to more than
+
+594
+00:10:53,788 --> 00:10:53,798
+went from about $7 billion to more than
+ 
+
+595
+00:10:53,798 --> 00:10:56,588
+went from about $7 billion to more than
+$65 billion. And when it filed to go
+
+596
+00:10:56,588 --> 00:10:56,598
+$65 billion. And when it filed to go
+ 
+
+597
+00:10:56,598 --> 00:10:58,988
+$65 billion. And when it filed to go
+public in October, its paper showed its
+
+598
+00:10:58,988 --> 00:10:58,998
+public in October, its paper showed its
+ 
+
+599
+00:10:58,998 --> 00:11:01,188
+public in October, its paper showed its
+first profitable quarter in the filing,
+
+600
+00:11:01,188 --> 00:11:01,198
+first profitable quarter in the filing,
+ 
+
+601
+00:11:01,198 --> 00:11:04,188
+first profitable quarter in the filing,
+nearly a billion dollars in 3 months.
+
+602
+00:11:04,188 --> 00:11:04,198
+nearly a billion dollars in 3 months.
+ 
+
+603
+00:11:04,198 --> 00:11:06,288
+nearly a billion dollars in 3 months.
+>> Big day for one of us.
+
+604
+00:11:06,288 --> 00:11:06,298
+>> Big day for one of us.
+ 
+
+605
+00:11:06,298 --> 00:11:08,088
+>> Big day for one of us.
+>> Why is he smiling at our bill?
+
+606
+00:11:08,088 --> 00:11:08,098
+>> Why is he smiling at our bill?
+ 
+
+607
+00:11:08,098 --> 00:11:10,288
+>> Why is he smiling at our bill?
+>> The man who warned that AI could wipe
+
+608
+00:11:10,288 --> 00:11:10,298
+>> The man who warned that AI could wipe
+ 
+
+609
+00:11:10,298 --> 00:11:12,888
+>> The man who warned that AI could wipe
+out half the entry-level jobs is now the
+
+610
+00:11:12,888 --> 00:11:12,898
+out half the entry-level jobs is now the
+ 
+
+611
+00:11:12,898 --> 00:11:15,488
+out half the entry-level jobs is now the
+one selling the tokens. And today, he
+
+612
+00:11:15,488 --> 00:11:15,498
+one selling the tokens. And today, he
+ 
+
+613
+00:11:15,498 --> 00:11:17,488
+one selling the tokens. And today, he
+answers to shareholders. That's the
+
+614
+00:11:17,488 --> 00:11:17,498
+answers to shareholders. That's the
+ 
+
+615
+00:11:17,498 --> 00:11:19,988
+answers to shareholders. That's the
+whole trick. The free lunch ended just
+
+616
+00:11:19,988 --> 00:11:19,998
+whole trick. The free lunch ended just
+ 
+
+617
+00:11:19,998 --> 00:11:21,988
+whole trick. The free lunch ended just
+as the seller started making money, and
+
+618
+00:11:21,988 --> 00:11:21,998
+as the seller started making money, and
+ 
+
+619
+00:11:21,998 --> 00:11:26,088
+as the seller started making money, and
+the bill went to the buyer.
+
+620
+00:11:26,088 --> 00:11:26,098
+
+ 
+
+621
+00:11:26,098 --> 00:11:28,588
+
+One bank actually did the maths. Goldman
+
+622
+00:11:28,588 --> 00:11:28,598
+One bank actually did the maths. Goldman
+ 
+
+623
+00:11:28,598 --> 00:11:31,388
+One bank actually did the maths. Goldman
+Sachs put AI agents against people, job
+
+624
+00:11:31,388 --> 00:11:31,398
+Sachs put AI agents against people, job
+ 
+
+625
+00:11:31,398 --> 00:11:33,488
+Sachs put AI agents against people, job
+by job, down to the cent.
+
+626
+00:11:33,488 --> 00:11:33,498
+by job, down to the cent.
+ 
+
+627
+00:11:33,498 --> 00:11:34,088
+by job, down to the cent.
+>> Coding.
+
+628
+00:11:34,088 --> 00:11:34,098
+>> Coding.
+ 
+
+629
+00:11:34,098 --> 00:11:36,788
+>> Coding.
+>> Goldman estimated the AI agents' tokens
+
+630
+00:11:36,788 --> 00:11:36,798
+>> Goldman estimated the AI agents' tokens
+ 
+
+631
+00:11:36,798 --> 00:11:40,288
+>> Goldman estimated the AI agents' tokens
+at about $13 a day. The same $13. The
+
+632
+00:11:40,288 --> 00:11:40,298
+at about $13 a day. The same $13. The
+ 
+
+633
+00:11:40,298 --> 00:11:42,488
+at about $13 a day. The same $13. The
+human, about 300.
+
+634
+00:11:42,488 --> 00:11:42,498
+human, about 300.
+ 
+
+635
+00:11:42,498 --> 00:11:44,388
+human, about 300.
+>> See? Basically nothing.
+
+636
+00:11:44,388 --> 00:11:44,398
+>> See? Basically nothing.
+ 
+
+637
+00:11:44,398 --> 00:11:47,288
+>> See? Basically nothing.
+>> Call center, the human, $90 a day.
+
+638
+00:11:47,288 --> 00:11:47,298
+>> Call center, the human, $90 a day.
+ 
+
+639
+00:11:47,298 --> 00:11:51,288
+>> Call center, the human, $90 a day.
+>> And the robot? $92.90.
+
+640
+00:11:51,288 --> 00:11:51,298
+>> And the robot? $92.90.
+ 
+
+641
+00:11:51,298 --> 00:11:52,488
+>> And the robot? $92.90.
+>> More than Denise.
+
+642
+00:11:52,488 --> 00:11:52,498
+>> More than Denise.
+ 
+
+643
+00:11:52,498 --> 00:11:54,888
+>> More than Denise.
+>> In coding, the robot still wins by a
+
+644
+00:11:54,888 --> 00:11:54,898
+>> In coding, the robot still wins by a
+ 
+
+645
+00:11:54,898 --> 00:11:56,988
+>> In coding, the robot still wins by a
+mile. At the help desk, it already
+
+646
+00:11:56,988 --> 00:11:56,998
+mile. At the help desk, it already
+ 
+
+647
+00:11:56,998 --> 00:12:01,188
+mile. At the help desk, it already
+loses. That's $2.90 more every single
+
+648
+00:12:01,188 --> 00:12:01,198
+loses. That's $2.90 more every single
+ 
+
+649
+00:12:01,198 --> 00:12:03,088
+loses. That's $2.90 more every single
+day. About the price of the coffee it
+
+650
+00:12:03,088 --> 00:12:03,098
+day. About the price of the coffee it
+ 
+
+651
+00:12:03,098 --> 00:12:04,888
+day. About the price of the coffee it
+doesn't drink. And that's just the
+
+652
+00:12:04,888 --> 00:12:04,898
+doesn't drink. And that's just the
+ 
+
+653
+00:12:04,898 --> 00:12:06,888
+doesn't drink. And that's just the
+meter. People still have to check its
+
+654
+00:12:06,888 --> 00:12:06,898
+meter. People still have to check its
+ 
+
+655
+00:12:06,898 --> 00:12:09,288
+meter. People still have to check its
+work, fix its mistakes, and calm down
+
+656
+00:12:09,288 --> 00:12:09,298
+work, fix its mistakes, and calm down
+ 
+
+657
+00:12:09,298 --> 00:12:11,388
+work, fix its mistakes, and calm down
+the customers it confused. Ask the
+
+658
+00:12:11,388 --> 00:12:11,398
+the customers it confused. Ask the
+ 
+
+659
+00:12:11,398 --> 00:12:13,989
+the customers it confused. Ask the
+companies that tried. Klarna's went back
+
+660
+00:12:13,989 --> 00:12:13,999
+companies that tried. Klarna's went back
+ 
+
+661
+00:12:13,999 --> 00:12:15,289
+companies that tried. Klarna's went back
+to the same stage.
+
+662
+00:12:15,289 --> 00:12:15,299
+to the same stage.
+ 
+
+663
+00:12:15,299 --> 00:12:17,189
+to the same stage.
+>> Cost was too predominant.
+
+664
+00:12:17,189 --> 00:12:17,199
+>> Cost was too predominant.
+ 
+
+665
+00:12:17,199 --> 00:12:18,489
+>> Cost was too predominant.
+>> And what did you get?
+
+666
+00:12:18,489 --> 00:12:18,499
+>> And what did you get?
+ 
+
+667
+00:12:18,499 --> 00:12:19,989
+>> And what did you get?
+>> Lower quality.
+
+668
+00:12:19,989 --> 00:12:19,999
+>> Lower quality.
+ 
+
+669
+00:12:19,999 --> 00:12:21,489
+>> Lower quality.
+>> So what now?
+
+670
+00:12:21,489 --> 00:12:21,499
+>> So what now?
+ 
+
+671
+00:12:21,499 --> 00:12:23,089
+>> So what now?
+>> We're hiring humans.
+
+672
+00:12:23,089 --> 00:12:23,099
+>> We're hiring humans.
+ 
+
+673
+00:12:23,099 --> 00:12:25,489
+>> We're hiring humans.
+>> In Australia, the Commonwealth Bank cut
+
+674
+00:12:25,489 --> 00:12:25,499
+>> In Australia, the Commonwealth Bank cut
+ 
+
+675
+00:12:25,499 --> 00:12:28,389
+>> In Australia, the Commonwealth Bank cut
+45 call center jobs for a voice bot.
+
+676
+00:12:28,389 --> 00:12:28,399
+45 call center jobs for a voice bot.
+ 
+
+677
+00:12:28,399 --> 00:12:30,389
+45 call center jobs for a voice bot.
+>> The bot was meant to cut the calls.
+
+678
+00:12:30,389 --> 00:12:30,399
+>> The bot was meant to cut the calls.
+ 
+
+679
+00:12:30,399 --> 00:12:31,089
+>> The bot was meant to cut the calls.
+>> Did it?
+
+680
+00:12:31,089 --> 00:12:31,099
+>> Did it?
+ 
+
+681
+00:12:31,099 --> 00:12:31,689
+>> Did it?
+>> Keep this.
+
+682
+00:12:31,689 --> 00:12:31,699
+>> Keep this.
+ 
+
+683
+00:12:31,699 --> 00:12:33,689
+>> Keep this.
+>> The bank reversed the cuts and called
+
+684
+00:12:33,689 --> 00:12:33,699
+>> The bank reversed the cuts and called
+ 
+
+685
+00:12:33,699 --> 00:12:35,889
+>> The bank reversed the cuts and called
+the whole thing an error. And at Taco
+
+686
+00:12:35,889 --> 00:12:35,899
+the whole thing an error. And at Taco
+ 
+
+687
+00:12:35,899 --> 00:12:37,889
+the whole thing an error. And at Taco
+Bell, the robot got a new kind of
+
+688
+00:12:37,889 --> 00:12:37,899
+Bell, the robot got a new kind of
+ 
+
+689
+00:12:37,899 --> 00:12:38,589
+Bell, the robot got a new kind of
+customer.
+
+690
+00:12:38,589 --> 00:12:38,599
+customer.
+ 
+
+691
+00:12:38,599 --> 00:12:40,789
+customer.
+>> 18,000 cups of water.
+
+692
+00:12:40,789 --> 00:12:40,799
+>> 18,000 cups of water.
+ 
+
+693
+00:12:40,799 --> 00:12:42,589
+>> 18,000 cups of water.
+>> Great. Anything to eat with that?
+
+694
+00:12:42,589 --> 00:12:42,599
+>> Great. Anything to eat with that?
+ 
+
+695
+00:12:42,599 --> 00:12:44,989
+>> Great. Anything to eat with that?
+>> The prank went everywhere, and Taco Bell
+
+696
+00:12:44,989 --> 00:12:44,999
+>> The prank went everywhere, and Taco Bell
+ 
+
+697
+00:12:44,999 --> 00:12:48,389
+>> The prank went everywhere, and Taco Bell
+started rethinking its robot. Forrester,
+
+698
+00:12:48,389 --> 00:12:48,399
+started rethinking its robot. Forrester,
+ 
+
+699
+00:12:48,399 --> 00:12:51,589
+started rethinking its robot. Forrester,
+the research firm, says 55% of employers
+
+700
+00:12:51,589 --> 00:12:51,599
+the research firm, says 55% of employers
+ 
+
+701
+00:12:51,599 --> 00:12:54,389
+the research firm, says 55% of employers
+regret their AI layoffs. It expects half
+
+702
+00:12:54,389 --> 00:12:54,399
+regret their AI layoffs. It expects half
+ 
+
+703
+00:12:54,399 --> 00:12:56,689
+regret their AI layoffs. It expects half
+of those layoffs to be quietly reversed,
+
+704
+00:12:56,689 --> 00:12:56,699
+of those layoffs to be quietly reversed,
+ 
+
+705
+00:12:56,699 --> 00:12:59,289
+of those layoffs to be quietly reversed,
+often offshore or at lower pay.
+
+706
+00:12:59,289 --> 00:12:59,299
+often offshore or at lower pay.
+ 
+
+707
+00:12:59,299 --> 00:13:02,489
+often offshore or at lower pay.
+>> So the robot needs a babysitter who also
+
+708
+00:13:02,489 --> 00:13:02,499
+>> So the robot needs a babysitter who also
+ 
+
+709
+00:13:02,499 --> 00:13:03,489
+>> So the robot needs a babysitter who also
+gets paid.
+
+710
+00:13:03,489 --> 00:13:03,499
+gets paid.
+ 
+
+711
+00:13:03,499 --> 00:13:05,889
+gets paid.
+>> So no. AI doesn't cost more than every
+
+712
+00:13:05,889 --> 00:13:05,899
+>> So no. AI doesn't cost more than every
+ 
+
+713
+00:13:05,899 --> 00:13:07,989
+>> So no. AI doesn't cost more than every
+worker. For most coders, it's still a
+
+714
+00:13:07,989 --> 00:13:07,999
+worker. For most coders, it's still a
+ 
+
+715
+00:13:07,999 --> 00:13:09,889
+worker. For most coders, it's still a
+bargain, a takeout lunch against a
+
+716
+00:13:09,889 --> 00:13:09,899
+bargain, a takeout lunch against a
+ 
+
+717
+00:13:09,899 --> 00:13:12,289
+bargain, a takeout lunch against a
+weekend away. But in the job bosses rush
+
+718
+00:13:12,289 --> 00:13:12,299
+weekend away. But in the job bosses rush
+ 
+
+719
+00:13:12,299 --> 00:13:14,389
+weekend away. But in the job bosses rush
+to replace first, and at the companies
+
+720
+00:13:14,389 --> 00:13:14,399
+to replace first, and at the companies
+ 
+
+721
+00:13:14,399 --> 00:13:16,089
+to replace first, and at the companies
+that told everyone to burn all they
+
+722
+00:13:16,089 --> 00:13:16,099
+that told everyone to burn all they
+ 
+
+723
+00:13:16,099 --> 00:13:20,089
+that told everyone to burn all they
+could, it already does.
+
+724
+00:13:20,089 --> 00:13:20,099
+
+ 
+
+725
+00:13:20,099 --> 00:13:23,089
+
+This August, Uber CTO Praveen Nepali
+
+726
+00:13:23,089 --> 00:13:23,099
+This August, Uber CTO Praveen Nepali
+ 
+
+727
+00:13:23,099 --> 00:13:24,489
+This August, Uber CTO Praveen Nepali
+Naga called time.
+
+728
+00:13:24,489 --> 00:13:24,499
+Naga called time.
+ 
+
+729
+00:13:24,499 --> 00:13:26,489
+Naga called time.
+>> We're coming to the end of the so-called
+
+730
+00:13:26,489 --> 00:13:26,499
+>> We're coming to the end of the so-called
+ 
+
+731
+00:13:26,499 --> 00:13:27,889
+>> We're coming to the end of the so-called
+token maxing era.
+
+732
+00:13:27,889 --> 00:13:27,899
+token maxing era.
+ 
+
+733
+00:13:27,899 --> 00:13:30,189
+token maxing era.
+>> Uber now has four times as many people
+
+734
+00:13:30,189 --> 00:13:30,199
+>> Uber now has four times as many people
+ 
+
+735
+00:13:30,199 --> 00:13:32,989
+>> Uber now has four times as many people
+using AI while paying less per token.
+
+736
+00:13:32,989 --> 00:13:32,999
+using AI while paying less per token.
+ 
+
+737
+00:13:32,999 --> 00:13:35,789
+using AI while paying less per token.
+AT&T went from 8 billion tokens a day to
+
+738
+00:13:35,789 --> 00:13:35,799
+AT&T went from 8 billion tokens a day to
+ 
+
+739
+00:13:35,799 --> 00:13:38,689
+AT&T went from 8 billion tokens a day to
+more than 45 billion and kept its costs
+
+740
+00:13:38,689 --> 00:13:38,699
+more than 45 billion and kept its costs
+ 
+
+741
+00:13:38,699 --> 00:13:40,689
+more than 45 billion and kept its costs
+flat by moving the work to smaller,
+
+742
+00:13:40,689 --> 00:13:40,699
+flat by moving the work to smaller,
+ 
+
+743
+00:13:40,699 --> 00:13:43,189
+flat by moving the work to smaller,
+cheaper models. Even Microsoft still
+
+744
+00:13:43,189 --> 00:13:43,199
+cheaper models. Even Microsoft still
+ 
+
+745
+00:13:43,199 --> 00:13:44,989
+cheaper models. Even Microsoft still
+lets its people reach Claude, now
+
+746
+00:13:44,989 --> 00:13:44,999
+lets its people reach Claude, now
+ 
+
+747
+00:13:44,999 --> 00:13:47,189
+lets its people reach Claude, now
+through its own copilot. Nobody is
+
+748
+00:13:47,189 --> 00:13:47,199
+through its own copilot. Nobody is
+ 
+
+749
+00:13:47,199 --> 00:13:49,089
+through its own copilot. Nobody is
+giving the robot back. They're just
+
+750
+00:13:49,089 --> 00:13:49,099
+giving the robot back. They're just
+ 
+
+751
+00:13:49,099 --> 00:13:50,989
+giving the robot back. They're just
+reading the meter. Klarna went from more
+
+752
+00:13:50,989 --> 00:13:50,999
+reading the meter. Klarna went from more
+ 
+
+753
+00:13:50,999 --> 00:13:54,389
+reading the meter. Klarna went from more
+than 7,000 people to about 3,000, mostly
+
+754
+00:13:54,389 --> 00:13:54,399
+than 7,000 people to about 3,000, mostly
+ 
+
+755
+00:13:54,399 --> 00:13:56,689
+than 7,000 people to about 3,000, mostly
+by not replacing the ones who left. And
+
+756
+00:13:56,689 --> 00:13:56,699
+by not replacing the ones who left. And
+ 
+
+757
+00:13:56,699 --> 00:13:59,289
+by not replacing the ones who left. And
+its boss plans to keep human support as,
+
+758
+00:13:59,289 --> 00:13:59,299
+its boss plans to keep human support as,
+ 
+
+759
+00:13:59,299 --> 00:14:02,289
+its boss plans to keep human support as,
+in his words, a VIP thing. Jensen still
+
+760
+00:14:02,289 --> 00:14:02,299
+in his words, a VIP thing. Jensen still
+ 
+
+761
+00:14:02,299 --> 00:14:04,789
+in his words, a VIP thing. Jensen still
+sells the shovels. Altman still runs the
+
+762
+00:14:04,789 --> 00:14:04,799
+sells the shovels. Altman still runs the
+ 
+
+763
+00:14:04,799 --> 00:14:07,089
+sells the shovels. Altman still runs the
+meter. Amodei just took his company
+
+764
+00:14:07,089 --> 00:14:07,099
+meter. Amodei just took his company
+ 
+
+765
+00:14:07,099 --> 00:14:09,889
+meter. Amodei just took his company
+public, and our CEO makes a call.
+
+766
+00:14:09,889 --> 00:14:09,899
+public, and our CEO makes a call.
+ 
+
+767
+00:14:09,899 --> 00:14:12,189
+public, and our CEO makes a call.
+>> Denise, we'd love to have you back.
+
+768
+00:14:12,189 --> 00:14:12,199
+>> Denise, we'd love to have you back.
+ 
+
+769
+00:14:12,199 --> 00:14:13,289
+>> Denise, we'd love to have you back.
+>> As what?
+
+770
+00:14:13,289 --> 00:14:13,299
+>> As what?
+ 
+
+771
+00:14:13,299 --> 00:14:15,189
+>> As what?
+>> Our new VIP thing.
+
+772
+00:14:15,189 --> 00:14:15,199
+>> Our new VIP thing.
+ 
+
+773
+00:14:15,199 --> 00:14:15,891
+>> Our new VIP thing.
+>> Does it come with
+
+774
+00:14:15,891 --> 00:14:15,901
+>> Does it come with
+ 
+
+775
+00:14:15,901 --> 00:14:16,591
+>> Does it come with
+>> a meter?
+
+776
+00:14:16,591 --> 00:14:16,601
+>> a meter?
+ 
+
+777
+00:14:16,601 --> 00:14:18,391
+>> a meter?
+>> How much does the robot cost?
+
+778
+00:14:18,391 --> 00:14:18,401
+>> How much does the robot cost?
+ 
+
+779
+00:14:18,401 --> 00:14:19,491
+>> How much does the robot cost?
+>> Basically nothing.
+
+780
+00:14:19,491 --> 00:14:19,501
+>> Basically nothing.
+ 
+
+781
+00:14:19,501 --> 00:14:20,091
+>> Basically nothing.
+>> Sir.
+
+782
+00:14:20,091 --> 00:14:20,101
+>> Sir.
+ 
+
+783
+00:14:20,101 --> 00:14:26,991
+>> Sir.
+>> It's software.
+
+784
+00:14:26,991 --> 00:14:27,001
+
+ 
+
+785
+00:14:27,001 --> 00:14:29,591
+
+>> Sir, who made this video? Basically
+
+786
+00:14:29,591 --> 00:14:29,601
+>> Sir, who made this video? Basically
+ 
+
+787
+00:14:29,601 --> 00:14:32,091
+>> Sir, who made this video? Basically
+nobody. It's software. The app this
+
+788
+00:14:32,091 --> 00:14:32,101
+nobody. It's software. The app this
+ 
+
+789
+00:14:32,101 --> 00:14:34,391
+nobody. It's software. The app this
+video was made in is open to the public
+
+790
+00:14:34,391 --> 00:14:34,401
+video was made in is open to the public
+ 
+
+791
+00:14:34,401 --> 00:14:38,791
+video was made in is open to the public
+right now at www.madeovernight.com.
+
+792
+00:14:38,791 --> 00:14:38,801
+
+ 
+
+793
+00:14:38,801 --> 00:14:40,691
+
+It was $147
+
+794
+00:14:40,691 --> 00:14:40,701
+It was $147
+ 
+
+795
+00:14:40,701 --> 00:14:44,391
+It was $147
+a month and right now it's 97. 300
+
+796
+00:14:44,391 --> 00:14:44,401
+a month and right now it's 97. 300
+ 
+
+797
+00:14:44,401 --> 00:14:47,491
+a month and right now it's 97. 300
+members get in and 200 already have. The
+
+798
+00:14:47,491 --> 00:14:47,501
+members get in and 200 already have. The
+ 
+
+799
+00:14:47,501 --> 00:15:00,625
+members get in and 200 already have. The
+link is first in the description.
+
+800
+00:15:00,625 --> 00:15:00,635
+
+ 
+
+801
+00:15:00,635 --> 00:15:02,655
+
+>> [music]
+

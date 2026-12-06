@@ -1,0 +1,81 @@
+{
+  "duration_sec": 56.0,
+  "avg_luminance_255": 158.6,
+  "dark_frames_pct": 17.9,
+  "avg_saturation_pct": 17.3,
+  "static_frames_30fps_pct": 15.1,
+  "glitch_snapbacks_count": 6,
+  "glitch_samples": [
+    [
+      894,
+      29.8,
+      78.3,
+      0.0
+    ],
+    [
+      895,
+      29.83,
+      78.3,
+      0.11
+    ],
+    [
+      896,
+      29.87,
+      78.3,
+      0.0
+    ],
+    [
+      897,
+      29.9,
+      78.3,
+      0.16
+    ],
+    [
+      898,
+      29.93,
+      78.3,
+      0.0
+    ],
+    [
+      899,
+      29.97,
+      78.3,
+      0.03
+    ]
+  ],
+  "real_hard_cuts_count": 22,
+  "cut_times": [
+    2.47,
+    3.67,
+    5.13,
+    7.13,
+    8.47,
+    11.47,
+    14.03,
+    16.63,
+    19.97,
+    21.37,
+    22.87,
+    26.47,
+    28.67,
+    30.9,
+    33.77,
+    36.73,
+    42.33,
+    43.77,
+    46.43,
+    48.43,
+    50.9,
+    54.37
+  ],
+  "shot_length_mean_s": 2.47,
+  "shot_length_median_s": 2.47,
+  "shots_le_1_5s_pct": 28.6,
+  "visual_beats_count": 32,
+  "beat_interval_mean_s": 1.71,
+  "beat_interval_median_s": 1.53,
+  "cuts_with_sfx_transient": "17/22 (77.3%)",
+  "speech_active_median_dbfs": -24.2,
+  "quiet_frames_lt_minus45db_pct": 3.7,
+  "silence_frames_lt_minus55db_pct": 2.3
+}

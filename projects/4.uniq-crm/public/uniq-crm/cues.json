@@ -1,0 +1,236 @@
+[
+  {
+    "id": "N1",
+    "speaker": "narrator",
+    "text": "Starbucks pegang duit kamu.",
+    "startSec": 0,
+    "endSec": 1.95,
+    "clipEndSec": 2.1,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N2",
+    "speaker": "narrator",
+    "text": "Triliunan rupiah. Tanpa bayar bunga.",
+    "startSec": 2.24,
+    "endSec": 5.175,
+    "clipEndSec": 5.325,
+    "pauseAfter": 0.18
+  },
+  {
+    "id": "N3",
+    "speaker": "narrator",
+    "text": "Kok bisa?",
+    "startSec": 5.505,
+    "endSec": 6.108,
+    "clipEndSec": 6.258,
+    "pauseAfter": 0.28
+  },
+  {
+    "id": "D1",
+    "speaker": "customer",
+    "text": "Duit aku kok masih di kamu?",
+    "startSec": 6.538,
+    "endSec": 8.192,
+    "clipEndSec": 8.342,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D2",
+    "speaker": "boss",
+    "text": "Tenang. Kamu cuma minjemin.",
+    "startSec": 8.502,
+    "endSec": 10.871,
+    "clipEndSec": 11.021,
+    "pauseAfter": 0.18
+  },
+  {
+    "id": "D3",
+    "speaker": "customer",
+    "text": "Minjemin?!",
+    "startSec": 11.201,
+    "endSec": 11.921,
+    "clipEndSec": 12.071,
+    "pauseAfter": 0.28
+  },
+  {
+    "id": "N4",
+    "speaker": "narrator",
+    "text": "Tiap top-up, kamu ngasih pinjaman gratis.",
+    "startSec": 12.351,
+    "endSec": 15.426,
+    "clipEndSec": 15.576,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D4",
+    "speaker": "customer",
+    "text": "Segede apa sih?",
+    "startSec": 15.736,
+    "endSec": 16.839,
+    "clipEndSec": 16.989,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N5",
+    "speaker": "narrator",
+    "text": "Sekitar satu koma enam miliar dolar.",
+    "startSec": 17.149,
+    "endSec": 19.864,
+    "clipEndSec": 20.014,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D5",
+    "speaker": "customer",
+    "text": "Hah? Satu koma enam miliar?!",
+    "startSec": 20.174,
+    "endSec": 22.733,
+    "clipEndSec": 22.883,
+    "pauseAfter": 0.2
+  },
+  {
+    "id": "N6",
+    "speaker": "narrator",
+    "text": "Dua puluh enam triliun rupiah. Nol persen bunga.",
+    "startSec": 23.083,
+    "endSec": 26.46,
+    "clipEndSec": 26.61,
+    "pauseAfter": 0.26
+  },
+  {
+    "id": "N7",
+    "speaker": "narrator",
+    "text": "Dan sebagian saldo nggak pernah kepakai.",
+    "startSec": 26.87,
+    "endSec": 29.569,
+    "clipEndSec": 29.719,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N8",
+    "speaker": "narrator",
+    "text": "Hangus, lalu dicatat jadi untung.",
+    "startSec": 29.859,
+    "endSec": 32.602,
+    "clipEndSec": 32.752,
+    "pauseAfter": 0.18
+  },
+  {
+    "id": "N9",
+    "speaker": "narrator",
+    "text": "Jadi kopinya cuma umpan.",
+    "startSec": 32.932,
+    "endSec": 34.8,
+    "clipEndSec": 34.95,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N10",
+    "speaker": "narrator",
+    "text": "Yang asli dijual itu, bank kecil di aplikasi.",
+    "startSec": 35.09,
+    "endSec": 38.31,
+    "clipEndSec": 38.46,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "S1",
+    "speaker": "customer",
+    "text": "Top-up seratus ribu, eh, balik lagi deh.",
+    "startSec": 38.7,
+    "endSec": 41.984,
+    "clipEndSec": 42.134,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N11",
+    "speaker": "narrator",
+    "text": "Kamu pasti balik lagi buat ngabisin.",
+    "startSec": 42.294,
+    "endSec": 44.656,
+    "clipEndSec": 44.806,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N12",
+    "speaker": "narrator",
+    "text": "Itu bukan kebetulan. Itu desain.",
+    "startSec": 44.966,
+    "endSec": 47.587,
+    "clipEndSec": 47.737,
+    "pauseAfter": 0.28
+  },
+  {
+    "id": "N13",
+    "speaker": "narrator",
+    "text": "Tapi kamu nggak perlu jadi Starbucks.",
+    "startSec": 48.017,
+    "endSec": 50.172,
+    "clipEndSec": 50.322,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N14",
+    "speaker": "narrator",
+    "text": "Kafe kecil juga bisa punya bank sendiri.",
+    "startSec": 50.462,
+    "endSec": 53.176,
+    "clipEndSec": 53.326,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N15",
+    "speaker": "narrator",
+    "text": "Saldo, poin, voucher. Semua dalam satu sistem.",
+    "startSec": 53.486,
+    "endSec": 57.844,
+    "clipEndSec": 57.994,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N16",
+    "speaker": "narrator",
+    "text": "UNIQ CRM and Loyalty.",
+    "startSec": 58.154,
+    "endSec": 62.037,
+    "clipEndSec": 62.187,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "D6",
+    "speaker": "customer",
+    "text": "Duit aku kok masih di kamu?",
+    "startSec": 62.427,
+    "endSec": 64.159,
+    "clipEndSec": 64.309,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D7",
+    "speaker": "boss",
+    "text": "Tenang. Kamu cuma minjemin.",
+    "startSec": 64.469,
+    "endSec": 66.823,
+    "clipEndSec": 66.973,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D8",
+    "speaker": "boss",
+    "text": "Tapi tiap top-up, kamu dapat bonus.",
+    "startSec": 67.113,
+    "endSec": 69.542,
+    "clipEndSec": 69.692,
+    "pauseAfter": 0.45
+  },
+  {
+    "id": "N17",
+    "speaker": "narrator",
+    "text": "Gratis bulan pertama. Satu platform, kontrol tak terbatas.",
+    "startSec": 70.142,
+    "endSec": 74.574,
+    "clipEndSec": 74.724,
+    "pauseAfter": 0.1
+  }
+]

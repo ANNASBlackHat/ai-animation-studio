@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "N001",
+    "speaker": "narrator",
+    "text": "Pick up a glass of cold tap water.",
+    "startSec": 0,
+    "endSec": 2.104,
+    "clipEndSec": 2.254,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N002",
+    "speaker": "narrator",
+    "text": "It looks clear, simple, and totally ordinary.",
+    "startSec": 2.394,
+    "endSec": 5.621,
+    "clipEndSec": 5.771,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N003",
+    "speaker": "narrator",
+    "text": "But every single drop inside that glass is older than the Sun.",
+    "startSec": 5.911,
+    "endSec": 10.239,
+    "clipEndSec": 10.389,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D001",
+    "speaker": "maya",
+    "text": "Where do you think all the water on Earth came from?",
+    "startSec": 10.529,
+    "endSec": 13.146,
+    "clipEndSec": 13.296,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D002",
+    "speaker": "troy",
+    "text": "I assumed it was just here.",
+    "startSec": 13.456,
+    "endSec": 15.017,
+    "clipEndSec": 15.167,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D003",
+    "speaker": "maya",
+    "text": "Nope. You're drinking alien water.",
+    "startSec": 15.327,
+    "endSec": 17.934,
+    "clipEndSec": 18.084,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D004",
+    "speaker": "troy",
+    "text": "Wait. What?!",
+    "startSec": 18.244,
+    "endSec": 19.471,
+    "clipEndSec": 19.621,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N004",
+    "speaker": "narrator",
+    "text": "Four point five billion years ago, Earth was bone dry.",
+    "startSec": 19.781,
+    "endSec": 23.935,
+    "clipEndSec": 24.085,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N005",
+    "speaker": "narrator",
+    "text": "No oceans. No rivers. No clouds.",
+    "startSec": 24.225,
+    "endSec": 27.693,
+    "clipEndSec": 27.843,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N006",
+    "speaker": "narrator",
+    "text": "Just a glowing ball of molten rock.",
+    "startSec": 27.983,
+    "endSec": 30.455,
+    "clipEndSec": 30.605,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N007",
+    "speaker": "narrator",
+    "text": "Yet today, seventy-one percent of our planet is covered in water.",
+    "startSec": 30.745,
+    "endSec": 35.038,
+    "clipEndSec": 35.188,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D004B",
+    "speaker": "troy",
+    "text": "Seventy-one percent?! Where did it all come from?",
+    "startSec": 35.328,
+    "endSec": 38.799,
+    "clipEndSec": 38.949,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D004C",
+    "speaker": "maya",
+    "text": "Outer space. Mostly.",
+    "startSec": 39.109,
+    "endSec": 41.204,
+    "clipEndSec": 41.354,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N008",
+    "speaker": "narrator",
+    "text": "So if Earth started dry, how did we end up drowning in oceans?",
+    "startSec": 41.514,
+    "endSec": 46.07,
+    "clipEndSec": 46.22,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N009",
+    "speaker": "narrator",
+    "text": "And why are you technically drinking dinosaur pee?",
+    "startSec": 46.36,
+    "endSec": 49.342,
+    "clipEndSec": 49.492,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "N010",
+    "speaker": "narrator",
+    "text": "Picture Earth right after it formed from swirling space dust.",
+    "startSec": 49.732,
+    "endSec": 53.768,
+    "clipEndSec": 53.918,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N011",
+    "speaker": "narrator",
+    "text": "The surface was two thousand degrees of angry lava.",
+    "startSec": 54.058,
+    "endSec": 57.605,
+    "clipEndSec": 57.755,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N012",
+    "speaker": "narrator",
+    "text": "Worse, Earth orbited way too close to the young Sun.",
+    "startSec": 57.895,
+    "endSec": 61.62,
+    "clipEndSec": 61.77,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N013",
+    "speaker": "narrator",
+    "text": "Astronomers call this invisible heat boundary the frost line.",
+    "startSec": 61.91,
+    "endSec": 65.762,
+    "clipEndSec": 65.912,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D005",
+    "speaker": "troy",
+    "text": "The frost line? Like a giant cosmic freezer aisle?",
+    "startSec": 66.052,
+    "endSec": 69.542,
+    "clipEndSec": 69.692,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N014",
+    "speaker": "narrator",
+    "text": "Exactly. Inside that line, sunlight boiled water into gas instantly.",
+    "startSec": 69.852,
+    "endSec": 75.51,
+    "clipEndSec": 75.66,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N015",
+    "speaker": "narrator",
+    "text": "Solar wind then blew that steam right out of the inner solar system.",
+    "startSec": 75.8,
+    "endSec": 79.928,
+    "clipEndSec": 80.078,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N016",
+    "speaker": "narrator",
+    "text": "Only beyond Jupiter could water freeze into solid ice.",
+    "startSec": 80.218,
+    "endSec": 84.025,
+    "clipEndSec": 84.175,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N017",
+    "speaker": "narrator",
+    "text": "So Earth had zero local water to build with.",
+    "startSec": 84.315,
+    "endSec": 87.242,
+    "clipEndSec": 87.392,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D006",
+    "speaker": "maya",
+    "text": "Earth started off dry, rocky, and completely broke.",
+    "startSec": 87.532,
+    "endSec": 91.527,
+    "clipEndSec": 91.677,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N018",
+    "speaker": "narrator",
+    "text": "Which meant our planet needed an outside delivery.",
+    "startSec": 91.837,
+    "endSec": 94.741,
+    "clipEndSec": 94.891,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N019",
+    "speaker": "narrator",
+    "text": "Cue the Late Heavy Bombardment.",
+    "startSec": 95.031,
+    "endSec": 97.017,
+    "clipEndSec": 97.167,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N020",
+    "speaker": "narrator",
+    "text": "Giant Jupiter shifted its orbit and shook the outer solar system.",
+    "startSec": 97.307,
+    "endSec": 101.567,
+    "clipEndSec": 101.717,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N021",
+    "speaker": "narrator",
+    "text": "Millions of icy space rocks got flung inward toward Earth.",
+    "startSec": 101.857,
+    "endSec": 105.79,
+    "clipEndSec": 105.94,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "S001",
+    "speaker": "specialist",
+    "text": "Special delivery! Ten trillion tons of space ice! Sign here!",
+    "startSec": 106.08,
+    "endSec": 110.838,
+    "clipEndSec": 110.988,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D006B",
+    "speaker": "troy",
+    "text": "Who even ordered this?!",
+    "startSec": 111.148,
+    "endSec": 112.625,
+    "clipEndSec": 112.775,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "S001B",
+    "speaker": "specialist",
+    "text": "Gravity did! No refunds!",
+    "startSec": 112.935,
+    "endSec": 115.301,
+    "clipEndSec": 115.451,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D007",
+    "speaker": "troy",
+    "text": "Wait. Giant ice boulders just crashed into us?",
+    "startSec": 115.611,
+    "endSec": 118.796,
+    "clipEndSec": 118.946,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N022",
+    "speaker": "narrator",
+    "text": "For hundreds of millions of years, non-stop.",
+    "startSec": 119.106,
+    "endSec": 122.387,
+    "clipEndSec": 122.537,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N023",
+    "speaker": "narrator",
+    "text": "They slammed into the crust, melted, and steamed into thick clouds.",
+    "startSec": 122.677,
+    "endSec": 127.37,
+    "clipEndSec": 127.52,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N024",
+    "speaker": "narrator",
+    "text": "Then it rained across the entire planet for millions of years straight.",
+    "startSec": 127.66,
+    "endSec": 132.165,
+    "clipEndSec": 132.315,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D008",
+    "speaker": "maya",
+    "text": "Cross out pure Earth water. Call it space-ice delivery.",
+    "startSec": 132.455,
+    "endSec": 136.492,
+    "clipEndSec": 136.642,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "N025",
+    "speaker": "narrator",
+    "text": "For decades, science textbooks blamed comets for the whole delivery.",
+    "startSec": 136.882,
+    "endSec": 141.038,
+    "clipEndSec": 141.188,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N026",
+    "speaker": "narrator",
+    "text": "Comets are basically giant dirty snowballs cruising from deep space.",
+    "startSec": 141.328,
+    "endSec": 145.905,
+    "clipEndSec": 146.055,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D009",
+    "speaker": "troy",
+    "text": "Case closed, right? Comets brought the oceans.",
+    "startSec": 146.195,
+    "endSec": 148.888,
+    "clipEndSec": 149.038,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N027",
+    "speaker": "narrator",
+    "text": "Not so fast. Water actually carries a hidden chemical fingerprint.",
+    "startSec": 149.198,
+    "endSec": 154.008,
+    "clipEndSec": 154.158,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N028",
+    "speaker": "narrator",
+    "text": "Normal hydrogen has just one proton in its core.",
+    "startSec": 154.298,
+    "endSec": 157.427,
+    "clipEndSec": 157.577,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N029",
+    "speaker": "narrator",
+    "text": "Heavy hydrogen, called deuterium, carries an extra neutron.",
+    "startSec": 157.717,
+    "endSec": 161.817,
+    "clipEndSec": 161.967,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "S002",
+    "speaker": "specialist",
+    "text": "Two hydrogens, one oxygen. Wait—why is this guy so heavy?",
+    "startSec": 162.107,
+    "endSec": 166.934,
+    "clipEndSec": 167.084,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D009B",
+    "speaker": "maya",
+    "text": "Because that's deuterium. It's like water's chubby cousin.",
+    "startSec": 167.244,
+    "endSec": 171.207,
+    "clipEndSec": 171.357,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N030",
+    "speaker": "narrator",
+    "text": "By counting heavy hydrogen, scientists can trace where water was born.",
+    "startSec": 171.517,
+    "endSec": 176.018,
+    "clipEndSec": 176.168,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N031",
+    "speaker": "narrator",
+    "text": "In 2014, Europe's Rosetta probe chased down a comet.",
+    "startSec": 176.308,
+    "endSec": 180.416,
+    "clipEndSec": 180.566,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N032",
+    "speaker": "narrator",
+    "text": "It sniffed the comet's vapor and checked the heavy-water ratio.",
+    "startSec": 180.706,
+    "endSec": 184.35,
+    "clipEndSec": 184.5,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N033",
+    "speaker": "narrator",
+    "text": "The result shocked astronomers around the world.",
+    "startSec": 184.64,
+    "endSec": 187.639,
+    "clipEndSec": 187.789,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N034",
+    "speaker": "narrator",
+    "text": "Comet water had three times too much heavy hydrogen.",
+    "startSec": 187.929,
+    "endSec": 191.404,
+    "clipEndSec": 191.554,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D010",
+    "speaker": "troy",
+    "text": "Wait. So it wasn't even comets?!",
+    "startSec": 191.694,
+    "endSec": 193.881,
+    "clipEndSec": 194.031,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N035",
+    "speaker": "narrator",
+    "text": "Most of it wasn't. The real match was asteroids.",
+    "startSec": 194.191,
+    "endSec": 197.723,
+    "clipEndSec": 197.873,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N036",
+    "speaker": "narrator",
+    "text": "Specifically, wet, muddy space rocks called carbonaceous chondrites.",
+    "startSec": 198.013,
+    "endSec": 202.792,
+    "clipEndSec": 202.942,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N037",
+    "speaker": "narrator",
+    "text": "Their chemical fingerprint matched Earth's oceans almost drop for drop.",
+    "startSec": 203.082,
+    "endSec": 207.243,
+    "clipEndSec": 207.393,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D011",
+    "speaker": "maya",
+    "text": "Comets brought a splash. Asteroids brought the whole swimming pool.",
+    "startSec": 207.533,
+    "endSec": 212.044,
+    "clipEndSec": 212.194,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N038",
+    "speaker": "narrator",
+    "text": "Wait. Where did those asteroids get their ice in the first place?",
+    "startSec": 212.354,
+    "endSec": 216.066,
+    "clipEndSec": 216.216,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N039",
+    "speaker": "narrator",
+    "text": "To answer that, we have to rewind before the Sun existed.",
+    "startSec": 216.356,
+    "endSec": 220.02,
+    "clipEndSec": 220.17,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N040",
+    "speaker": "narrator",
+    "text": "Four point six billion years ago, our neighborhood was a dark cloud.",
+    "startSec": 220.31,
+    "endSec": 224.973,
+    "clipEndSec": 225.123,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N041",
+    "speaker": "narrator",
+    "text": "Inside that freezing nebula floated two very different ingredients.",
+    "startSec": 225.263,
+    "endSec": 229.765,
+    "clipEndSec": 229.915,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N042",
+    "speaker": "narrator",
+    "text": "Hydrogen atoms forged in the very first minutes of the Big Bang.",
+    "startSec": 230.055,
+    "endSec": 234.391,
+    "clipEndSec": 234.541,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N043",
+    "speaker": "narrator",
+    "text": "And oxygen atoms cooked inside giant stars that exploded and died.",
+    "startSec": 234.681,
+    "endSec": 239.475,
+    "clipEndSec": 239.625,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D012",
+    "speaker": "troy",
+    "text": "So dead stars and the Big Bang made my bottled water?",
+    "startSec": 239.765,
+    "endSec": 243.374,
+    "clipEndSec": 243.524,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N044",
+    "speaker": "narrator",
+    "text": "Literally yes. Tiny dust grains acted like microscopic cosmic frying pans.",
+    "startSec": 243.684,
+    "endSec": 249.815,
+    "clipEndSec": 249.965,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N045",
+    "speaker": "narrator",
+    "text": "Freezing temperatures glued hydrogen and oxygen onto those specks of dust.",
+    "startSec": 250.105,
+    "endSec": 254.76,
+    "clipEndSec": 254.91,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "S006",
+    "speaker": "specialist",
+    "text": "Grab two hydrogens, hug one oxygen—boom! We made ice!",
+    "startSec": 255.05,
+    "endSec": 259.899,
+    "clipEndSec": 260.049,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D012B",
+    "speaker": "troy",
+    "text": "Wait, they just hugged in the dark and made water?",
+    "startSec": 260.209,
+    "endSec": 263.491,
+    "clipEndSec": 263.641,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D012C",
+    "speaker": "maya",
+    "text": "Best cosmic romance ever.",
+    "startSec": 263.801,
+    "endSec": 266.347,
+    "clipEndSec": 266.497,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N046",
+    "speaker": "narrator",
+    "text": "That ancient ice coated the dust before our Sun even turned on.",
+    "startSec": 266.657,
+    "endSec": 270.901,
+    "clipEndSec": 271.051,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N047",
+    "speaker": "narrator",
+    "text": "Later, those icy grains clumped into asteroids and comets.",
+    "startSec": 271.191,
+    "endSec": 275.281,
+    "clipEndSec": 275.431,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D013",
+    "speaker": "maya",
+    "text": "Half of Earth's water is literally older than daylight.",
+    "startSec": 275.571,
+    "endSec": 279.28,
+    "clipEndSec": 279.43,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N048",
+    "speaker": "narrator",
+    "text": "Every time you take a sip, you're drinking ancient starlight.",
+    "startSec": 279.59,
+    "endSec": 283.378,
+    "clipEndSec": 283.528,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D014",
+    "speaker": "troy",
+    "text": "Okay, that is actually pretty cool. Still weird, though.",
+    "startSec": 283.668,
+    "endSec": 287.58,
+    "clipEndSec": 287.73,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "N040",
+    "speaker": "narrator",
+    "text": "Just when scientists thought the case was settled, a huge twist hit.",
+    "startSec": 287.97,
+    "endSec": 292.633,
+    "clipEndSec": 292.783,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N041",
+    "speaker": "narrator",
+    "text": "What if some water was hiding inside Earth from day one?",
+    "startSec": 292.923,
+    "endSec": 297.426,
+    "clipEndSec": 297.576,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D013",
+    "speaker": "troy",
+    "text": "Inside? Like a giant underground swimming pool?",
+    "startSec": 297.716,
+    "endSec": 301.426,
+    "clipEndSec": 301.576,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N042",
+    "speaker": "narrator",
+    "text": "Deeper. Four hundred miles down, inside Earth's scorching mantle.",
+    "startSec": 301.736,
+    "endSec": 306.071,
+    "clipEndSec": 306.221,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N043",
+    "speaker": "narrator",
+    "text": "In 2014, geologists cracked open a rough diamond from Brazil.",
+    "startSec": 306.361,
+    "endSec": 311.155,
+    "clipEndSec": 311.305,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N044",
+    "speaker": "narrator",
+    "text": "Trapped inside was a rare blue crystal called ringwoodite.",
+    "startSec": 311.445,
+    "endSec": 317.576,
+    "clipEndSec": 317.726,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N045",
+    "speaker": "narrator",
+    "text": "And that crystal acted like a microscopic rock sponge.",
+    "startSec": 317.866,
+    "endSec": 322.521,
+    "clipEndSec": 322.671,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "S003",
+    "speaker": "specialist",
+    "text": "There could be three whole oceans locked inside the mantle!",
+    "startSec": 322.811,
+    "endSec": 326.67,
+    "clipEndSec": 326.82,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D013B",
+    "speaker": "troy",
+    "text": "Three oceans?! Inside solid rock?!",
+    "startSec": 326.98,
+    "endSec": 329.98,
+    "clipEndSec": 330.13,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "S003B",
+    "speaker": "specialist",
+    "text": "Yep! Squeezed tight under insane pressure!",
+    "startSec": 330.29,
+    "endSec": 333.983,
+    "clipEndSec": 334.133,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N046",
+    "speaker": "narrator",
+    "text": "Not sloshing liquid, but water molecules welded inside solid rock.",
+    "startSec": 334.293,
+    "endSec": 338.537,
+    "clipEndSec": 338.687,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N047",
+    "speaker": "narrator",
+    "text": "As tectonic plates collide and volcanoes erupt, that water escapes as steam.",
+    "startSec": 338.827,
+    "endSec": 342.917,
+    "clipEndSec": 343.067,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D014",
+    "speaker": "maya",
+    "text": "Earth was literally sweating out its own hidden oceans.",
+    "startSec": 343.207,
+    "endSec": 347.119,
+    "clipEndSec": 347.269,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "D014B",
+    "speaker": "troy",
+    "text": "Gross. Wait—are you saying volcanoes made my drinking water?",
+    "startSec": 347.509,
+    "endSec": 351.406,
+    "clipEndSec": 351.556,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D014C",
+    "speaker": "maya",
+    "text": "Yep. Earth burped it up as steam.",
+    "startSec": 351.716,
+    "endSec": 354.563,
+    "clipEndSec": 354.713,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N048",
+    "speaker": "narrator",
+    "text": "Even wilder, new meteorite studies revealed a third source.",
+    "startSec": 354.873,
+    "endSec": 358.661,
+    "clipEndSec": 358.811,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N049",
+    "speaker": "narrator",
+    "text": "Dust grains around the baby Sun trapped hydrogen gas straight from space.",
+    "startSec": 358.951,
+    "endSec": 363.671,
+    "clipEndSec": 363.821,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N050",
+    "speaker": "narrator",
+    "text": "That gas reacted with molten oxygen inside young Earth to brew fresh water.",
+    "startSec": 363.961,
+    "endSec": 369.266,
+    "clipEndSec": 369.416,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N051",
+    "speaker": "narrator",
+    "text": "So our planet ordered a cosmic combo meal.",
+    "startSec": 369.556,
+    "endSec": 372.645,
+    "clipEndSec": 372.795,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N052",
+    "speaker": "narrator",
+    "text": "Wet asteroids from outside, plus trapped star-gas from inside.",
+    "startSec": 372.935,
+    "endSec": 377.41,
+    "clipEndSec": 377.56,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D015",
+    "speaker": "troy",
+    "text": "Either way, zero percent of it started as Earth water.",
+    "startSec": 377.7,
+    "endSec": 381.079,
+    "clipEndSec": 381.229,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N053",
+    "speaker": "narrator",
+    "text": "Every single drop arrived from the cosmos, then got locked in.",
+    "startSec": 381.389,
+    "endSec": 385.763,
+    "clipEndSec": 385.913,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N053B",
+    "speaker": "narrator",
+    "text": "Even the deepest ocean trench is just a shallow puddle compared to that mantle tank.",
+    "startSec": 386.053,
+    "endSec": 391.179,
+    "clipEndSec": 391.329,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D015B",
+    "speaker": "maya",
+    "text": "Three hidden oceans under our shoes. Zero local ingredients.",
+    "startSec": 391.469,
+    "endSec": 396.168,
+    "clipEndSec": 396.318,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "N054",
+    "speaker": "narrator",
+    "text": "Once the oceans finally filled up, something remarkable happened.",
+    "startSec": 396.558,
+    "endSec": 400.717,
+    "clipEndSec": 400.867,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N055",
+    "speaker": "narrator",
+    "text": "They stayed right here.",
+    "startSec": 401.007,
+    "endSec": 402.335,
+    "clipEndSec": 402.485,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N056",
+    "speaker": "narrator",
+    "text": "Four billion years later, Earth still holds the exact same water budget.",
+    "startSec": 402.625,
+    "endSec": 407.595,
+    "clipEndSec": 407.745,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D016",
+    "speaker": "troy",
+    "text": "Wait. Doesn't water evaporate and float off into space?",
+    "startSec": 407.885,
+    "endSec": 411.616,
+    "clipEndSec": 411.766,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N057",
+    "speaker": "narrator",
+    "text": "Almost none. Earth operates like a sealed glass terrarium.",
+    "startSec": 411.926,
+    "endSec": 416.278,
+    "clipEndSec": 416.428,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N058",
+    "speaker": "narrator",
+    "text": "First, gravity pulls heavy water vapor back down as rain and snow.",
+    "startSec": 416.568,
+    "endSec": 421.389,
+    "clipEndSec": 421.539,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N059",
+    "speaker": "narrator",
+    "text": "Second, our spinning iron core generates a massive magnetic shield.",
+    "startSec": 421.679,
+    "endSec": 426.503,
+    "clipEndSec": 426.653,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N060",
+    "speaker": "narrator",
+    "text": "That invisible force field deflects fierce solar wind trying to strip our air away.",
+    "startSec": 426.793,
+    "endSec": 431.962,
+    "clipEndSec": 432.112,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N061",
+    "speaker": "narrator",
+    "text": "Just ask our neighbor, Mars.",
+    "startSec": 432.252,
+    "endSec": 434.212,
+    "clipEndSec": 434.362,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "S004",
+    "speaker": "specialist",
+    "text": "Hey! My magnetic field broke! Where are my oceans going?!",
+    "startSec": 434.502,
+    "endSec": 438.471,
+    "clipEndSec": 438.621,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D016B",
+    "speaker": "troy",
+    "text": "Wait, Mars used to have beaches?!",
+    "startSec": 438.781,
+    "endSec": 440.967,
+    "clipEndSec": 441.117,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D016C",
+    "speaker": "maya",
+    "text": "Huge ones. Until the Sun blew them away.",
+    "startSec": 441.277,
+    "endSec": 444.528,
+    "clipEndSec": 444.678,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N062",
+    "speaker": "narrator",
+    "text": "Billions of years ago, Mars had rivers, lakes, and shallow seas.",
+    "startSec": 444.838,
+    "endSec": 449.591,
+    "clipEndSec": 449.741,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N063",
+    "speaker": "narrator",
+    "text": "Without a magnetic shield, the Sun blasted Mars's water straight into space.",
+    "startSec": 449.881,
+    "endSec": 455.018,
+    "clipEndSec": 455.168,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N064",
+    "speaker": "narrator",
+    "text": "Today, Mars is a frozen, dusty desert.",
+    "startSec": 455.308,
+    "endSec": 458.556,
+    "clipEndSec": 458.706,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N065",
+    "speaker": "narrator",
+    "text": "Meanwhile, Earth kept its bottle cap screwed on tight.",
+    "startSec": 458.846,
+    "endSec": 462.36,
+    "clipEndSec": 462.51,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D017",
+    "speaker": "maya",
+    "text": "No new water comes in. Almost no old water leaves.",
+    "startSec": 462.65,
+    "endSec": 466.789,
+    "clipEndSec": 466.939,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N065B",
+    "speaker": "narrator",
+    "text": "You can boil it, freeze it, or shoot it into clouds.",
+    "startSec": 467.099,
+    "endSec": 470.525,
+    "clipEndSec": 470.675,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N065C",
+    "speaker": "narrator",
+    "text": "Sooner or later, it always falls right back onto Earth.",
+    "startSec": 470.815,
+    "endSec": 474.319,
+    "clipEndSec": 474.469,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N066",
+    "speaker": "narrator",
+    "text": "Which creates one deeply uncomfortable math problem for you.",
+    "startSec": 474.609,
+    "endSec": 478.118,
+    "clipEndSec": 478.268,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N067",
+    "speaker": "narrator",
+    "text": "If the total amount of water on Earth never changes...",
+    "startSec": 478.408,
+    "endSec": 481.67,
+    "clipEndSec": 481.82,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N068",
+    "speaker": "narrator",
+    "text": "Then every living creature in history shared the exact same supply.",
+    "startSec": 481.96,
+    "endSec": 486.389,
+    "clipEndSec": 486.539,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D018",
+    "speaker": "troy",
+    "text": "Hold on. Where are you going with this?",
+    "startSec": 486.679,
+    "endSec": 488.803,
+    "clipEndSec": 488.953,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D018A",
+    "speaker": "maya",
+    "text": "Oh, you're gonna hate this next part.",
+    "startSec": 489.113,
+    "endSec": 491.582,
+    "clipEndSec": 491.732,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "N069",
+    "speaker": "narrator",
+    "text": "Let's follow one single water molecule inside Troy's plastic bottle.",
+    "startSec": 491.972,
+    "endSec": 496.334,
+    "clipEndSec": 496.484,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N070",
+    "speaker": "narrator",
+    "text": "Call him Molecule Four Million, Eight Hundred Twelve Thousand.",
+    "startSec": 496.624,
+    "endSec": 500.361,
+    "clipEndSec": 500.511,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N071",
+    "speaker": "narrator",
+    "text": "Seventy million years ago, he falls as rain into a muggy swamp.",
+    "startSec": 500.651,
+    "endSec": 505.125,
+    "clipEndSec": 505.275,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N072",
+    "speaker": "narrator",
+    "text": "A thirsty Tyrannosaurus Rex bends down and takes a giant gulp.",
+    "startSec": 505.415,
+    "endSec": 510.034,
+    "clipEndSec": 510.184,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "S005",
+    "speaker": "specialist",
+    "text": "Refreshing! Now excuse me for five minutes.",
+    "startSec": 510.324,
+    "endSec": 513.343,
+    "clipEndSec": 513.493,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D018B",
+    "speaker": "troy",
+    "text": "Oh no. Please don't say what I think you're saying.",
+    "startSec": 513.653,
+    "endSec": 516.782,
+    "clipEndSec": 516.932,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D018C",
+    "speaker": "maya",
+    "text": "Oh, I'm definitely saying it.",
+    "startSec": 517.092,
+    "endSec": 519.201,
+    "clipEndSec": 519.351,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N073",
+    "speaker": "narrator",
+    "text": "Hours later, that molecule exits the dinosaur and evaporates into warm clouds.",
+    "startSec": 519.511,
+    "endSec": 524.991,
+    "clipEndSec": 525.141,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N074",
+    "speaker": "narrator",
+    "text": "Fast-forward sixty-nine million years into the Ice Age.",
+    "startSec": 525.281,
+    "endSec": 528.912,
+    "clipEndSec": 529.062,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N075",
+    "speaker": "narrator",
+    "text": "Now it's flowing down a freezing mountain river.",
+    "startSec": 529.202,
+    "endSec": 532.097,
+    "clipEndSec": 532.247,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N076",
+    "speaker": "narrator",
+    "text": "A Neanderthal scoops a handful, drinks up, and walks away.",
+    "startSec": 532.387,
+    "endSec": 536.275,
+    "clipEndSec": 536.425,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N076B",
+    "speaker": "narrator",
+    "text": "Later, that same molecule washes into an ancient river, then the sea.",
+    "startSec": 536.565,
+    "endSec": 541.531,
+    "clipEndSec": 541.681,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N076C",
+    "speaker": "narrator",
+    "text": "Centuries pass. A medieval farmer pulls it from a stone well.",
+    "startSec": 541.821,
+    "endSec": 546.364,
+    "clipEndSec": 546.514,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N076D",
+    "speaker": "narrator",
+    "text": "Then a modern city treatment plant pumps it straight into a plastic bottle.",
+    "startSec": 546.654,
+    "endSec": 551.15,
+    "clipEndSec": 551.3,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N077",
+    "speaker": "narrator",
+    "text": "Because water never leaves Earth, it just keeps looping forever.",
+    "startSec": 551.44,
+    "endSec": 555.598,
+    "clipEndSec": 555.748,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D019",
+    "speaker": "maya",
+    "text": "It's been recycled through every living thing for millions of years.",
+    "startSec": 555.888,
+    "endSec": 559.867,
+    "clipEndSec": 560.017,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D020",
+    "speaker": "troy",
+    "text": "Wait. So my water bottle is...",
+    "startSec": 560.177,
+    "endSec": 562.714,
+    "clipEndSec": 562.864,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D021",
+    "speaker": "maya",
+    "text": "Yeah. That's Neanderthal pee.",
+    "startSec": 563.024,
+    "endSec": 565.506,
+    "clipEndSec": 565.656,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D022",
+    "speaker": "troy",
+    "text": "Ew! I was literally about to chug that!",
+    "startSec": 565.816,
+    "endSec": 568.666,
+    "clipEndSec": 568.816,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D022B",
+    "speaker": "maya",
+    "text": "Cheers! To our paleolithic ancestors!",
+    "startSec": 568.976,
+    "endSec": 571.989,
+    "clipEndSec": 572.139,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D022C",
+    "speaker": "troy",
+    "text": "Stop clinking my bottle!",
+    "startSec": 572.299,
+    "endSec": 573.94,
+    "clipEndSec": 574.09,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N078",
+    "speaker": "narrator",
+    "text": "Statistically, a single glass of tap water holds billions of recycled molecules.",
+    "startSec": 574.25,
+    "endSec": 579.574,
+    "clipEndSec": 579.724,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N079",
+    "speaker": "narrator",
+    "text": "Every sip has passed through oceans, clouds, dinosaurs, and ancient humans.",
+    "startSec": 579.864,
+    "endSec": 585.42,
+    "clipEndSec": 585.57,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D023",
+    "speaker": "troy",
+    "text": "Great. You officially ruined hydration for me.",
+    "startSec": 585.71,
+    "endSec": 588.904,
+    "clipEndSec": 589.054,
+    "pauseAfter": 0.24
+  },
+  {
+    "id": "N080",
+    "speaker": "narrator",
+    "text": "Okay, before you swear off water forever, here's the good news.",
+    "startSec": 589.294,
+    "endSec": 593.562,
+    "clipEndSec": 593.712,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N081",
+    "speaker": "narrator",
+    "text": "Nature runs the planet's greatest filtration system.",
+    "startSec": 593.852,
+    "endSec": 597.059,
+    "clipEndSec": 597.209,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N082",
+    "speaker": "narrator",
+    "text": "When water evaporates, it leaves all the gross stuff behind.",
+    "startSec": 597.349,
+    "endSec": 601.072,
+    "clipEndSec": 601.222,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N083",
+    "speaker": "narrator",
+    "text": "Only pure H-two-O rises into the sky to form fresh white clouds.",
+    "startSec": 601.362,
+    "endSec": 606.469,
+    "clipEndSec": 606.619,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N084",
+    "speaker": "narrator",
+    "text": "Then rain filters down through miles of sand, gravel, and porous rock.",
+    "startSec": 606.759,
+    "endSec": 611.98,
+    "clipEndSec": 612.13,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N084B",
+    "speaker": "narrator",
+    "text": "Microbes and minerals scrub out any leftover traces of the past.",
+    "startSec": 612.27,
+    "endSec": 616.401,
+    "clipEndSec": 616.551,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N084C",
+    "speaker": "narrator",
+    "text": "By the time it reaches your tap, it's been distilled millions of times.",
+    "startSec": 616.691,
+    "endSec": 620.911,
+    "clipEndSec": 621.061,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N085",
+    "speaker": "narrator",
+    "text": "So the water in your bottle is chemically spotless.",
+    "startSec": 621.201,
+    "endSec": 624.46,
+    "clipEndSec": 624.61,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "D024A",
+    "speaker": "maya",
+    "text": "Zero dino residue left. Promise.",
+    "startSec": 624.75,
+    "endSec": 627.604,
+    "clipEndSec": 627.754,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D024",
+    "speaker": "troy",
+    "text": "Clean, sure. Still mentally scarred, though.",
+    "startSec": 627.914,
+    "endSec": 631.2,
+    "clipEndSec": 631.35,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D024B",
+    "speaker": "maya",
+    "text": "You're welcome. Hydration is a team sport across four billion years.",
+    "startSec": 631.51,
+    "endSec": 636.568,
+    "clipEndSec": 636.718,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D024C",
+    "speaker": "troy",
+    "text": "Worst team sport ever.",
+    "startSec": 636.878,
+    "endSec": 638.71,
+    "clipEndSec": 638.86,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N086",
+    "speaker": "narrator",
+    "text": "Try looking at that glass differently.",
+    "startSec": 639.02,
+    "endSec": 641.077,
+    "clipEndSec": 641.227,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N087",
+    "speaker": "narrator",
+    "text": "It is a four-point-five-billion-year-old cosmic time capsule.",
+    "startSec": 641.367,
+    "endSec": 645.41,
+    "clipEndSec": 645.56,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N088",
+    "speaker": "narrator",
+    "text": "Hydrogen born in the Big Bang.",
+    "startSec": 645.7,
+    "endSec": 647.752,
+    "clipEndSec": 647.902,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N089",
+    "speaker": "narrator",
+    "text": "Oxygen forged inside exploding stars.",
+    "startSec": 648.042,
+    "endSec": 651.157,
+    "clipEndSec": 651.307,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N090",
+    "speaker": "narrator",
+    "text": "Delivered by wet asteroids, guarded by Earth's magnetic core.",
+    "startSec": 651.447,
+    "endSec": 655.98,
+    "clipEndSec": 656.13,
+    "pauseAfter": 0.14
+  },
+  {
+    "id": "N091",
+    "speaker": "narrator",
+    "text": "And borrowed for just a few minutes by you.",
+    "startSec": 656.27,
+    "endSec": 658.836,
+    "clipEndSec": 658.986,
+    "pauseAfter": 0.45
+  },
+  {
+    "id": "D025",
+    "speaker": "maya",
+    "text": "Where do you think all the water on Earth came from?",
+    "startSec": 659.436,
+    "endSec": 662.226,
+    "clipEndSec": 662.376,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D026",
+    "speaker": "troy",
+    "text": "I assumed it was just here.",
+    "startSec": 662.536,
+    "endSec": 664.128,
+    "clipEndSec": 664.278,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D027",
+    "speaker": "maya",
+    "text": "Nope. You're drinking alien water.",
+    "startSec": 664.438,
+    "endSec": 667.069,
+    "clipEndSec": 667.219,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D028",
+    "speaker": "troy",
+    "text": "Kind of badass, though. Swimming Through Alien Water.",
+    "startSec": 667.379,
+    "endSec": 670.897,
+    "clipEndSec": 671.047,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D029",
+    "speaker": "maya",
+    "text": "Swimming Through Alien Water. A young adult novel.",
+    "startSec": 671.207,
+    "endSec": 674.779,
+    "clipEndSec": 674.929,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "D030",
+    "speaker": "troy",
+    "text": "I'd read it. Right after I buy a new water filter.",
+    "startSec": 675.089,
+    "endSec": 677.922,
+    "clipEndSec": 678.072,
+    "pauseAfter": 0.16
+  },
+  {
+    "id": "N092",
+    "speaker": "narrator",
+    "text": "Subscribe for more weird stories hiding in plain sight.",
+    "startSec": 678.232,
+    "endSec": 681.947,
+    "clipEndSec": 682.097,
+    "pauseAfter": 0.14
+  }
+]

@@ -1,0 +1,122 @@
+Yes—building it **chapter-by-chapter / rule-by-rule** is the right call. A 10-minute video with 1.5–2.5s pacing needs ~250–280 shots total; 
+doing it one chunk at a time keeps every cut sharp, prevents static filler, and lets your Remotion agent build and test each room's reusable 
+props cleanly.
+
+Here are the **Global Rules (Museum Edition)** plus **Chunk 1: Cold Open, Scene & Rules Promise (`0:00–1:37`)**.
+
+---
+
+## Global Rules for Your Remotion Agent (Paste First)
+* **Pre-roll:** Add a `1.0s` black **"FICTION"** card before VO starts. All timestamps below are relative to VO start (`0.00s`), estimated at 
+~170 wpm—snap sub-cuts to final VO word timestamps once generated.
+* **Shot pacing:** Nothing over `3.5s` (most shots `1.5–2.6s`). Only hold longer on intentional dread beats later.
+* **Art cost tiers:** `A` = camera move/crop/overlay on existing art; `B` = new background, prop, or Document Mode UI; `C` = new character 
+pose/angle.
+* **Color script:**
+  * **Sunlit Saturday Warmth** (limestone, skylight gold, bright red velvet ropes, protagonist's **blue jacket** as visual anchor).
+  * **Cold Fluorescent/Slate** for reflections and the workshop (Rules 2 & 4).
+  * **Pitch Black + Spotlight Cones** for the dark wing (Rule 3).
+  * **Document Mode** (flat warm aged paper, zero grain, zero camera drift) for official files/ledgers.
+  * **No red UI callouts**—reserve red strictly for velvet ropes and the Rule 4 sneaker; use crisp white, brass/amber, or green for graphics.
+* **Look & Audio:** Animate characters on 2s (12 fps), subtle handheld drift, light film grain, breathing vignette. Every shot gets a sound 
+cue; **J-cuts** lead by ~0.5s on key transitions.
+
+---
+
+## Chunk 1: Cold Open, Scene & Rules Promise (`0.00–97.00s`)
+
+### The Hook & Clarifier (`0.00–23.60s`)
+| # | Time | Shot & Camera | What Happens | Cost |
+|---|---|---|---|---|
+| 1 | 0.00–2.40 | Extreme wide, slow push-in | Sunlit Sculpture Hall. Colorful visitors stroll between marble pedestals; protagonist in 
+**blue jacket** enters center-bottom. *Sound: bright echoing hall chatter.* | B |
+| 2 | 2.40–4.60 | Medium wide, snap cut | Every visitor stops mid-step at once, lifting one leg over the **red velvet ropes**. *Sound: all 
+footsteps cut to dead silence.* | C |
+| 3 | 4.60–6.80 | Crash zoom #1 | Frozen crowd rigid behind the ropes. Protagonist freezes. *"Don't stand still."* *Sound: single hollow 
+museum chime.* | C |
+| 4 | 6.80–9.00 | Insert, pocket/hand | Hand starts pulling a phone out; clean white/amber slash crosses it out (*"Don't pull out your 
+phone"*). *Sound: low sub-thump.* | B |
+| 5 | 9.00–11.10 | ECU hand & display glass | Fingertips hover an inch from a glass case, then pull back (*"Don't touch the glass"*). *Sound: 
+faint glass hum.* | B |
+| 6 | 11.10–13.40 | ECU eye | Tight crop on a frozen visitor's unblinking pupil (*"Don't look closely at their eyes"*). *Sound: thin high 
+ring.* | C |
+| 7 | 13.40–15.90 | Medium parallax pan | Slow pan across 4 rigid strangers inside the ropes (*"Not a flash mob"*). *Sound: zero room tone.* 
+| A |
+| 8 | 15.90–18.40 | Macro collar/chest | Tight crop on a frozen tourist's scarf and coat—zero breathing motion. *Sound: dead air.* | A |
+| 9 | 18.40–21.00 | Tight face, 3-frame blink test | Another frozen woman's chest stays locked still. Overlaid breath lines stay flat (`0`). 
+*Sound: one slow heartbeat.* | A |
+| 10 | 21.00–23.60 | Wide, slow pull-back | Twenty rigid figures inside the ropes under warm skylights, utterly still. *Sound: J-cut crowd 
+noise swells 0.5s early.* | A |
+
+### Saturday Setup (`23.60–55.20s`)
+| # | Time | Shot & Camera | What Happens | Cost |
+|---|---|---|---|---|
+| 11 | 23.60–26.00 | Wide atrium, timestamp | Bright lobby entrance, glass skylights; subtle **`2:14 PM`** stamp in corner. *Sound: warm 
+weekend bustle.* | B |
+| 12 | 26.00–28.60 | Insert, counter | Hands pass a winter coat across coat check; plastic tag **`#44`** slides into his blue jacket pocket. 
+*Sound: plastic tag clack.* | B |
+| 13 | 28.60–31.40 | Close, top-down chest | Gray **audio-guide lanyard** slips over his neck; tiny green LED clicks on. *Sound: soft switch 
+click.* | B |
+| 14 | 31.40–34.00 | Side tracking | Sunlit marble reflections; SVG kids dragging feet, parents holding folded maps. *Sound: kid sighing, 
+paper fold.* | A |
+| 15 | 34.00–36.40 | Insert, plaque | Wall plaque beside a statue (`ROMAN BUST — C. 140 CE`) as visitors pass. *Sound: casual chatter.* | B |
+| 16 | 36.40–38.80 | Wide Sculpture Hall | Blue jacket walks beneath the tall limestone arch into the hall. *Sound: steady shoe clicks.* | A 
+|
+| 17 | 38.80–40.50 | Hard cut, wide | Every shoe on the marble stops on the exact same frame. *Sound: ALL audio drops to silence.* | A |
+| 18 | 40.50–42.60 | 3 rapid cuts (0.7s each) | Half-open mouth / paper brochure frozen mid-turn / coffee cup held flat. *Sound: three dry 
+ticks.* | A |
+| 19 | 42.60–45.50 | Medium pan | Thirty strangers turn toward pedestals, step calmly over **red velvet ropes**, and lock rigid. *Sound: soft 
+rope rustle.* | C |
+| 20 | 45.50–48.20 | Close, coat edge | A coat hem hangs tilted mid-swing without dropping back down. *Sound: heavy silence.* | A |
+| 21 | 48.20–50.60 | ECU eye | Woman beside a bronze bust—eyelid frozen halfway down, mid-blink. *Sound: dry clock tick.* | A |
+| 22 | 50.60–52.80 | Low angle, boots | Protagonist's boots plant dead still on the tile. *Sound: sharp heel stop.* | A |
+| 23 | 52.80–55.20 | Top-down boots + rings | Three faint pulse rings ripple around his stopped boots (`1… 2… 3…`). *Sound: three slow 
+heartbeats.* | A |
+
+### The Guard Intervenes (`55.20–80.80s`)
+| # | Time | Shot & Camera | What Happens | Cost |
+|---|---|---|---|---|
+| 24 | 55.20–57.60 | Tight insert | A calloused hand clamps onto his **blue jacket sleeve** and yanks forward. *Sound: sharp fabric snap.* | 
+C |
+| 25 | 57.60–60.20 | Medium tracking | Older security guard falls into step beside him; gray uniform, **badge slightly crooked**. *Sound: two 
+steady pairs of footsteps.* | C |
+| 26 | 60.20–62.60 | Insert, belt | Close crop on the guard's hip: walkie-talkie dial clearly turned **OFF**. *Sound: faint dead-mic hum.* | 
+B |
+| 27 | 62.60–65.40 | Profile two-shot, moving | Guard stares straight ahead down the aisle. J-cut whisper: *"Keep walking."* *Sound: measured 
+footsteps.* | C |
+| 28 | 65.40–68.20 | POV aisle glide | Marble floor glides smoothly past blurred velvet ropes and rigid figures on both sides. *Sound: steady 
+1-2-3-4 cadence.* | A |
+| 29 | 68.20–71.00 | Close, protagonist | Shoulders drop forced-casual, eyes scanning ahead without turning his head. *Sound: quiet 
+breathing.* | A |
+| 30 | 71.00–74.00 | OTS past guard | Guard's lips barely move: *"Act like you're browsing. Count your steps."* *Sound: crisp shoe clicks.* | 
+A |
+| 31 | 74.00–77.40 | Low tracking, boots | Two pairs of shoes moving in calm, unbroken rhythm past a marble plinth. *Sound: rhythmic 
+heel-toe.* | A |
+| 32 | 77.40–80.80 | Wide rear, slow push | Both figures walk toward the Portrait Gallery arch between rows of frozen spectators. *Sound: low 
+tension drone rises.* | A |
+
+### Rules Promise & Teaser (`80.80–97.00s`)
+| # | Time | Shot & Camera | What Happens | Cost |
+|---|---|---|---|---|
+| 33 | 80.80–83.40 | Insert, brass wall clock | Hands sit at `2:15 PM`; a crisp graphic arc highlights `5:00 PM` unlock. *Sound: brass tick.* 
+| B |
+| 34 | 83.40–86.40 | Top-down museum map | Clean architectural floorplan lights up 5 connected zones in sequence (*"five rules"*). *Sound: 5 
+soft map pings.* | B |
+| 35 | 86.40–89.80 | Same map, pulse on Zone 4 | Zone 4 (`Staff Corridor`) flickers bright amber (*"Pay attention to the fourth one"*). 
+*Sound: deeper low chime.* | A |
+| 36 | 89.80–93.40 | ECU boots + shadow | A tiny dark shape slides near a walking shoe—cut right before it touches (*"if something 
+drops..."*). *Sound: faint rubber scrape.* | B |
+| 37 | 93.40–97.00 | ECU floor plaque card | Blank white cardstock slams flat beside two rigid boots (`"mount you to the floor"`). Hard cut 
+to Rule 1. *Sound: crisp card snap + silence.* | B |
+
+---
+
+## Chunk 1 Reusable Props (Build Once, Reuse Later)
+1. **Protagonist rig (Blue Jacket):** Front/profile walk cycle (12 fps), boots crop, hand crop, eye ECU.
+2. **Older Security Guard rig:** Profile walk cycle, crooked badge, belt walkie-talkie (`OFF`), clipboard (used in Rule 2 & Reveal).
+3. **Sculpture Hall SVG set:** Skylight beams, limestone arches, marble pedestals, red velvet ropes, frozen visitor silhouettes 
+(cloned/varied).
+4. **Key Props:** Coat-check plastic tag `#44`, gray audio-guide lanyard (with green/amber LED states), blank white exhibit plaque card, 
+`2:14→5:00 PM` clock, top-down 5-zone museum floorplan.
+
+Next up is **Rule 1 (`1:37–3:00` — into the Portrait Gallery, camera tourist failing, audio-guide 3-beep reveal)**. Ready for Rule 1?
