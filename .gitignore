@@ -1,12 +1,10 @@
 # ── dependencies (real dirs AND the shared node_modules symlinks) ──
 **/node_modules
 
-# ── rendered outputs: keep ONE small capability example only ──────
-# Ignore everything inside any out/ dir, then re-include a single
-# demo render so the repo shows what the pipeline produces.
-**/out/*
-!**/4.uniq-crm/out/
-!**/4.uniq-crm/out/final.mp4
+# ── per-project builds (not uploaded; showcase now uses YouTube) ──
+# The reusable recipe lives in the shared kit + reference + this README.
+# Each concrete video is built under projects/<name> and stays local.
+projects/
 
 # ── generated audio: reproducible via scripts ─────────────────────
 # Piper TTS voice models (binary, re-downloaded at build time)

@@ -9,43 +9,30 @@ chapter — so it documents the *process*, not just the output.
 
 ## Showcase
 
-Sample render from the pipeline — **Uniq CRM**, a ~77 s product explainer (1080p, 60 fps):
+A render from the pipeline — **Uniq CRM**, a ~77 s product explainer (1080p, 60 fps).
+The full 10-minute horror-documentary (**The Saturday Museum**) and other builds
+are hosted on YouTube; this repo keeps the reusable recipe, not the video files.
 
 <p align="center">
-  <img alt="Uniq CRM — 2D SVG cartoon product explainer" src="projects/4.uniq-crm/out/final.mp4" width="880" />
+  <iframe width="880" height="495" src="https://www.youtube.com/embed/ujXTOGUPveg" title="Uniq CRM — 2D SVG cartoon product explainer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </p>
-
-> Committed as a real file so it plays inline on GitHub. The full 10-minute
-> horror-documentary built this session (**The Saturday Museum**) is *not*
-> committed (its 128 MB output is git-ignored) — see the project index for the recipe.
 
 ## What's inside
 
 - **The 5-pillar style spec** — study notes distilled from *Paper Billions*:
-  script pattern, art/prop style, editing pace, camera framing, audio design.
-- **Shared starter kit** — `guy.tsx` (character rig), `kit.tsx` (camera /
-  parallax / color-grade / text-card / whip-pan), SFX library, and render scripts.
-- **7 example projects** (index below), each a self-contained Remotion sub-project
-  with its shot-by-shot spec and (where kept) source.
-- **Scripts** — Gemini TTS (`tts-gemini.mjs`), word alignment (`vo-to-words.mjs`),
-  synthwave bed generation (`kartun-bed.mjs`, `museum-bed.mjs`), contact-sheet
-  stills (`stills.mjs` / `frame-stills.mjs`), and the macOS 13 render workaround.
-
-## Project index
-
-| # | Project | Type | Notes |
-|---|---------|------|-------|
-| 1 | [lost-in-the-woods](projects/1.lostinwood/) | horror-documentary | Cold open + 5 survival rules; the original template |
-| 2 | [microservices test](projects/2.test-benchmark/ · [v2](projects/2.test-benchmark-v2/) · [v3](projects/2.test-benchmark-v3/)) | explainer | Benchmarks of the pipeline across 3 iterations |
-| 3 | [flight lands early](projects/3.flight-lands-early/) | explainer | Single-topic, ~90 s |
-| 4 | [Uniq CRM](projects/4.uniq-crm/) | product explainer | **The sample above** (~77 s) |
-| 5 | [Uniq HR](projects/5.uniq-hr/) | product explainer | Two-mode music-bed demo |
-| 6 | [water & earth](projects/6.water-earth/) | explainer | 16:9 + 9:16 |
-| 7 | [The Saturday Museum](projects/7.museum/) | horror-documentary | **10 min, 7 chapters** — this session's build; output git-ignored, recipe kept |
-
-The shared recipe lives in [`berita-kartun-by-saiful/`](berita-kartun-by-saiful/)
-(kit + SFX) and [`reference/paper-billions-yB0ZCC9-gfw/`](reference/paper-billions-yB0ZCC9-gfw/)
-(the 5 study notes).
+  script pattern, art/prop style, editing pace, camera framing, audio design
+  ([`reference/paper-billions-yB0ZCC9-gfw/`](reference/paper-billions-yB0ZCC9-gfw/)).
+- **The shared starter kit** ([`berita-kartun-by-saiful/`](berita-kartun-by-saiful/)) —
+  Remotion templates, the `guy.tsx` character rig, `kit.tsx` (camera / parallax /
+  color-grade / text-card / whip-pan), the SFX library, and the build scripts:
+  synthwave bed generation (`kartun-bed.mjs`), frame stills + contact sheets
+  (`stills.mjs`, `sheet.py`), word-level transcription (`transcribe.mjs`), and
+  ElevenLabs TTS (`tts-elevenlabs.mjs`).
+- **The playbook** (below) — prompt templates for short + long videos and the
+  macOS 13 Remotion render workaround.
+- **The output videos** — hosted on YouTube (e.g. the Uniq CRM sample above).
+  This repo intentionally keeps only the reusable recipe, not the per-project
+  builds or their MP4s.
 
 ---
 
@@ -75,8 +62,10 @@ Remotion `4.0.548`'s bundled `ffmpeg` targets macOS 15 (`_AVCaptureDeviceTypeCon
    BIN_DIR="$(cd "$(dirname "$0")/bin" && pwd)"
    npx remotion render <CompId> out/test.mp4 --binaries-directory="$BIN_DIR" --concurrency=1 --timeout=60000
    ```
-   Working example: [projects/2.test-benchmark-v3/scripts/render.sh](projects/2.test-benchmark-v3/scripts/render.sh)
-3. **`scripts/stills.mjs`:** Pass `browserExecutable` to `selectComposition` and `renderStill` (see [projects/2.test-benchmark-v3/scripts/stills.mjs](projects/2.test-benchmark-v3/scripts/stills.mjs)).
+    Working example: the shared kit's [scripts/](berita-kartun-by-saiful/scripts/)
+    ships the `stills.mjs` / `sheet.py` contact-sheet tooling; each project adds a
+    `scripts/bin/ffmpeg` wrapper + `render.sh` for this command.
+ 3. **`scripts/stills.mjs`:** Pass `browserExecutable` to `selectComposition` and `renderStill` (see [berita-kartun-by-saiful/scripts/stills.mjs](berita-kartun-by-saiful/scripts/stills.mjs)).
 
 ---
 
