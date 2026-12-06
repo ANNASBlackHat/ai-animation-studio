@@ -37,6 +37,8 @@ reference/**/*.webm
 
 # ── temp / tooling / OS ───────────────────────────────────────────
 **/tmp/
+tts/out/
+tts/test_*.wav
 **/.DS_Store
 .DS_Store
 .claude/
