@@ -22,14 +22,18 @@ are hosted on YouTube; this repo keeps the reusable recipe, not the video files.
 - **The 5-pillar style spec** — study notes distilled from *Paper Billions*:
   script pattern, art/prop style, editing pace, camera framing, audio design
   ([`reference/paper-billions-yB0ZCC9-gfw/`](reference/paper-billions-yB0ZCC9-gfw/)).
+- **Zero-shot multi-voice TTS (`tts/`)** — [`tts/generate.py`](tts/generate.py)
+  with reference voices in [`tts/en/`](tts/en/) (`narrator`, `maya`, `troy`,
+  `specialist`) via [OmniVoice](https://github.com/k2-fsa/OmniVoice), runnable
+  locally or offloaded to a Google Colab GPU (`--colab --gpu T4`).
 - **The shared starter kit** ([`berita-kartun-by-saiful/`](berita-kartun-by-saiful/)) —
   Remotion templates, the `guy.tsx` character rig, `kit.tsx` (camera / parallax /
   color-grade / text-card / whip-pan), the SFX library, and the build scripts:
   synthwave bed generation (`kartun-bed.mjs`), frame stills + contact sheets
-  (`stills.mjs`, `sheet.py`), word-level transcription (`transcribe.mjs`), and
-  ElevenLabs TTS (`tts-elevenlabs.mjs`).
-- **The playbook** (below) — prompt templates for short + long videos and the
-  macOS 13 Remotion render workaround.
+  (`stills.mjs`, `sheet.py`), word-level transcription (`transcribe.mjs` /
+  `transcribe-local.mjs`), and ElevenLabs TTS (`tts-elevenlabs.mjs`).
+- **The playbook** (below) — prompt templates for short + long videos, `instabox`
+  cloud Linux rendering (recommended over macOS 13), and post-render glitch scans.
 - **The output videos** — hosted on YouTube (e.g. the Uniq CRM sample above).
   This repo intentionally keeps only the reusable recipe, not the per-project
   builds or their MP4s.
@@ -50,9 +54,14 @@ Point any AI builder at these 5 files before planning or coding:
 
 ---
 
-## 2. macOS 13 (Ventura) Remotion Render Setup
+## 2. Rendering Setup: Cloud Linux (`instabox`, Recommended) vs. macOS 13
 
-Remotion `4.0.548`'s bundled `ffmpeg` targets macOS 15 (`_AVCaptureDeviceTypeContinuityCamera` crash → `write EPIPE`), and Chromium's default GPU compositor can produce 2×3/3×3 tile glitches on animated SVGs. Use these three fixes in every project:
+**Prefer `instabox` (cloud Linux) for rendering.** On macOS 13 (Ventura), Remotion `4.0.548`'s bundled `ffmpeg` crashes (`_AVCaptureDeviceTypeContinuityCamera` → `write EPIPE`), and even with `swiftshader`, macOS system Chrome can still produce random **1-frame partial grey tile-paint glitches** on animated SVGs. Linux `chrome-headless-shell` on `instabox` renders **4–5× faster** (`--concurrency=4`) with **0 tile-paint glitches**:
+
+- Push the project (`src/`, `public/`, `package.json`, `tsconfig.json`) once, strip `@remotion/compositor-darwin-x64` from `package.json` on the Linux box, and run `npm install`.
+- For each subsequent chapter, only push `src/` (~60–80 KB), pass `--timeout 600` to `instabox exec`, render stills + mastered `Act<N>.mp4` on the box, pull `out/Act<N>.mp4`, and `instabox suspend <box>` when idle.
+
+If rendering locally on **macOS 13 (Ventura)**, use these three workarounds (and always run the Step C `MAD` blink scan afterward):
 
 1. **`remotion.config.ts`:**
    - Set `Config.setBrowserExecutable("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")`
@@ -102,39 +111,46 @@ Phase 2 (Build, Check & Render):
 
 ## 4. Workflow & Prompts: Long Video (~10 Minutes)
 
-**Do not build a 10-minute video in one pass.** At Paper Billions' pace (`~1.3–1.7s` per beat), 10 minutes requires `350–450` shots. Build it in **Master Spine → Per-Chapter (`60–90s`) Batches**:
+**Do not build a 10-minute video in one pass.** At Paper Billions' pace (`~1.3–1.7s` per beat), 10 minutes requires `250–400` shots. Build it in **Master Spine → Shot-by-Shot Specs → Per-Chapter (`60–120s`) Batches → Concatenation**:
 
-### Step A — Batch 0: Master Blueprint & Shared Kit (Whole 10 Min)
+### Step A — Batch 0: Master Blueprint, OmniVoice VO & Shared Kit (Whole 10 Min)
 
 Lock cross-chapter callbacks, recurring characters, full audio, and shared sets/props once up front:
 
 ```text
-Read all 5 study notes in reference/paper-billions-yB0ZCC9-gfw/ and berita-kartun-by-saiful/.
+Read all 5 study notes in reference/paper-billions-yB0ZCC9-gfw/ and check tts/en/ (narrator, maya, troy, specialist).
 
 For this 10-minute video in projects/<PROJECT_FOLDER> on "<TOPIC>", execute ONLY Batch 0:
 1. Write PLAN.md containing the complete ~1,500–1,650 word script divided into 60–90s chapters (Cold Open + Act 1..N), locking the verbatim Hook->Finale callback, recurring characters, and central metaphor callbacks across chapters.
-2. Generate the full multi-voice VO (<ElevenLabs / Gemini TTS / Piper>), words.json, and filtered two-mode music beds (bed_main.wav + bed_calm.wav).
-3. Build the shared visual kit (kit.tsx, guy.tsx, cast.ts, sets.tsx, props.tsx) and macOS 13 render setup (swiftshader + scripts/bin/ffmpeg).
+2. Generate the full multi-voice VO using OmniVoice (`tts/generate.py --lang en --manifest ... --colab --gpu T4`, fallback local) + FFmpeg post-processing (`gen-audio.mjs` -> `voice.mp3`, `cues.json`, `cues.ts`).
+3. Run word-level Whisper alignment (`words.json`, via Colab GPU if available or local `transcribe-local.mjs` fallback).
+4. Generate filtered two-mode music beds (`bed_main.wav` + `bed_calm.wav`) sized to `VOICE_DUR + 30s` AFTER `voice.mp3` finishes (OmniVoice runs ~130–145 WPM, so ~1,500 words ≈ 11–12 min).
+5. Build the shared visual kit (`kit.tsx`, `guy.tsx`, `cast.ts`, `sets.tsx`, `props.tsx`) and render setup (`swiftshader` + `scripts/bin/ffmpeg`).
 Pause after Batch 0 and show me PLAN.md before building any chapters.
 ```
 
-### Step B — Batch 1..N: Build & Verify One `60–90s` Chapter at a Time
+### Step A.5 — Per-Chapter Shot-by-Shot Production Specs
 
-Each chapter lives in its own file (`scenesAct1.tsx`, `scenesAct2.tsx`, …) and gets its own standalone `<Composition>` (`Act1`, `Act2`, …) in `src/Root.tsx` so still inspection and test renders stay fast:
+After `PLAN.md` and `cues.json` are approved, generate a `shot-by-shot-production/` folder with one `.md` file per chapter (`0.cold-open.md`, `1.act-1.md`, …) snapped to the **exact timestamps in `cues.json`**, specifying camera moves, `2.5D` parallax, `WhipPan`, `MangaSpeedlines`, `OtsShoulder`, `TornPaperDivider`, `2D Rack-Focus` (no CSS `filter: blur()`), SFX, and `bed_main`/`bed_calm` switches.
+
+### Step B — Batch 1..N: Build, Verify & Render One Chapter at a Time
+
+Each chapter lives in its own files (`act<N>Timing.ts`, `scenesAct<N>.tsx`, `Act<N>.tsx`) and gets its own standalone `<Composition id="Act<N>" ... />` in `src/Root.tsx`:
 
 ```text
-Read study notes 02–05 and projects/<PROJECT_FOLDER>/PLAN.md.
-Build ONLY Chapter <N> (scenesAct<N>.tsx) using our shared sets.tsx, props.tsx, kit.tsx, and words.json.
-- Keep visual beats <= 1.7s (zero holds > 2.2s) with grounded sets and mutating props.
-- Register standalone <Composition id="Act<N>" ... /> in src/Root.tsx.
-- Run stills.mjs + sheet.py, inspect every frame for overlaps or zoom clipping, fix any issues, and render out/act<N>.mp4 (--concurrency=1).
+Read study notes 02–05, projects/<PROJECT_FOLDER>/PLAN.md, and shot-by-shot-production/<N>.act-<N>.md.
+Build ONLY Chapter <N> (`act<N>Timing.ts`, `scenesAct<N>.tsx`, `Act<N>.tsx`) using our shared `sets.tsx`, `props.tsx`, `kit.tsx`, and `words.json`.
+- Always pass a unique `id` prop on every `<Guy>` (e.g. `id="maya"`, `id="troy"`) when two characters share an `<svg>` `<Stage>`, so gradient IDs never collide.
+- Keep visual beats <= 2.2s with grounded sets, mutating props, and `words.json` lip-sync.
+- Register standalone `<Composition id="Act<N>" ... />` in `src/Root.tsx`.
+- Push `src/` to our `instabox` Linux sandbox (preferred over local macOS Chrome to avoid tile-paint glitches), render 6+ preview stills -> inspect `act<N>_sheet.jpg` for overlaps/clipping, then render `out/Act<N>_raw.mp4` (`--concurrency=4`, `--timeout 600`), master to `-14 LUFS` (`TP <= -2.2 dBFS`), and pull `out/Act<N>.mp4`.
 ```
 
-### Step C — Final Assembly & Mastering
+### Step C — Final Assembly & Glitch Verification
 
-1. Register/wire the combined `FullVideo` `<Composition>` in `src/Root.tsx` (or concatenate verified chapter MP4s) and render `out/final_raw.mp4`.
-2. Master audio to YouTube spec:
+1. Concatenate the verified, mastered chapter MP4s:
    ```sh
-   ffmpeg -i out/final_raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-2.2:LRA=3:linear=true" -c:a aac -b:a 192k out/final.mp4
+   ffmpeg -f concat -safe 0 -i out/concat.txt -c copy out/FullVideo.mp4
    ```
-3. Run a frame-diff scan (`MAD >= 15`) to confirm zero compositor glitches.
+   (Or if rendering a combined `FullVideo` `<Composition>` raw, run `loudnorm=I=-14:TP=-2.2:LRA=3:linear=true` afterward.)
+2. Run a 60 fps frame-diff scan (`MAD > 20` 1-frame spikes where `prev < 4` and `next > 20`) across every rendered MP4 to confirm **0 compositor tile-paint glitches** (only intentional `MangaSpeedlines` / `WhipPan` cuts should spike). Suspend the `instabox` box when finished.

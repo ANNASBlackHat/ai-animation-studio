@@ -142,6 +142,12 @@ def run_colab(args: argparse.Namespace, voices_dir: Path, tasks: list[dict[str, 
 
     try:
         _run_cmd([cli, "install", "-s", args.session, "omnivoice", "soundfile"])
+        subprocess.run(
+            [cli, "exec", "-s", args.session],
+            input=f"import os\nos.makedirs('{remote_voices}', exist_ok=True)\nos.makedirs('{remote_out}', exist_ok=True)\n",
+            text=True,
+            check=True,
+        )
         _run_cmd([cli, "upload", "-s", args.session, str(Path(__file__).resolve()), f"{remote_dir}/generate.py"])
 
         speakers = sorted({t["speaker"] for t in pending})
@@ -180,12 +186,21 @@ def run_colab(args: argparse.Namespace, voices_dir: Path, tasks: list[dict[str, 
             "m.write_text(json.dumps(items))\n"
             f"sys.exit(subprocess.call({remote_cmd.split()!r}))\n"
         )
-        subprocess.run([cli, "exec", "-s", args.session], input=py_script, text=True, check=True)
+        subprocess.run([cli, "exec", "-s", args.session, "--timeout", "600"], input=py_script, text=True, check=True)
 
-        for task in pending:
-            out_path = Path(task["out"])
-            out_path.parent.mkdir(parents=True, exist_ok=True)
-            _run_cmd([cli, "download", "-s", args.session, f"{remote_out}/{task['id']}.wav", str(out_path)])
+        archive_remote = f"{remote_dir}/out.tar.gz"
+        subprocess.run(
+            [cli, "exec", "-s", args.session, "--timeout", "600"],
+            input=f"import shutil\nshutil.make_archive('{remote_dir}/out', 'gztar', '{remote_out}')\n",
+            text=True,
+            check=True,
+        )
+        out_dir = Path(pending[0]["out"]).parent
+        out_dir.mkdir(parents=True, exist_ok=True)
+        local_archive = out_dir / "_omnivoice_out.tar.gz"
+        _run_cmd([cli, "download", "-s", args.session, archive_remote, str(local_archive)])
+        shutil.unpack_archive(str(local_archive), str(out_dir))
+        local_archive.unlink(missing_ok=True)
     finally:
         print(f"Stopping Colab session '{args.session}'...")
         subprocess.run([cli, "stop", "-s", args.session], check=False)
