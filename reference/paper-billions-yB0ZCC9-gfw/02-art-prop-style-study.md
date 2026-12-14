@@ -87,6 +87,15 @@ Out of 197 distinct setups, the video rotates constantly between **6 framing arc
 5. **Map / Location Cutaway** (`cut_019` Europe map, `cut_008` Nvidia building exterior) — 1–2s geographical/company anchor.
 6. **High-Contrast Manga Impact Frame** (`cut_012`, `cut_013`, `cut_047`) — Pure B&W radial speedlines for 0.3–0.8s on comedic shock or punchlines.
 
+### Visual-Variety Guardrails (Preventing "Slide-Deck" Repetition in Long Videos)
+- **Home-Base Reuse Cap:** Never keep the audience in the Home-Base Set (`ControlRoomSet` / `OfficeSet`) for more than **2 consecutive beats** or **>30% of any chapter**. Never drop an unrelated diagram or metaphor inside the Home-Base Set just by swapping a centered `wallSign` pill!
+- **Richly Furnished Home-Base:** A home-base room must have real furniture (desk, monitor, whiteboard, shelves, coffee mug, calendar)—never an empty wall with 2 grey windows and 1 centered pill header.
+- **Per-Chapter Variety Quota (Every 60–90s Chapter Must Include):**
+  1. At least **1 Top-Down `DeskFlatLay`** (wood/mat desk + mug + pencil + tilted paper/equation/newspaper—no room walls visible),
+  2. At least **1 Bespoke Chapter/Metaphor Environment** (`setsAct<N>.tsx`, e.g., kitchen fridge door for a magnet, 1953 lecture hall, oscilloscope lab) rather than forcing everything into Batch 0's 3 generic sets,
+  3. At least **1 True Macro Insert (`z >= 2.5x`)** filling the frame with one hero object/dial, and
+  4. **Asymmetric / OTS / Split-Screen Framing** so not every shot is centered at `x=960`.
+
 ---
 
 ## 6. Actionable Upgrade Checklist for Your Next Remotion Project

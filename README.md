@@ -125,13 +125,14 @@ For this 10-minute video in projects/<PROJECT_FOLDER> on "<TOPIC>", execute ONLY
 2. Generate the full multi-voice VO using OmniVoice (`tts/generate.py --lang en --manifest ... --colab --gpu T4`, fallback local) + FFmpeg post-processing (`gen-audio.mjs` -> `voice.mp3`, `cues.json`, `cues.ts`).
 3. Run word-level Whisper alignment (`words.json`, via Colab GPU if available or local `transcribe-local.mjs` fallback).
 4. Generate filtered two-mode music beds (`bed_main.wav` + `bed_calm.wav`) sized to `VOICE_DUR + 30s` AFTER `voice.mp3` finishes (OmniVoice runs ~130–145 WPM, so ~1,500 words ≈ 11–12 min).
-5. Build the shared visual kit (`kit.tsx`, `guy.tsx`, `cast.ts`, `sets.tsx`, `props.tsx`) and render setup (`swiftshader` + `scripts/bin/ffmpeg`).
+5. Build the **core** shared visual kit (`kit.tsx`, `guy.tsx`, `cast.ts`, `props.tsx` including `DeskFlatLay`, and a **richly furnished** Home-Base set in `sets.tsx`—desks, shelves, monitors, not an empty wall with 2 grey windows) and render setup (`swiftshader` + `scripts/bin/ffmpeg`).
 Pause after Batch 0 and show me PLAN.md before building any chapters.
 ```
 
 ### Step A.5 — Per-Chapter Shot-by-Shot Production Specs
 
 After `PLAN.md` and `cues.json` are approved, generate a `shot-by-shot-production/` folder with one `.md` file per chapter (`0.cold-open.md`, `1.act-1.md`, …) snapped to the **exact timestamps in `cues.json`**, specifying camera moves, `2.5D` parallax, `WhipPan`, `MangaSpeedlines`, `OtsShoulder`, `TornPaperDivider`, `2D Rack-Focus` (no CSS `filter: blur()`), SFX, and `bed_main`/`bed_calm` switches.
+- **Visual-Variety Gate in Specs:** Enforce that no chapter uses the Home-Base Set for `>2` consecutive beats or `>30%` of shots (never wrap unrelated metaphors inside the Home-Base Set just by swapping a `wallSign` pill), and require each chapter to include **1–2 bespoke chapter environments**, **≥1 Top-Down `DeskFlatLay`**, **≥1 True Macro (`2.5x+`)**, and **asymmetric/OTS framing**.
 
 ### Step B — Batch 1..N: Build, Verify & Render One Chapter at a Time
 
@@ -139,9 +140,9 @@ Each chapter lives in its own files (`act<N>Timing.ts`, `scenesAct<N>.tsx`, `Act
 
 ```text
 Read study notes 02–05, projects/<PROJECT_FOLDER>/PLAN.md, and shot-by-shot-production/<N>.act-<N>.md.
-Build ONLY Chapter <N> (`act<N>Timing.ts`, `scenesAct<N>.tsx`, `Act<N>.tsx`) using our shared `sets.tsx`, `props.tsx`, `kit.tsx`, and `words.json`.
+Build ONLY Chapter <N> (`act<N>Timing.ts`, `scenesAct<N>.tsx`, `Act<N>.tsx`, plus `setsAct<N>.tsx` for 1–2 bespoke chapter/metaphor sets) using our shared `sets.tsx`, `props.tsx`, `kit.tsx`, and `words.json`.
 - Always pass a unique `id` prop on every `<Guy>` (e.g. `id="maya"`, `id="troy"`) when two characters share an `<svg>` `<Stage>`, so gradient IDs never collide.
-- Keep visual beats <= 2.2s with grounded sets, mutating props, and `words.json` lip-sync.
+- Keep visual beats <= 2.2s with mutating props and `words.json` lip-sync, and **rotate visual archetypes**: never repeat the Home-Base Set `>2` shots in a row or wrap diagrams/metaphors inside it with a swapped `wallSign` pill; include at least 1 Top-Down `DeskFlatLay`, 1 True Macro (`2.5x+`), and 1 bespoke set from `setsAct<N>.tsx`.
 - Register standalone `<Composition id="Act<N>" ... />` in `src/Root.tsx`.
 - Push `src/` to our `instabox` Linux sandbox (preferred over local macOS Chrome to avoid tile-paint glitches), render 6+ preview stills -> inspect `act<N>_sheet.jpg` for overlaps/clipping, then render `out/Act<N>_raw.mp4` (`--concurrency=4`, `--timeout 600`), master to `-14 LUFS` (`TP <= -2.2 dBFS`), and pull `out/Act<N>.mp4`.
 ```
