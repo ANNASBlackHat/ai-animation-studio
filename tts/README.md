@@ -28,6 +28,17 @@ Sourced from `projects/6.water-earth/public/water-earth/cues/`:
 | `troy` | `D005` + `D007` + `D009` | 9.82s | Young male, relatable | The frost line? Like a giant cosmic freezer aisle? Wait. Giant ice boulders just crashed into us? Case closed, right? Comets brought the oceans. |
 | `specialist` | `S003` + `S003B` | 7.85s | Authoritative / character | There could be three whole oceans locked inside the mantle! Yep! Squeezed tight under insane pressure! |
 
+## `id/` Voice Profiles
+
+Sourced from `projects/12.uniq-starbuck/public/uniq-starbuck/cues/`:
+
+| Speaker | Source | Duration | Role / Tone | Transcript (`<speaker>.txt`) |
+| :--- | :--- | :--- | :--- | :--- |
+| `narrator` | `N1` + `N2` + `N3` | 8.31s | Male, documentary baritone | Starbucks itu jualan kopi, kan? Ternyata bukan itu bisnis utamanya. Begini. Kamu isi saldo aplikasi seratus ribu. |
+| `customer` | `S1` + `D3` + `D5` | 5.45s | Female, expressive | Padahal kopinya belum aku minum. Bisa ditarik tunai nggak? Poinku kok masih di sini? |
+| `barista` | `D2` + `D4` | 5.47s | Male, calm / smug | Tenang. Biar kamu balik lagi. Nggak bisa. Bunganya juga nol persen. |
+| `owner` | `S3` + `D6` | 5.82s | Young male, warm / relatable | Aduh, mukanya familiar, namanya siapa ya? Tenang. Biar kamu balik lagi. |
+
 ## Usage
 
 ### 1. Local (Default — No Colab Required)
