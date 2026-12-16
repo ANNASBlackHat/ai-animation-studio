@@ -88,8 +88,8 @@ export const Guy: React.FC<GuyProps> = (p) => {
     look = 0,
     lookY = 0,
     walk = null,
-    armL = null,
-    armR = null,
+    armL = 12,
+    armR = 12,
     armLenL = 76,
     armLenR = 76,
     seated = false,
@@ -298,7 +298,7 @@ export const Guy: React.FC<GuyProps> = (p) => {
         return (
           <g>
             <path
-              d="M -60 -266 C -64 -344, 64 -344, 60 -266 C 36 -300, -22 -306, -60 -266 Z"
+              d="M -60 -266 C -66 -362, 66 -362, 60 -266 C 36 -300, -22 -306, -60 -266 Z"
               fill={hc}
               stroke={O}
               strokeWidth={3.8}
@@ -310,10 +310,11 @@ export const Guy: React.FC<GuyProps> = (p) => {
       case "curly":
         return (
           <g fill={hc} stroke={O} strokeWidth={3.8}>
+            <path d="M -54 -282 C -58 -338, 58 -338, 54 -282 Z" stroke="none" />
             {[-48, -28, -8, 12, 32, 50].map((cx, i) => (
-              <circle key={i} cx={cx} cy={-304 - (i % 2) * 9 + Math.abs(cx) * 0.25} r={19} />
+              <circle key={i} cx={cx} cy={-308 - (i % 2) * 9 + Math.abs(cx) * 0.22} r={21} />
             ))}
-            <path d="M -54 -286 C -34 -300, 34 -300, 54 -286 L 50 -304 L -50 -304 Z" stroke="none" />
+            <path d="M -54 -286 C -34 -300, 34 -300, 54 -286 L 50 -308 L -50 -308 Z" stroke="none" />
           </g>
         );
       case "bald":
