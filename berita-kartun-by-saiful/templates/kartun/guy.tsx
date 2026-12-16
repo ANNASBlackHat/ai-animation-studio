@@ -1,5 +1,5 @@
 /**
- * Editorial Cel-Shaded Character Rig (V3).
+ * Editorial Cel-Shaded Character Rig (V3+).
  * Reusable starter-kit template for Remotion SVG scenes.
  */
 import React from "react";
@@ -8,11 +8,39 @@ import { random } from "remotion";
 export const O = "#231f20";
 export const SKIN = { light: "#f3cfae", tan: "#e0aa7e", brown: "#b97c52", dark: "#7c4f33" };
 
-export type Hair = "short" | "slick" | "bob" | "curly" | "bald" | "messy" | "none";
-export type Outfit = "hoodie" | "suit" | "jacket" | "tee" | "shirt" | "trench" | "sweater" | "apron";
+export type Hair =
+  | "short"
+  | "slick"
+  | "bob"
+  | "curly"
+  | "bald"
+  | "messy"
+  | "long"
+  | "ponytail"
+  | "bun"
+  | "spiky"
+  | "afro"
+  | "hijab"
+  | "none";
+export type Outfit =
+  | "hoodie"
+  | "suit"
+  | "jacket"
+  | "tee"
+  | "shirt"
+  | "trench"
+  | "sweater"
+  | "apron"
+  | "labcoat"
+  | "vest"
+  | "polo";
 export type Eyes = "dot" | "glasses" | "shades" | "wide" | "closed";
 export type Mouth = "smile" | "grin" | "flat" | "frown" | "open" | "o";
 export type Brows = "flat" | "up" | "down" | "worried" | "none";
+export type Beard = "none" | "stubble" | "mustache" | "goatee" | "full";
+export type Bottom = "pants" | "shorts" | "skirt";
+export type Hat = boolean | "fedora" | "cap" | "beanie" | "headset" | "chef";
+export type Build = "normal" | "slim" | "broad";
 
 export type GuyProps = {
   f: number;
@@ -27,9 +55,14 @@ export type GuyProps = {
   outfit?: Outfit;
   color?: string;
   accent?: string;
+  pantsColor?: string;
+  shoeColor?: string;
+  bottom?: Bottom;
+  build?: Build;
   eyes?: Eyes;
   mouth?: Mouth;
   brows?: Brows;
+  beard?: Beard;
   talk?: boolean;
   look?: number;
   lookY?: number;
@@ -39,7 +72,7 @@ export type GuyProps = {
   armLenL?: number;
   armLenR?: number;
   seated?: boolean;
-  hat?: boolean;
+  hat?: Hat;
   bob?: number;
   shadow?: boolean;
   front?: React.ReactNode;
@@ -49,6 +82,8 @@ export type GuyProps = {
   squash?: number;
   back?: boolean;
   stressed?: boolean;
+  elder?: boolean;
+  cane?: boolean;
 };
 
 const shade = (hex: string, k: number) => {
@@ -59,10 +94,12 @@ const shade = (hex: string, k: number) => {
   return `rgb(${r},${g},${b})`;
 };
 
-const SH = { L: [-46, -182] as const, R: [46, -182] as const };
-export const handPos = (side: "L" | "R", ang: number, len = 76) => {
+const BUILD_X: Record<Build, number> = { slim: 0.88, normal: 1, broad: 1.14 };
+
+export const handPos = (side: "L" | "R", ang: number, len = 76, build: Build = "normal") => {
   const r = (ang * Math.PI) / 180;
-  const [sx, sy] = SH[side];
+  const sx = (side === "L" ? -46 : 46) * BUILD_X[build];
+  const sy = -182;
   const dir = side === "L" ? -1 : 1;
   return [sx + Math.sin(r) * len * dir, sy + Math.cos(r) * len] as const;
 };
@@ -81,9 +118,14 @@ export const Guy: React.FC<GuyProps> = (p) => {
     outfit = "hoodie",
     color = "#2f3f6b",
     accent = "#c23b3b",
+    pantsColor,
+    shoeColor = "#f8fafc",
+    bottom = "pants",
+    build = "normal",
     eyes = "dot",
     mouth = "smile",
     brows = "flat",
+    beard = "none",
     talk = false,
     look = 0,
     lookY = 0,
@@ -100,6 +142,8 @@ export const Guy: React.FC<GuyProps> = (p) => {
     squash = 0,
     back = false,
     stressed = false,
+    elder = false,
+    cane = false,
   } = p;
 
   const seed = random(id) * 1000;
@@ -113,16 +157,19 @@ export const Guy: React.FC<GuyProps> = (p) => {
   const blink = bt < 4;
   const talkOpen = talk ? 0.35 + 0.65 * Math.abs(Math.sin((f + seed) * 0.9) * Math.sin((f + seed) * 0.37 + 1)) : 0;
 
+  const bx = BUILD_X[build];
+  const effTilt = tilt || (elder ? 3.5 : 0);
   const ex = look * 7;
   const ey = lookY * 4.5;
-  const bodyCol = color;
+  const bodyCol = outfit === "labcoat" ? "#f8fafc" : color;
   const dark = shade(bodyCol, 0.74);
   const bright = shade(bodyCol, 1.12);
   const skinDark = shade(skin, 0.84);
   const skinLight = shade(skin, 1.06);
   const hc = hairColor;
+  const hairDark = shade(hc, 0.72);
   const hairHi = shade(hc, 1.28);
-  const pantsCol = outfit === "suit" ? dark : "#283040";
+  const pantsCol = pantsColor ?? (outfit === "suit" ? dark : "#283040");
   const pantsDark = shade(pantsCol, 0.75);
 
   const headPath =
@@ -131,31 +178,39 @@ export const Guy: React.FC<GuyProps> = (p) => {
   const bodyPath =
     "M -42 -198 C -20 -204, 20 -204, 42 -198 C 52 -176, 54 -134, 48 -92 L -48 -92 C -54 -134, -52 -176, -42 -198 Z";
 
-  const drawLeg = (side: "L" | "R", swing: number, lift: number, col: string) => {
-    const hx = side === "L" ? -18 : 18;
+  const drawLeg = (side: "L" | "R", swing: number, lift: number, legCol: string, skinCol: string) => {
+    const hipScale = build === "slim" ? 0.92 : build === "broad" ? 1.08 : 1;
+    const hx = (side === "L" ? -18 : 18) * hipScale;
     const fx = hx + swing;
     const fy = -10 - lift;
     const kx = (hx + fx) * 0.5 + (side === "L" ? -2 : 2);
     const ky = (-94 + fy) * 0.5;
     const shoeDir = side === "L" ? -1 : 1;
+    const bareLower = bottom === "shorts" || bottom === "skirt";
     return (
       <g>
-        <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={O} strokeWidth={24} fill="none" strokeLinecap="round" />
-        <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={col} strokeWidth={17} fill="none" strokeLinecap="round" />
+        {bottom === "shorts" ? (
+          <>
+            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={O} strokeWidth={18} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={skinCol} strokeWidth={12} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx} -94 L ${(hx + kx) * 0.52} -46`} stroke={O} strokeWidth={24} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx} -94 L ${(hx + kx) * 0.52} -46`} stroke={legCol} strokeWidth={17} fill="none" strokeLinecap="round" />
+          </>
+        ) : (
+          <>
+            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={O} strokeWidth={bareLower ? 18 : 24} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={bareLower ? skinCol : legCol} strokeWidth={bareLower ? 12 : 17} fill="none" strokeLinecap="round" />
+          </>
+        )}
         <g transform={`translate(${fx} ${fy + 2})`}>
           <path
             d={`M ${-11} 0 C ${-11} -9, ${11} -9, ${11} 0 L ${11 + shoeDir * 10} 6 C ${11 + shoeDir * 10} 10, ${-11} 10, ${-11} 6 Z`}
-            fill="#f8fafc"
+            fill={shoeColor}
             stroke={O}
             strokeWidth={3.2}
             strokeLinejoin="round"
           />
-          <path
-            d={`M ${-10} 6 L ${10 + shoeDir * 9} 6`}
-            stroke="#94a3b8"
-            strokeWidth={2.5}
-            strokeLinecap="round"
-          />
+          <path d={`M ${-10} 6 L ${10 + shoeDir * 9} 6`} stroke="#94a3b8" strokeWidth={2.5} strokeLinecap="round" />
         </g>
       </g>
     );
@@ -163,9 +218,19 @@ export const Guy: React.FC<GuyProps> = (p) => {
 
   const legs = !seated && (
     <g>
-      {drawLeg("L", sw, liftL, pantsDark)}
-      {drawLeg("R", -sw, liftR, pantsCol)}
-      <path d="M -46 -98 H 46 L 44 -82 H -44 Z" fill={pantsCol} stroke={O} strokeWidth={3.2} strokeLinejoin="round" />
+      {drawLeg("L", sw, liftL, pantsDark, skinDark)}
+      {drawLeg("R", -sw, liftR, pantsCol, skin)}
+      {bottom === "skirt" ? (
+        <path
+          d={`M ${-46 * bx} -98 H ${46 * bx} L ${58 * bx} -40 C 20 -33, -20 -33, ${-58 * bx} -40 Z`}
+          fill={pantsCol}
+          stroke={O}
+          strokeWidth={3.4}
+          strokeLinejoin="round"
+        />
+      ) : (
+        <path d={`M ${-46 * bx} -98 H ${46 * bx} L ${44 * bx} -82 H ${-44 * bx} Z`} fill={pantsCol} stroke={O} strokeWidth={3.2} strokeLinejoin="round" />
+      )}
     </g>
   );
 
@@ -230,22 +295,59 @@ export const Guy: React.FC<GuyProps> = (p) => {
             <rect x={-20} y={-136} width={40} height={22} rx={4} fill="#e6e1d5" stroke={O} strokeWidth={2.4} />
           </g>
         );
+      case "labcoat":
+        return (
+          <g>
+            <path d="M -18 -202 L 0 -144 L 18 -202 Z" fill={color} stroke={O} strokeWidth={2.6} />
+            <path d="M -24 -200 L -4 -142 M 24 -200 L 4 -142" stroke={O} strokeWidth={2.8} fill="none" />
+            <path d="M 0 -144 V -92" stroke="#94a3b8" strokeWidth={2.6} />
+            <rect x={14} y={-146} width={22} height={22} rx={3} fill="#e2e8f0" stroke={O} strokeWidth={2.2} />
+            <line x1={20} y1={-152} x2={20} y2={-142} stroke={accent} strokeWidth={3} strokeLinecap="round" />
+          </g>
+        );
+      case "vest":
+        return (
+          <g>
+            <path d="M -20 -202 L 0 -150 L 20 -202 Z" fill="#f8fafc" stroke={O} strokeWidth={2.6} />
+            <path d="M 0 -150 V -92" stroke={O} strokeWidth={2.6} />
+            {[-138, -118, -100].map((yy) => (
+              <circle key={yy} cx={5} cy={yy} r={2.3} fill={O} />
+            ))}
+          </g>
+        );
+      case "polo":
+        return (
+          <g>
+            <path d="M -24 -202 L -6 -184 L -16 -174 Z M 24 -202 L 6 -184 L 16 -174 Z" fill={dark} stroke={O} strokeWidth={2.6} strokeLinejoin="round" />
+            <rect x={-5} y={-186} width={10} height={26} rx={3} fill={dark} stroke={O} strokeWidth={2.2} />
+            <circle cx={0} cy={-178} r={1.8} fill="#f8fafc" />
+            <circle cx={0} cy={-168} r={1.8} fill="#f8fafc" />
+          </g>
+        );
     }
   };
 
   const arm = (side: "L" | "R", ang: number | null, len: number, node?: React.ReactNode) => {
     if (ang === null) return null;
-    const [sx, sy] = SH[side];
-    const [hx, hy] = handPos(side, ang, len);
+    const sx = (side === "L" ? -46 : 46) * bx;
+    const sy = -182;
+    const [hx, hy] = handPos(side, ang, len, build);
     const r = (ang * Math.PI) / 180;
     const dir = side === "L" ? -1 : 1;
     const ex2 = sx + Math.sin(r) * len * 0.5 * dir + (side === "L" ? -6 : 6);
     const ey2 = sy + Math.cos(r) * len * 0.5 + 4;
-    const sleeveCol = outfit === "tee" ? skin : side === "L" ? dark : bodyCol;
+    const sleeveCol =
+      outfit === "tee" || outfit === "polo" ? skin : outfit === "vest" ? "#f8fafc" : side === "L" ? dark : bodyCol;
     return (
       <g>
         <path d={`M ${sx} ${sy} Q ${ex2} ${ey2} ${hx} ${hy}`} stroke={O} strokeWidth={21} fill="none" strokeLinecap="round" />
         <path d={`M ${sx} ${sy} Q ${ex2} ${ey2} ${hx} ${hy}`} stroke={sleeveCol} strokeWidth={14.5} fill="none" strokeLinecap="round" />
+        {cane && side === "R" && (
+          <g>
+            <path d={`M ${hx - 10} ${hy - 2} C ${hx - 10} ${hy - 16}, ${hx + 4} ${hy - 16}, ${hx + 4} ${hy - 2} L ${hx + 6} ${-bobY - 2}`} stroke={O} strokeWidth={8.5} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx - 10} ${hy - 2} C ${hx - 10} ${hy - 16}, ${hx + 4} ${hy - 16}, ${hx + 4} ${hy - 2} L ${hx + 6} ${-bobY - 2}`} stroke="#854d0e" strokeWidth={4.2} fill="none" strokeLinecap="round" />
+          </g>
+        )}
         {node && <g transform={`translate(${hx} ${hy})`}>{node}</g>}
         <circle cx={hx} cy={hy} r={9.5} fill={skin} stroke={O} strokeWidth={3.2} />
       </g>
@@ -253,17 +355,54 @@ export const Guy: React.FC<GuyProps> = (p) => {
   };
 
   const hairBack = () => {
-    if (hair === "bob")
-      return (
-        <path
-          d="M -64 -268 C -72 -346, 72 -346, 64 -268 L 70 -202 C 58 -192, 44 -196, 40 -212 L -40 -212 C -44 -196, -58 -192, -70 -202 Z"
-          fill={hc}
-          stroke={O}
-          strokeWidth={3.8}
-          strokeLinejoin="round"
-        />
-      );
-    return null;
+    switch (hair) {
+      case "bob":
+        return (
+          <path
+            d="M -64 -268 C -72 -346, 72 -346, 64 -268 L 70 -202 C 58 -192, 44 -196, 40 -212 L -40 -212 C -44 -196, -58 -192, -70 -202 Z"
+            fill={hc}
+            stroke={O}
+            strokeWidth={3.8}
+            strokeLinejoin="round"
+          />
+        );
+      case "long":
+        return (
+          <path
+            d="M -66 -268 C -74 -356, 74 -356, 66 -268 L 74 -162 C 58 -152, 42 -158, 38 -174 L -38 -174 C -42 -158, -58 -152, -74 -162 Z"
+            fill={hc}
+            stroke={O}
+            strokeWidth={3.8}
+            strokeLinejoin="round"
+          />
+        );
+      case "ponytail":
+        return (
+          <path
+            d="M 40 -286 C 72 -294, 86 -248, 72 -198 C 60 -212, 54 -236, 48 -260 Z"
+            fill={hairDark}
+            stroke={O}
+            strokeWidth={3.6}
+            strokeLinejoin="round"
+          />
+        );
+      case "bun":
+        return <circle cx={0} cy={-344} r={22} fill={hairDark} stroke={O} strokeWidth={3.8} />;
+      case "afro":
+        return <ellipse cx={0} cy={-292} rx={76} ry={66} fill={hc} stroke={O} strokeWidth={4} />;
+      case "hijab":
+        return (
+          <path
+            d="M -66 -268 C -74 -354, 74 -354, 66 -268 L 72 -184 C 42 -166, -42 -166, -72 -184 Z"
+            fill={hc}
+            stroke={O}
+            strokeWidth={3.8}
+            strokeLinejoin="round"
+          />
+        );
+      default:
+        return null;
+    }
   };
 
   const hairFront = () => {
@@ -295,6 +434,7 @@ export const Guy: React.FC<GuyProps> = (p) => {
           </g>
         );
       case "bob":
+      case "long":
         return (
           <g>
             <path
@@ -305,6 +445,54 @@ export const Guy: React.FC<GuyProps> = (p) => {
               strokeLinejoin="round"
             />
             <path d="M -30 -320 C -8 -330, 16 -330, 32 -318" stroke={hairHi} strokeWidth={2.8} fill="none" strokeLinecap="round" opacity={0.4} />
+          </g>
+        );
+      case "ponytail":
+      case "bun":
+        return (
+          <g>
+            <path
+              d="M -58 -268 C -64 -356, 64 -356, 58 -268 C 38 -304, -38 -304, -58 -268 Z"
+              fill={hc}
+              stroke={O}
+              strokeWidth={3.8}
+              strokeLinejoin="round"
+            />
+            <path d="M -24 -322 C -4 -330, 18 -330, 32 -318" stroke={hairHi} strokeWidth={2.8} fill="none" strokeLinecap="round" opacity={0.4} />
+          </g>
+        );
+      case "spiky":
+        return (
+          <path
+            d="M -58 -266 L -64 -310 L -42 -302 L -38 -346 L -14 -316 L 2 -356 L 18 -316 L 42 -346 L 44 -302 L 64 -310 L 58 -266 C 36 -294, -36 -294, -58 -266 Z"
+            fill={hc}
+            stroke={O}
+            strokeWidth={3.8}
+            strokeLinejoin="round"
+          />
+        );
+      case "afro":
+        return (
+          <path
+            d="M -58 -268 C -46 -302, 46 -302, 58 -268 C 34 -290, -34 -290, -58 -268 Z"
+            fill={hc}
+            stroke={O}
+            strokeWidth={3.4}
+            strokeLinejoin="round"
+          />
+        );
+      case "hijab":
+        return (
+          <g>
+            <path
+              d="M -60 -266 C -64 -356, 64 -356, 60 -266 C 58 -226, 38 -204, 0 -204 C -38 -204, -58 -226, -60 -266 M -46 -264 C -46 -296, -24 -308, 0 -308 C 24 -308, 46 -296, 46 -264 C 46 -234, 26 -214, 0 -214 C -26 -214, -46 -234, -46 -264 Z"
+              fill={hc}
+              fillRule="evenodd"
+              stroke={O}
+              strokeWidth={3.8}
+              strokeLinejoin="round"
+            />
+            <path d="M -46 -212 Q 0 -192 46 -212 L 56 -178 Q 0 -164 -56 -178 Z" fill={hairDark} stroke={O} strokeWidth={3.4} strokeLinejoin="round" />
           </g>
         );
       case "curly":
@@ -417,6 +605,49 @@ export const Guy: React.FC<GuyProps> = (p) => {
 
   const mx = look * 6;
   const my = -233 + ey;
+
+  const beardEl = () => {
+    switch (beard) {
+      case "stubble":
+        return (
+          <path
+            d="M -52 -256 C -48 -226, -26 -214, 0 -214 C 26 -214, 48 -226, 52 -256 C 42 -236, 22 -228, 0 -228 C -22 -228, -42 -236, -52 -256 Z"
+            fill={hc}
+            opacity={0.28}
+          />
+        );
+      case "mustache":
+        return (
+          <path
+            d={`M ${mx - 18} ${my - 6} Q ${mx - 8} ${my - 15} ${mx} ${my - 10} Q ${mx + 8} ${my - 15} ${mx + 18} ${my - 6} Q ${mx + 8} ${my - 4} ${mx} ${my - 6} Q ${mx - 8} ${my - 4} ${mx - 18} ${my - 6} Z`}
+            fill={hc}
+            stroke={O}
+            strokeWidth={2.4}
+            strokeLinejoin="round"
+          />
+        );
+      case "goatee":
+        return (
+          <g fill={hc} stroke={O} strokeWidth={2.4} strokeLinejoin="round">
+            <path d={`M ${mx - 14} ${my - 7} Q ${mx} ${my - 15} ${mx + 14} ${my - 7} Q ${mx} ${my - 5} ${mx - 14} ${my - 7} Z`} />
+            <path d={`M ${mx - 14} ${my + 8} Q ${mx} ${my + 26} ${mx + 14} ${my + 8} Q ${mx} ${my + 12} ${mx - 14} ${my + 8} Z`} />
+          </g>
+        );
+      case "full":
+        return (
+          <path
+            d="M -55 -264 C -54 -232, -32 -208, 0 -208 C 32 -208, 54 -232, 55 -264 C 48 -246, 30 -240, 14 -240 L -14 -240 C -30 -240, -48 -246, -55 -264 Z"
+            fill={hc}
+            stroke={O}
+            strokeWidth={3.2}
+            strokeLinejoin="round"
+          />
+        );
+      default:
+        return null;
+    }
+  };
+
   const mouthEl = () => {
     if (talk) {
       const h = 3 + talkOpen * 13;
@@ -448,6 +679,47 @@ export const Guy: React.FC<GuyProps> = (p) => {
     }
   };
 
+  const hatEl = () => {
+    if (!hat) return null;
+    const hType = hat === true ? "fedora" : hat;
+    switch (hType) {
+      case "fedora":
+        return <Fedora />;
+      case "cap":
+        return (
+          <g stroke={O} strokeWidth={3.4} strokeLinejoin="round">
+            <path d="M -56 -294 C -56 -344, 56 -344, 56 -294 Z" fill={accent} />
+            <path d="M -12 -294 L 78 -288 C 72 -278, 12 -278, -12 -294 Z" fill={shade(accent, 0.78)} />
+          </g>
+        );
+      case "beanie":
+        return (
+          <g stroke={O} strokeWidth={3.4} strokeLinejoin="round">
+            <circle cx={0} cy={-350} r={11} fill={accent} />
+            <path d="M -56 -292 C -54 -346, 54 -346, 56 -292 Z" fill={accent} />
+            <rect x={-58} y={-304} width={116} height={20} rx={8} fill={shade(accent, 0.8)} />
+          </g>
+        );
+      case "headset":
+        return (
+          <g stroke={O} strokeWidth={3.2} strokeLinejoin="round">
+            <path d="M -60 -268 C -66 -344, 66 -344, 60 -268" fill="none" stroke="#334155" strokeWidth={7} strokeLinecap="round" />
+            <rect x={-67} y={-282} width={14} height={32} rx={6} fill="#1e293b" />
+            <rect x={53} y={-282} width={14} height={32} rx={6} fill="#1e293b" />
+            <path d="M -60 -254 Q -48 -232 -20 -232" fill="none" stroke="#475569" strokeWidth={3.2} strokeLinecap="round" />
+            <circle cx={-18} cy={-232} r={4.5} fill={accent} />
+          </g>
+        );
+      case "chef":
+        return (
+          <g stroke={O} strokeWidth={3.4} strokeLinejoin="round" fill="#f8fafc">
+            <path d="M -46 -324 C -68 -342, -52 -376, -24 -368 C -10 -386, 10 -386, 24 -368 C 52 -376, 68 -342, 46 -324 Z" />
+            <rect x={-46} y={-328} width={92} height={24} rx={4} />
+          </g>
+        );
+    }
+  };
+
   const headClip = `hc-${id}`;
   const bodyClip = `bc-${id}`;
   const skinGrad = `sg-${id}`;
@@ -455,8 +727,8 @@ export const Guy: React.FC<GuyProps> = (p) => {
 
   return (
     <g transform={`translate(${x} ${y}) scale(${(flip ? -1 : 1) * s} ${s * (1 - squash)})`}>
-      {shadow && !seated && <ellipse cx={0} cy={0} rx={58} ry={10} fill="rgba(0,0,0,0.2)" />}
-      <g transform={`translate(0 ${bobY}) rotate(${tilt} 0 -80)`}>
+      {shadow && !seated && <ellipse cx={0} cy={0} rx={58 * bx} ry={10} fill="rgba(0,0,0,0.2)" />}
+      <g transform={`translate(0 ${bobY}) rotate(${effTilt} 0 -80)`}>
         {legs}
         <defs>
           <clipPath id={bodyClip}>
@@ -477,13 +749,15 @@ export const Guy: React.FC<GuyProps> = (p) => {
           </linearGradient>
         </defs>
 
-        <path d={bodyPath} fill={`url(#${bodyGrad})`} />
-        <g clipPath={`url(#${bodyClip})`}>
-          <path d="M 28 -204 L 56 -204 L 56 -90 L 18 -90 C 32 -130, 34 -168, 28 -204 Z" fill={dark} opacity={0.35} />
-          <path d="M -38 -194 C -46 -166, -48 -134, -44 -96" stroke="rgba(255,255,255,0.25)" strokeWidth={2.8} fill="none" strokeLinecap="round" />
-          {back ? <path d="M 0 -198 V -92" stroke="rgba(0,0,0,0.22)" strokeWidth={2.8} /> : outfitDetail()}
+        <g transform={bx !== 1 ? `scale(${bx} 1)` : undefined}>
+          <path d={bodyPath} fill={`url(#${bodyGrad})`} />
+          <g clipPath={`url(#${bodyClip})`}>
+            <path d="M 28 -204 L 56 -204 L 56 -90 L 18 -90 C 32 -130, 34 -168, 28 -204 Z" fill={dark} opacity={0.35} />
+            <path d="M -38 -194 C -46 -166, -48 -134, -44 -96" stroke="rgba(255,255,255,0.25)" strokeWidth={2.8} fill="none" strokeLinecap="round" />
+            {back ? <path d="M 0 -198 V -92" stroke="rgba(0,0,0,0.22)" strokeWidth={2.8} /> : outfitDetail()}
+          </g>
+          <path d={bodyPath} fill="none" stroke={O} strokeWidth={3.6} strokeLinejoin="round" />
         </g>
-        <path d={bodyPath} fill="none" stroke={O} strokeWidth={3.6} strokeLinejoin="round" />
 
         {p.front}
         {arm("L", armL, armLenL, p.handL)}
@@ -493,8 +767,12 @@ export const Guy: React.FC<GuyProps> = (p) => {
 
         <g>
           {hairBack()}
-          <ellipse cx={-55} cy={-266} rx={8} ry={11.5} fill={skin} stroke={O} strokeWidth={3.4} />
-          <ellipse cx={55} cy={-266} rx={8} ry={11.5} fill={skinDark} stroke={O} strokeWidth={3.4} />
+          {hair !== "hijab" && (
+            <>
+              <ellipse cx={-55} cy={-266} rx={8} ry={11.5} fill={skin} stroke={O} strokeWidth={3.4} />
+              <ellipse cx={55} cy={-266} rx={8} ry={11.5} fill={skinDark} stroke={O} strokeWidth={3.4} />
+            </>
+          )}
           <path d={headPath} fill={`url(#${skinGrad})`} />
           <g clipPath={`url(#${headClip})`}>
             <path d="M 32 -330 L 64 -330 L 64 -210 L -18 -210 C 20 -224, 42 -260, 32 -330 Z" fill={skinDark} opacity={0.28} />
@@ -506,7 +784,7 @@ export const Guy: React.FC<GuyProps> = (p) => {
             ) : (
               <path
                 d={
-                  hair === "bob"
+                  hair === "bob" || hair === "long" || hair === "hijab"
                     ? "M -62 -254 C -70 -364, 70 -364, 62 -254 L 66 -202 C 34 -194, -34 -194, -66 -202 Z"
                     : "M -58 -254 C -66 -356, 66 -356, 58 -254 C 34 -238, -34 -238, -58 -254 Z"
                 }
@@ -518,6 +796,7 @@ export const Guy: React.FC<GuyProps> = (p) => {
             )
           ) : (
             <>
+              {beardEl()}
               {hairFront()}
               {browsEl()}
               {eyesEl()}
@@ -528,8 +807,15 @@ export const Guy: React.FC<GuyProps> = (p) => {
                   <path d={`M ${eyeR - 8} ${eyY + 11} Q ${eyeR} ${eyY + 14} ${eyeR + 8} ${eyY + 11}`} />
                 </g>
               )}
+              {elder && (
+                <g stroke={skinDark} strokeWidth={2} fill="none" strokeLinecap="round" opacity={0.8}>
+                  <path d={`M ${-14 + ex * 0.5} ${-304 + ey} Q ${ex * 0.5} ${-307 + ey} ${14 + ex * 0.5} ${-304 + ey}`} />
+                  <path d={`M ${mx - 19} ${my - 9} Q ${mx - 23} ${my + 1} ${mx - 16} ${my + 9}`} />
+                  <path d={`M ${mx + 19} ${my - 9} Q ${mx + 23} ${my + 1} ${mx + 16} ${my + 9}`} />
+                </g>
+              )}
               {mouthEl()}
-              {hat && <Fedora />}
+              {hatEl()}
             </>
           )}
         </g>
@@ -567,4 +853,11 @@ export const CAST = {
   partner: { hair: "bald" as Hair, hairColor: "#6b5a4a", outfit: "suit" as Outfit, color: "#5b4a3a", accent: "#2f6d9e", skin: SKIN.light, eyes: "glasses" as Eyes, id: "partner" },
   journalist: { hair: "short" as Hair, hairColor: "#5a3a26", outfit: "shirt" as Outfit, color: "#d9c9a0", skin: SKIN.light, eyes: "glasses" as Eyes, id: "journalist" },
   anchor: { hair: "short" as Hair, hairColor: "#3a2a20", outfit: "suit" as Outfit, color: "#2d3550", accent: "#c23b3b", skin: SKIN.light, id: "anchor" },
+  grandma: { hair: "bun" as Hair, hairColor: "#cbd5e1", outfit: "sweater" as Outfit, color: "#be185d", bottom: "skirt" as Bottom, pantsColor: "#334155", skin: SKIN.tan, eyes: "glasses" as Eyes, elder: true, cane: true, armR: 22, id: "grandma" },
+  grandpa: { hair: "bald" as Hair, hairColor: "#cbd5e1", outfit: "vest" as Outfit, color: "#78350f", beard: "mustache" as Beard, pantsColor: "#44403c", skin: SKIN.light, eyes: "glasses" as Eyes, elder: true, cane: true, armR: 22, id: "grandpa" },
+  scientist: { hair: "bald" as Hair, hairColor: "#64748b", outfit: "labcoat" as Outfit, color: "#0284c7", accent: "#dc2626", beard: "full" as Beard, skin: SKIN.light, eyes: "glasses" as Eyes, id: "scientist" },
+  chef: { hair: "curly" as Hair, hairColor: "#27272a", outfit: "apron" as Outfit, color: "#b91c1c", hat: "chef" as Hat, skin: SKIN.dark, id: "chef" },
+  student: { hair: "ponytail" as Hair, hairColor: "#451a03", outfit: "polo" as Outfit, color: "#e11d48", bottom: "skirt" as Bottom, pantsColor: "#1e293b", build: "slim" as Build, skin: SKIN.light, id: "student" },
+  gamer: { hair: "messy" as Hair, hairColor: "#1e293b", outfit: "hoodie" as Outfit, color: "#4f46e5", accent: "#22c55e", hat: "headset" as Hat, build: "slim" as Build, skin: SKIN.light, id: "gamer" },
+  hijabi: { hair: "hijab" as Hair, hairColor: "#1e293b", outfit: "trench" as Outfit, color: "#b89a6a", bottom: "skirt" as Bottom, pantsColor: "#334155", skin: SKIN.tan, id: "hijabi" },
 };
