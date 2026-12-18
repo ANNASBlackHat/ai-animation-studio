@@ -41,6 +41,7 @@ export type Beard = "none" | "stubble" | "mustache" | "goatee" | "full";
 export type Bottom = "pants" | "shorts" | "skirt";
 export type Hat = boolean | "fedora" | "cap" | "beanie" | "headset" | "chef";
 export type Build = "normal" | "slim" | "broad";
+export type Emote = "none" | "angry" | "cry" | "sweat" | "shock" | "blush" | "sparkle" | "question";
 
 export type GuyProps = {
   f: number;
@@ -71,7 +72,7 @@ export type GuyProps = {
   armR?: number | null;
   armLenL?: number;
   armLenR?: number;
-  seated?: boolean;
+  seated?: boolean | "chair";
   hat?: Hat;
   bob?: number;
   shadow?: boolean;
@@ -79,11 +80,14 @@ export type GuyProps = {
   handR?: React.ReactNode;
   handL?: React.ReactNode;
   tilt?: number;
+  headTilt?: number;
+  headY?: number;
   squash?: number;
   back?: boolean;
   stressed?: boolean;
   elder?: boolean;
   cane?: boolean;
+  emote?: Emote;
 };
 
 const shade = (hex: string, k: number) => {
@@ -139,11 +143,14 @@ export const Guy: React.FC<GuyProps> = (p) => {
     bob = 1,
     shadow = true,
     tilt = 0,
+    headTilt = 0,
+    headY = 0,
     squash = 0,
     back = false,
     stressed = false,
     elder = false,
     cane = false,
+    emote = "none",
   } = p;
 
   const seed = random(id) * 1000;
@@ -181,25 +188,26 @@ export const Guy: React.FC<GuyProps> = (p) => {
   const drawLeg = (side: "L" | "R", swing: number, lift: number, legCol: string, skinCol: string) => {
     const hipScale = build === "slim" ? 0.92 : build === "broad" ? 1.08 : 1;
     const hx = (side === "L" ? -18 : 18) * hipScale;
-    const fx = hx + swing;
-    const fy = -10 - lift;
-    const kx = (hx + fx) * 0.5 + (side === "L" ? -2 : 2);
-    const ky = (-94 + fy) * 0.5;
-    const shoeDir = side === "L" ? -1 : 1;
+    const sitting = seated === "chair";
+    const fx = sitting ? hx + 30 : hx + swing;
+    const fy = sitting ? -34 : -10 - lift;
+    const kx = sitting ? hx + 28 : (hx + fx) * 0.5 + (side === "L" ? -2 : 2);
+    const ky = sitting ? -82 : (-94 + fy) * 0.5;
+    const shoeDir = sitting ? 1 : side === "L" ? -1 : 1;
     const bareLower = bottom === "shorts" || bottom === "skirt";
     return (
       <g>
         {bottom === "shorts" ? (
           <>
-            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={O} strokeWidth={18} fill="none" strokeLinecap="round" />
-            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={skinCol} strokeWidth={12} fill="none" strokeLinecap="round" />
-            <path d={`M ${hx} -94 L ${(hx + kx) * 0.52} -46`} stroke={O} strokeWidth={24} fill="none" strokeLinecap="round" />
-            <path d={`M ${hx} -94 L ${(hx + kx) * 0.52} -46`} stroke={legCol} strokeWidth={17} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx} -94 L ${kx} ${ky} L ${fx} ${fy}`} stroke={O} strokeWidth={18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path d={`M ${hx} -94 L ${kx} ${ky} L ${fx} ${fy}`} stroke={skinCol} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path d={`M ${hx} -94 L ${sitting ? kx - 4 : (hx + kx) * 0.52} ${sitting ? ky : -46}`} stroke={O} strokeWidth={24} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx} -94 L ${sitting ? kx - 4 : (hx + kx) * 0.52} ${sitting ? ky : -46}`} stroke={legCol} strokeWidth={17} fill="none" strokeLinecap="round" />
           </>
         ) : (
           <>
-            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={O} strokeWidth={bareLower ? 18 : 24} fill="none" strokeLinecap="round" />
-            <path d={`M ${hx} -94 Q ${kx} ${ky} ${fx} ${fy}`} stroke={bareLower ? skinCol : legCol} strokeWidth={bareLower ? 12 : 17} fill="none" strokeLinecap="round" />
+            <path d={`M ${hx} -94 ${sitting ? `L ${kx} ${ky} L` : `Q ${kx} ${ky}`} ${fx} ${fy}`} stroke={O} strokeWidth={bareLower ? 18 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path d={`M ${hx} -94 ${sitting ? `L ${kx} ${ky} L` : `Q ${kx} ${ky}`} ${fx} ${fy}`} stroke={bareLower ? skinCol : legCol} strokeWidth={bareLower ? 12 : 17} fill="none" strokeLinecap="round" strokeLinejoin="round" />
           </>
         )}
         <g transform={`translate(${fx} ${fy + 2})`}>
@@ -216,13 +224,17 @@ export const Guy: React.FC<GuyProps> = (p) => {
     );
   };
 
-  const legs = !seated && (
+  const legs = seated !== true && (
     <g>
       {drawLeg("L", sw, liftL, pantsDark, skinDark)}
       {drawLeg("R", -sw, liftR, pantsCol, skin)}
       {bottom === "skirt" ? (
         <path
-          d={`M ${-46 * bx} -98 H ${46 * bx} L ${58 * bx} -40 C 20 -33, -20 -33, ${-58 * bx} -40 Z`}
+          d={
+            seated === "chair"
+              ? `M ${-46 * bx} -98 H ${46 * bx} L ${62 * bx} -62 C 24 -54, -24 -54, ${-46 * bx} -62 Z`
+              : `M ${-46 * bx} -98 H ${46 * bx} L ${58 * bx} -40 C 20 -33, -20 -33, ${-58 * bx} -40 Z`
+          }
           fill={pantsCol}
           stroke={O}
           strokeWidth={3.4}
@@ -720,6 +732,129 @@ export const Guy: React.FC<GuyProps> = (p) => {
     }
   };
 
+  const emoteFaceEl = () => {
+    if (emote === "angry")
+      return <rect x={-60} y={-335} width={120} height={64} fill="#dc2626" opacity={0.2} />;
+    if (emote === "shock")
+      return (
+        <g opacity={0.28}>
+          <rect x={-60} y={-335} width={120} height={66} fill="#1e293b" />
+          {[-38, -24, -10, 4, 18, 32].map((lx) => (
+            <line key={lx} x1={lx} y1={-335} x2={lx} y2={-264} stroke="#0f172a" strokeWidth={3} />
+          ))}
+        </g>
+      );
+    return null;
+  };
+
+  const emoteEl = () => {
+    switch (emote) {
+      case "angry": {
+        const sc = 1 + 0.08 * Math.sin(f * 0.4);
+        return (
+          <g transform={`translate(38 -304) scale(${sc})`} stroke="#ef4444" strokeWidth={3.4} fill="none" strokeLinecap="round">
+            <path d="M -9 -3 Q -3 -3 -3 -9" />
+            <path d="M 3 -9 Q 3 -3 9 -3" />
+            <path d="M -9 3 Q -3 3 -3 9" />
+            <path d="M 3 9 Q 3 3 9 3" />
+          </g>
+        );
+      }
+      case "cry":
+        return (
+          <g>
+            {[eyeL - 5, eyeR + 5].map((tx, idx) => {
+              const drop = ((f * 0.14 + idx * 0.45) % 1);
+              return (
+                <g key={idx}>
+                  <path
+                    d={`M ${tx - 3} ${eyY + 6} Q ${tx - 5} ${eyY + 24} ${tx - 3} ${eyY + 42} L ${tx + 3} ${eyY + 42} Q ${tx + 5} ${eyY + 24} ${tx + 3} ${eyY + 6} Z`}
+                    fill="#7dd3fc"
+                    opacity={0.78}
+                  />
+                  <circle cx={tx} cy={eyY + 14 + drop * 26} r={3.6} fill="#38bdf8" stroke="#0284c7" strokeWidth={1.4} />
+                </g>
+              );
+            })}
+          </g>
+        );
+      case "sweat": {
+        const sy = -290 + ((f * 0.25) % 9);
+        return (
+          <g transform={`translate(46 ${sy})`}>
+            <path d="M 0 -12 C 6 -2, 8 4, 0 10 C -8 4, -6 -2, 0 -12 Z" fill="#38bdf8" stroke={O} strokeWidth={2.4} strokeLinejoin="round" />
+            <circle cx={-2} cy={2} r={1.8} fill="#ffffff" />
+          </g>
+        );
+      }
+      case "shock":
+        return (
+          <g stroke={O} strokeWidth={3.4} strokeLinecap="round">
+            <line x1={-66} y1={-314} x2={-82} y2={-328} />
+            <line x1={-70} y1={-296} x2={-88} y2={-300} />
+            <line x1={66} y1={-314} x2={82} y2={-328} />
+            <line x1={70} y1={-296} x2={88} y2={-300} />
+          </g>
+        );
+      case "blush":
+        return (
+          <g>
+            {[eyeL - 6, eyeR + 6].map((cx, i) => (
+              <g key={i} transform={`translate(${cx} ${eyY + 17})`}>
+                <ellipse cx={0} cy={0} rx={11} ry={6} fill="#fb7185" opacity={0.45} />
+                <path d="M -5 3 L -2 -3 M 0 3 L 3 -3 M 5 3 L 8 -3" stroke="#e11d48" strokeWidth={1.8} strokeLinecap="round" />
+              </g>
+            ))}
+          </g>
+        );
+      case "sparkle":
+        return (
+          <g>
+            {[
+              [-68, -310, 1],
+              [70, -296, 0.85],
+              [48, -342, 0.7],
+            ].map(([sx, sy, base], i) => {
+              const sc = base * (0.75 + 0.35 * Math.abs(Math.sin(f * 0.22 + i * 1.9)));
+              return (
+                <path
+                  key={i}
+                  transform={`translate(${sx} ${sy}) scale(${sc})`}
+                  d="M 0 -13 L 3.5 -3.5 L 13 0 L 3.5 3.5 L 0 13 L -3.5 3.5 L -13 0 L -3.5 -3.5 Z"
+                  fill="#fde047"
+                  stroke={O}
+                  strokeWidth={2.2}
+                  strokeLinejoin="round"
+                />
+              );
+            })}
+          </g>
+        );
+      case "question": {
+        const qy = -332 + Math.sin(f * 0.16) * 3;
+        return (
+          <g transform={`translate(56 ${qy}) rotate(12)`}>
+            <text
+              x={0}
+              y={0}
+              textAnchor="middle"
+              fontFamily="sans-serif"
+              fontWeight={900}
+              fontSize={38}
+              fill="#f59e0b"
+              stroke={O}
+              strokeWidth={2.2}
+            >
+              ?
+            </text>
+          </g>
+        );
+      }
+      default:
+        return null;
+    }
+  };
+
   const headClip = `hc-${id}`;
   const bodyClip = `bc-${id}`;
   const skinGrad = `sg-${id}`;
@@ -765,7 +900,7 @@ export const Guy: React.FC<GuyProps> = (p) => {
 
         <rect x={-11} y={-222} width={22} height={26} rx={6} fill={skinDark} stroke={O} strokeWidth={3.2} />
 
-        <g>
+        <g transform={headTilt || headY ? `translate(0 ${headY}) rotate(${headTilt} 0 -214)` : undefined}>
           {hairBack()}
           {hair !== "hijab" && (
             <>
@@ -776,6 +911,7 @@ export const Guy: React.FC<GuyProps> = (p) => {
           <path d={headPath} fill={`url(#${skinGrad})`} />
           <g clipPath={`url(#${headClip})`}>
             <path d="M 32 -330 L 64 -330 L 64 -210 L -18 -210 C 20 -224, 42 -260, 32 -330 Z" fill={skinDark} opacity={0.28} />
+            {!back && emoteFaceEl()}
           </g>
           <path d={headPath} fill="none" stroke={O} strokeWidth={3.6} strokeLinejoin="round" />
           {back ? (
@@ -816,6 +952,7 @@ export const Guy: React.FC<GuyProps> = (p) => {
               )}
               {mouthEl()}
               {hatEl()}
+              {emoteEl()}
             </>
           )}
         </g>
