@@ -73,17 +73,20 @@ Kalau naskah belum punya suara, buat dulu. Tulis **angka dan tanggal sebagai kat
 - Jalankan `node scripts/pauses.mjs public/<slug>/voice.mp3`. Kata pertama setelah jeda **mulai di akhir jeda**, karena waktu mulai dari whisper sering terlambat 0,1-0,3 detik setelah jeda. Titik potong adegan ditaruh di jeda.
 - Tulis semua cue sebagai **detik relatif terhadap voice** di `timing.ts`. `VO = 1.5` adalah jeda awal untuk sting BREAKING NEWS. `T(detik)` mengubah detik menjadi story frame.
 
-### Langkah 3: Storyboard (tampilkan ringkas di chat, lalu lanjut membangun)
-Buat tabel dengan kolom detik, kalimat narasi, tempat, tokoh dan aksi, teks di gambar, dan SFX. Aturannya:
-- Satu kalimat atau frasa sama dengan satu tempat dan satu aksi yang menggambarkannya secara harfiah. Contoh:
-  - "ikut mendirikan" → diner 1993 dengan sketsa di serbet;
-  - "keluar" → tokoh keluar membawa kardus;
-  - "didepak" → kerumunan mengangkat koran "DIDEPAK!";
-  - "belum kasih alasan" → juru bicara angkat bahu dengan balon "...";
-  - "tanda tangan petisi" → tokoh menandatangani papan petisi;
-  - "jabat tangan, bukan kontrak tertulis" → jabat tangan, lalu kertas kosong terbang;
-  - "tanggalnya belum ditentukan" → kalender membalik dan berhenti di "?".
-- Pakai ulang tempat untuk kesinambungan cerita, misalnya kantor pusat di adegan keluar, pamit, dan petisi.
+### Langkah 3: Storyboard & Konsep Visual (tampilkan ringkas di chat, lalu lanjut membangun)
+Sebelum menyentuh kode atau menyalin template, rancang konsep visual mengikuti **`reference/VISUAL-CONCEPT-PLANNING.md`**.
+Buat tabel dengan kolom detik, kalimat narasi, **perangkat visual**, tempat/skala, tokoh dan aksi, teks di gambar, dan SFX. Aturannya:
+- **Jangan menerjemahkan narasi menjadi "dua tokoh bicara di kantor/kafe" atau grafik batang biasa.** Pilih salah satu dari **5 Perangkat Visual** untuk tiap beat:
+  1. **Metafora Fisik / Mesin:** ubah konsep abstrak jadi benda fisik (contoh: margin tergerus → tembok profit digigit; bisnis tanpa rencana cadangan → kotak `PLAN B` kosong; operasional vs taruhan → ban berjalan vs mesin dadu).
+  2. **Pergeseran Skala & Perspektif:** lompat antara peta/dunia → eksterior bangunan → ruangan → *top-down flat-lay* → makro objek/layar.
+  3. **Split-Screen / Arena Kontras:** adu dua atau tiga kondisi bersebelahan dalam satu frame.
+  4. **Data Hidup / Monumen:** angka besar dijadikan monumen fisik (tumpukan chip setinggi gedung pencakar langit, pameran tali beludru, lintasan balap, tangga bertingkat), bukan chart 2D datar.
+  5. **Lokasi Cerita Spesifik:** untuk interupsi dialog singkat, taruh tokoh di lokasi spesifik yang hidup (diner 1993, perahu di badai, dapur Michelin, ruang sidang).
+- **Batas Maksimal 2 Beat per Ruangan (Anti-Bosan):** Jangan pernah bertahan di ruangan/framing yang sama lebih dari **2 beat berturut-turut (~4–5 detik)** tanpa mengubah skala, metafora, atau lokasi.
+- **Kesinambungan lewat Motif, BUKAN lewat Ruangan:** Jangan mengulang ruangan yang sama demi kesinambungan. Bawa **1–2 properti simbolis berulang** (misalnya jaket kulit kosong, cap `SEWA`, atau kalender hitung mundur) melintasi berbagai dunia yang berbeda.
+- **Video panjang (8–15 menit):** Jangan rencanakan 150+ beat sekaligus dalam satu tabel datar. Ikuti **Alur 3-Pass** di `reference/VISUAL-CONCEPT-PLANNING.md` (Pass 1: Kerangka 5–7 Babak + Motif Berjalan + 1 Set-Piece Metafora per Babak → Pass 2: Rencanakan beat **per babak** satu per satu → Pass 3: Callback hanya jika ada eskalasi visual).
+- **Storyboard Detail Guard (Wajib Sebelum Ngoding):** Sebelum masuk ke `Langkah 4`, jalankan **Storyboard Detail Guard** (`reference/VISUAL-CONCEPT-PLANNING.md` Bagian 4) pada setiap beat agar naskah visual sudah memuat **4-Layer Scene Dressing** (Far BG, Mid Environment, Hero, Foreground/Shadow), **2–3 detail taktil properti**, **jumlah tokoh eksak**, dan **posisi label bebas tabrakan**.
+- **Lolos "Mute Test":** Jika kolom visual dibaca tanpa suara/narasi, penonton tetap harus bisa menangkap argumen cerita dan merasakan eskalasi visual.
 - Tentukan 1-2 kalimat untuk kartu hitam.
 - Buat `cast.ts` berisi tokoh cerita yang dibangun dari `CAST`, beri `id` unik, dan pakai ciri yang sama di semua adegan. Variasikan tokoh sesuai peran & usia lewat props `Guy`: `hair` (`short`, `slick`, `bob`, `curly`, `bald`, `messy`, `long`, `ponytail`, `bun`, `spiky`, `afro`, `hijab`), `outfit` (`hoodie`, `suit`, `jacket`, `tee`, `shirt`, `trench`, `sweater`, `apron`, `labcoat`, `vest`, `polo`), `bottom` (`pants`, `shorts`, `skirt`), `pantsColor`, `shoeColor`, `build` (`slim`, `normal`, `broad`), `beard` (`none`, `stubble`, `mustache`, `goatee`, `full`), `hat` (`fedora`, `cap`, `beanie`, `headset`, `chef`), `elder`, `cane`, `headTilt`, `headY`, `seated` (`true` | `"chair"`), dan `emote` (`angry`, `cry`, `sweat`, `shock`, `blush`, `sparkle`, `question`).
 
@@ -141,6 +144,7 @@ Buat tabel dengan kolom detik, kalimat narasi, tempat, tokoh dan aksi, teks di g
 ---
 
 ## 3. Kesalahan yang sudah pernah terjadi (hindari)
+- **Konsep visual monoton ("kantor/kafe lagi, bar chart lagi"):** Mengulang lokasi yang sama atau menyalin adegan dari `KATALOG-ADEGAN.md` secara harfiah membuat video terasa membosankan. Selalu rancang metafora fisik, pergeseran skala, dan pergantian dunia sesuai `reference/VISUAL-CONCEPT-PLANNING.md`.
 - Teks kinetik neon dan HUD di layar hitam **ditolak** ("animasinya jelek"). Yang disukai adalah tokoh, tempat, dan alur cerita.
 - Mic podium menutupi mulut juru bicara. Mic harus pendek, ujungnya di bawah dagu (y ≈ 580-610 di `PressRoom`).
 - Tokoh di dalam polaroid atau TV cuma kelihatan rambutnya karena `y` terlalu besar.
