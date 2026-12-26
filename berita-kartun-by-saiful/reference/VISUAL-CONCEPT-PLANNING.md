@@ -85,7 +85,22 @@ Before writing any Remotion code, run a **Storyboard Guard** pass on every beat 
 
 ---
 
-## 5. Pre-Code Gate: The "Mute Test"
+## 5. Motion & Pacing Guard (No 8-Second Static Tableaus)
+
+A rich scene still feels boring if it sits unchanged for 6–10 seconds with all props visible from frame 0. Keep motion **smooth (30fps) and rhythmic—never jittery**:
+
+1. **Clause-Level Sub-Beats (`1.2s–2.5s` per visual event):**
+   - Never let an 8–12s beat play as 1 single slow zoom/pan. Keep the **same world** for 6–10s, but break it into **3–5 sub-beats (`1.2s–2.5s` each)** synced to VO clauses (~3–5 words).
+2. **Staggered Reveals (Never Everything at `t = 0`):**
+   - Props, listed items (e.g., Phone → Big Ben → GPS), and counters pop in **one by one (`0.20–0.30s` spring pop)** as the narrator names them—never all sitting on screen at frame 0.
+3. **Smooth Camera Choreography (No `<15%` Jump-Cuts):**
+   - **+20–35% Scale Step-Ins** (wide → medium → tight) on dialogue or reveals.
+   - **Hold-Then-Snap:** Hold clean `~0.7s` to read, then fire a **0.25s (`6–8f`) ease-in snap-zoom** on keywords.
+   - **0.25s Whip-Pans** between locations, **Live Ticking Counters** on numbers, and **1.5–2s Black `TextCard` breathers** to reset pacing.
+
+---
+
+## 6. Pre-Code Gate: The "Mute Test"
 
 Before writing any Remotion/scene code, read **only** the visual column of your storyboard:
 - [ ] Can a muted viewer follow the argument and feel visual escalation?
